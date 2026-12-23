@@ -1,0 +1,36 @@
+{
+ "windows": {
+  "prova": {
+   "ora": {
+    "versione": "0.8.0",
+    "ramo": "v0.8.0",
+    "novita": [
+     "Raccolta: carichi una volta i tuoi video e le tue foto, il montaggio li usa da solo",
+     "La tua professione grande in alto nel primo secondo",
+     "Professioni sanitarie e non, ognuna con le sue regole",
+     "Aggiornamenti con un clic"
+    ],
+    "mb": 176,
+    "sha256": "de7f286c48f60bd3b87a090007d780380d48a91a69c53c4f4fcc422c91751701",
+    "parti": [
+     {
+      "file": "parte-01.bin",
+      "sha256": "e0feb316a7e85a3fd6605fd9183c3326c064e493f6e84d2717403ae3350860bf"
+     },
+     {
+      "file": "parte-02.bin",
+      "sha256": "f9de95b90d216fb938a2ef14a566a3cdea1920ff4006ec6bff47c687a814f957"
+     },
+     {
+      "file": "parte-03.bin",
+      "sha256": "83986c793ef5ce4cded4abb070d4f25442b01e132df2bfac8687fa076822b24a"
+     },
+     {
+      "file": "parte-04.bin",
+      "sha256": "295b2bf55baa8fcb1a209da561c96f5c56f938da6fb0a750ccea68790f10c5b8"
+     }
+    ]
+   }
+  }
+ }
+}
