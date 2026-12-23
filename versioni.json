@@ -2,6 +2,34 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.8.2",
+    "ramo": "v0.8.2",
+    "novita": [
+     "Se un modello Gemini è intasato, l'assistente passa subito a quello leggero",
+     "Nuova schermata per chi apre il programma la prima volta"
+    ],
+    "mb": 176,
+    "sha256": "0dcc10a68b2ff2891f5b80733a266e701fc74f57f810c7393fae89f2e2efc134",
+    "parti": [
+     {
+      "file": "parte-01.bin",
+      "sha256": "b878287ad99c516c782610bf026a2188807b646d4e2f5cc43ad705f2d3e6bd63"
+     },
+     {
+      "file": "parte-02.bin",
+      "sha256": "d859504ad9f64fb36d408db9246659c1526eb5c773d78b8e38f5940f6b4011cf"
+     },
+     {
+      "file": "parte-03.bin",
+      "sha256": "775d80a7320c7aef75e453b343dffc4427150e7b6ce0c7beeac42f6c9648298e"
+     },
+     {
+      "file": "parte-04.bin",
+      "sha256": "11822ed3c00ac9ed37f1f3bf357854c9e00c4a5d5a93f09a024fce39cbba636a"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.8.1",
     "ramo": "v0.8.1",
     "novita": [
@@ -27,36 +55,6 @@
      {
       "file": "parte-04.bin",
       "sha256": "bd4afd1ce504409aa40a14538c2a68b4e8a835ae47e5ded3807dbb92fb4c47cd"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.8.0",
-    "ramo": "v0.8.0",
-    "novita": [
-     "Raccolta: carichi una volta i tuoi video e le tue foto, il montaggio li usa da solo",
-     "La tua professione grande in alto nel primo secondo",
-     "Professioni sanitarie e non, ognuna con le sue regole",
-     "Aggiornamenti con un clic"
-    ],
-    "mb": 176,
-    "sha256": "de7f286c48f60bd3b87a090007d780380d48a91a69c53c4f4fcc422c91751701",
-    "parti": [
-     {
-      "file": "parte-01.bin",
-      "sha256": "e0feb316a7e85a3fd6605fd9183c3326c064e493f6e84d2717403ae3350860bf"
-     },
-     {
-      "file": "parte-02.bin",
-      "sha256": "f9de95b90d216fb938a2ef14a566a3cdea1920ff4006ec6bff47c687a814f957"
-     },
-     {
-      "file": "parte-03.bin",
-      "sha256": "83986c793ef5ce4cded4abb070d4f25442b01e132df2bfac8687fa076822b24a"
-     },
-     {
-      "file": "parte-04.bin",
-      "sha256": "295b2bf55baa8fcb1a209da561c96f5c56f938da6fb0a750ccea68790f10c5b8"
      }
     ]
    }
