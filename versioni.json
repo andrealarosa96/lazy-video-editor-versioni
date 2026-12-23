@@ -2,6 +2,36 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.10.0",
+    "ramo": "v0.10.0",
+    "novita": [
+     "Importa lo stile di un video che ti piace, o creane uno tuo",
+     "Scene nuove: foglio con la penna, profilo a tappe, profili tutti uguali, muro di persone, taglio con la lama",
+     "Avatar HeyGen mosso dalla tua voce registrata",
+     "I conti restano leggibili accanto al logo sulla maglia"
+    ],
+    "mb": 176,
+    "sha256": "802e5ee6f9d8e1cdff063814265f4a311618e151f52ecdc25d5459e6eaae47eb",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "3338416c617b8ee331963cec39942593e69121bae0e76f03bf7a9756d886b135"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "f335842a0c07e067bc63a4c7a92e72706f17e77b0275bbb18d1a7aa2f4dca080"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "083c800106143c8ee847ac5e907b6f6c9f5e5c6d58654e11431dab49bce48b28"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "a68b17cfdb01f5b5e76464a69f35b744ffe5254fb42f0cb27ec44d27ca9ff9c8"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.9.0",
     "ramo": "v0.9.0",
     "novita": [
@@ -28,34 +58,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "5bc3789208984e3c0e5d4ebc67a573a5677f088a30487f82cedd1b37c864c9e6"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.8.5",
-    "ramo": "v0.8.5",
-    "novita": [
-     "Versione Mac aggiornata, con gli stessi strumenti di Windows",
-     "Il programma si aggiorna da solo quando lo chiudi"
-    ],
-    "mb": 176,
-    "sha256": "c5ac7bf3802fcafc3d8e11c7160eb445aae940642a29d231ce45e690e92ee27e",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "762d89634c87924f9d71edf60691fb6b5f58c6ed49de6130da2075d8e1338572"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "70db3feafef9765f36ae25b153bc359a4170c4164b31f1438dd1115a13859925"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "a2aa6397ceded3fa7ee1dd36c14e25d92c2082835bd45cd04f071d97d825baf0"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "b6d325df4dc5dbc1b4c232590cedd66c79b4b302202c2e95207d4d53823c7661"
      }
     ]
    }
@@ -124,6 +126,40 @@
  "mac-arm64": {
   "prova": {
    "ora": {
+    "versione": "0.10.0",
+    "ramo": "v0.10.0",
+    "novita": [
+     "Importa lo stile di un video che ti piace, o creane uno tuo",
+     "Scene nuove: foglio con la penna, profilo a tappe, profili tutti uguali, muro di persone, taglio con la lama",
+     "Avatar HeyGen mosso dalla tua voce registrata",
+     "I conti restano leggibili accanto al logo sulla maglia"
+    ],
+    "mb": 200,
+    "sha256": "baa91a85efd17023e05ea4f0de651ae6da8deb8ebbdf2d880581a64030228d98",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "01bac9be20ace80738f18433bfc1710d21da75b3356f445454e7e64831fd03a2"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "f347dec21aec6aca1cd53c38509a4eb23beafffed8071fadda6384591cf31ae8"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "791073d5fc2900424ba2cf8728c8c4569a97a9671b9a2250feb60eec52754670"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "b72dbd3eed6b04c8e7f0b6b26ab7afad5abc4d4f364d50d91a22e273bda2fc2e"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "dff77322a70774e83a16b786d67963ad07b1473c19b095f26fe20e146d318d60"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.9.0",
     "ramo": "v0.9.0",
     "novita": [
@@ -154,38 +190,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "0226deb4b6067a06c2c2ac27fa9c2122ebc449ba5b4150b58ee5fc0a16dd30ae"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.8.5",
-    "ramo": "v0.8.5",
-    "novita": [
-     "Versione Mac aggiornata, con gli stessi strumenti di Windows",
-     "Il programma si aggiorna da solo quando lo chiudi"
-    ],
-    "mb": 209,
-    "sha256": "9539e1274c4c2fe5f9cbe3cb003cc0b7a241c596c71f4838c7256e3fc1088bb2",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "06486b594e1920a6d683fe8adfacdf25daca993089b905d3f6e86665605acb7c"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "23047b56fd5e37d1a32bbd50d2ec4b169fa4cb236125e2178a4fe2e1e9551448"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "2722c9ef34238510a70217122889dda1674bd1cdd0ce43f36b7c47a8d88f77d2"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "23054ad13ff0e7b59a7ee23fd496faa4109e61ec0302b7a79fa81de0b7e6d191"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "f4e99258f422708a2a4746e68a8ea5335e30fd2b2bacc55c5e262005ed5f6161"
      }
     ]
    }
@@ -262,6 +266,40 @@
  "mac-x64": {
   "prova": {
    "ora": {
+    "versione": "0.10.0",
+    "ramo": "v0.10.0",
+    "novita": [
+     "Importa lo stile di un video che ti piace, o creane uno tuo",
+     "Scene nuove: foglio con la penna, profilo a tappe, profili tutti uguali, muro di persone, taglio con la lama",
+     "Avatar HeyGen mosso dalla tua voce registrata",
+     "I conti restano leggibili accanto al logo sulla maglia"
+    ],
+    "mb": 223,
+    "sha256": "fd2925b55c362e9d09b8b71d3f230f7bdd11b74809ec169d780b70c3531845f4",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "ce0e7172dcef2d19888988846e682c42eeca49ea4eb3e74fe4858cca91322ba5"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "5d5c6aacd975a37a8d7755104c080fdcdf56c78f00a57c1aaae31de0086cc547"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "c46d52dedb65e056875fbaf29e6e700535f71f4cb990c0faf5a5fb282bf7cf85"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "3b30875527144301f692471776f207e4b4076c90905135cd3c7c86ded78335be"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "c7ef2ed20ba7f040431b5e25acde84e2f08dcb413ad42e8cfa131845cec2a077"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.9.0",
     "ramo": "v0.9.0",
     "novita": [
@@ -296,42 +334,6 @@
      {
       "file": "mac-x64-06.bin",
       "sha256": "a80217ce233c2bc2dec2534faac66b1ba06412857b850a1b147f65606fb8d025"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.8.5",
-    "ramo": "v0.8.5",
-    "novita": [
-     "Versione Mac aggiornata, con gli stessi strumenti di Windows",
-     "Il programma si aggiorna da solo quando lo chiudi"
-    ],
-    "mb": 236,
-    "sha256": "d527b6a2982d8b6ad2b8d3e275927667dc429680c2d6d98e71b5a1f3080e9ee9",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "f3367d3ee860225c4f95a762ea7f1386c0b68f9ccc8227b5e83fc4fd2e2172eb"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "31bbc780aab65556623d7d8ae91fe16a35a6ebe736e17bd554c3d3cb869f5976"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "52ff5deefe9970d6fb3ffa923070d6fac24453fb206b7f697742563c2e04bf87"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "64de727df53370c5f96b33dad2b5be78e07870235d2c59f01c9afee086cd0894"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "61c18b1802c1f66753516c584fde817074bae32e7288863928e1ba2e329c67b1"
-     },
-     {
-      "file": "mac-x64-06.bin",
-      "sha256": "a2f796b76cd9f2a2f18e6f107d4ecf943a6692e95d536eb6d7007aae6066315e"
      }
     ]
    }
