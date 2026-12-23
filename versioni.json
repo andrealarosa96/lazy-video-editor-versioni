@@ -2,6 +2,33 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.8.4",
+    "ramo": "v0.8.4",
+    "novita": [
+     "Il programma si aggiorna da solo quando lo chiudi"
+    ],
+    "mb": 176,
+    "sha256": "f162c27e122a47de122532b66609eece8d1332676dfbbda2595b39a768560b9b",
+    "parti": [
+     {
+      "file": "parte-01.bin",
+      "sha256": "71188af81da8c93e6d9f9de13992cfe191570f8f4e36208564297b086347e9a2"
+     },
+     {
+      "file": "parte-02.bin",
+      "sha256": "ed99dc55cfa178b17fd766ba77e236b78073ee68fceebdffddbf9385ca87e2e4"
+     },
+     {
+      "file": "parte-03.bin",
+      "sha256": "8dfd993d0c915b56a35a79e90aa404e3ed9448d75038a1dc2287caa47d5853fb"
+     },
+     {
+      "file": "parte-04.bin",
+      "sha256": "0f732e1b4cf3582be53808570172b586a91533e21265c06f12b76c87a096e2bd"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.8.3",
     "ramo": "v0.8.3",
     "novita": [
@@ -26,34 +53,6 @@
      {
       "file": "parte-04.bin",
       "sha256": "fed85287accd7b2d341a78dd1b0f9c9c03d6970e3e3708297da242154d2572c0"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.8.2",
-    "ramo": "v0.8.2",
-    "novita": [
-     "Se un modello Gemini è intasato, l'assistente passa subito a quello leggero",
-     "Nuova schermata per chi apre il programma la prima volta"
-    ],
-    "mb": 176,
-    "sha256": "0dcc10a68b2ff2891f5b80733a266e701fc74f57f810c7393fae89f2e2efc134",
-    "parti": [
-     {
-      "file": "parte-01.bin",
-      "sha256": "b878287ad99c516c782610bf026a2188807b646d4e2f5cc43ad705f2d3e6bd63"
-     },
-     {
-      "file": "parte-02.bin",
-      "sha256": "d859504ad9f64fb36d408db9246659c1526eb5c773d78b8e38f5940f6b4011cf"
-     },
-     {
-      "file": "parte-03.bin",
-      "sha256": "775d80a7320c7aef75e453b343dffc4427150e7b6ce0c7beeac42f6c9648298e"
-     },
-     {
-      "file": "parte-04.bin",
-      "sha256": "11822ed3c00ac9ed37f1f3bf357854c9e00c4a5d5a93f09a024fce39cbba636a"
      }
     ]
    }
