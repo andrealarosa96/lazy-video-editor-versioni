@@ -2,6 +2,35 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.8.1",
+    "ramo": "v0.8.1",
+    "novita": [
+     "Quando Gemini è sovraccarico, l'assistente riprova e cambia modello da solo",
+     "Nuova schermata per chi apre il programma la prima volta",
+     "Messaggi più chiari"
+    ],
+    "mb": 176,
+    "sha256": "bf8181b3f68a90f6da6f41705bb39aa47c6c07a83ba4e19c6c8946e091d2b29d",
+    "parti": [
+     {
+      "file": "parte-01.bin",
+      "sha256": "d3f866f506e26b85a4e88c86fea6ab9c8883fd192ba4f65a665f1674b913cf8e"
+     },
+     {
+      "file": "parte-02.bin",
+      "sha256": "450662a48461ad268d14ca0fba504e7154314c5f48e720ff49f276242e9a5bb4"
+     },
+     {
+      "file": "parte-03.bin",
+      "sha256": "8d9cbf2f36beb5b382a8ba50d3a2189f7263df798a5b25d2022a22c588f9a9c3"
+     },
+     {
+      "file": "parte-04.bin",
+      "sha256": "bd4afd1ce504409aa40a14538c2a68b4e8a835ae47e5ded3807dbb92fb4c47cd"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.8.0",
     "ramo": "v0.8.0",
     "novita": [
