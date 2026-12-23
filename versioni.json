@@ -2,6 +2,36 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.10.1",
+    "ramo": "v0.10.1",
+    "novita": [
+     "Importa lo stile di un video che ti piace, o creane uno tuo",
+     "Scene nuove: foglio con la penna, profilo a tappe, profili tutti uguali, muro di persone, taglio con la lama",
+     "Avatar HeyGen mosso dalla tua voce registrata",
+     "I conti restano leggibili accanto al logo sulla maglia"
+    ],
+    "mb": 176,
+    "sha256": "12ae3c10764128471723c82d6d8eacc1503d5be0a86ed5c45dcd97813b650885",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "64386e8a57b6d914408878295d447b642de9ce25dadbb6486ba50d436509f462"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "0303e400f2bbbec995e6fe73909e01e827201939494858507d5cb1550b11ac4b"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "98b7272ab954240614d59a2290d0587cc1111569122641961a86245ba11281b7"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "db2a078a53c395f91d8c4f938a513268b87b4138725b7eccb4244ac02913783a"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.10.0",
     "ramo": "v0.10.0",
     "novita": [
@@ -28,36 +58,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "a68b17cfdb01f5b5e76464a69f35b744ffe5254fb42f0cb27ec44d27ca9ff9c8"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.9.0",
-    "ramo": "v0.9.0",
-    "novita": [
-     "Il logo sulla maglia resta sempre libero: lo imposti una volta nel tuo brand",
-     "Nuova voce «Registrata in casa»: più presenza e meno rimbombo",
-     "Titolo grande su due righe, leggibile anche in piccolo",
-     "Aggiornamento immediato: appena esce una versione e non stai montando, il programma si aggiorna e si riapre"
-    ],
-    "mb": 176,
-    "sha256": "801c613d76fbc203a3f82eef629eead296cfdab26383c504ee6ec712b1b0d514",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "235d988763bfe96c441b4a5cb78e12477e3a566a7c433cf511a56650ab1b7112"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "ca8021243c27cb024b864a0c01d663a5b594655d58eada8ddfebc0d471356bbf"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "9f14a07cacfd01ace5e028a86dbd3260210839d9ca27209675ff255cce78833f"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "5bc3789208984e3c0e5d4ebc67a573a5677f088a30487f82cedd1b37c864c9e6"
      }
     ]
    }
@@ -126,6 +126,40 @@
  "mac-arm64": {
   "prova": {
    "ora": {
+    "versione": "0.10.1",
+    "ramo": "v0.10.1",
+    "novita": [
+     "Importa lo stile di un video che ti piace, o creane uno tuo",
+     "Scene nuove: foglio con la penna, profilo a tappe, profili tutti uguali, muro di persone, taglio con la lama",
+     "Avatar HeyGen mosso dalla tua voce registrata",
+     "I conti restano leggibili accanto al logo sulla maglia"
+    ],
+    "mb": 200,
+    "sha256": "0ff5272176df74ab213b8f307c6a0992376d7a8ff6e5ffc4cf804211cea4b2f5",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "b5ddc50176b06641bd43dabfe29e5dc95d564cb4e90d93f87a859048279890e6"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "c1d3153539d662e68b4ec7d3415a80ced8e4faeb99ebaf4a3f0d6de383cb5f64"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "4ed17841eb1afc72e9a55c6ced755a92450a2eb63a4f405501b5e818f67321e7"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "f529c86a07a0d709b3ec7bea9cb498239e5cc08460c01a4c992eafd1475c3e43"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "379e4030e8a16189b875546805d6f602e0dde4f019d6c459bb73ff5c10652119"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.10.0",
     "ramo": "v0.10.0",
     "novita": [
@@ -156,40 +190,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "dff77322a70774e83a16b786d67963ad07b1473c19b095f26fe20e146d318d60"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.9.0",
-    "ramo": "v0.9.0",
-    "novita": [
-     "Il logo sulla maglia resta sempre libero: lo imposti una volta nel tuo brand",
-     "Nuova voce «Registrata in casa»: più presenza e meno rimbombo",
-     "Titolo grande su due righe, leggibile anche in piccolo",
-     "Aggiornamento immediato: appena esce una versione e non stai montando, il programma si aggiorna e si riapre"
-    ],
-    "mb": 209,
-    "sha256": "bfcc35ce704a4ec2811ac5af15141cdbf2b76c3f0efd7136558713040a575537",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "72d5e9333f1bb255c7a8bf0934ae10acd743d46332c436d69d8d8e284f48440a"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "90d51d55726bcfc998ff13e75c3f2dd24b191d9fe6d8ca1597c22ea9808bb2f3"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "3f9c09a18406a34636aa844782c021acbc9c2752d726d496832f15dda7206446"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "338911ce0c9955d69feba9aa296105764d7465d2b608e2893743fe7c6ee5aecf"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "0226deb4b6067a06c2c2ac27fa9c2122ebc449ba5b4150b58ee5fc0a16dd30ae"
      }
     ]
    }
@@ -266,6 +266,40 @@
  "mac-x64": {
   "prova": {
    "ora": {
+    "versione": "0.10.1",
+    "ramo": "v0.10.1",
+    "novita": [
+     "Importa lo stile di un video che ti piace, o creane uno tuo",
+     "Scene nuove: foglio con la penna, profilo a tappe, profili tutti uguali, muro di persone, taglio con la lama",
+     "Avatar HeyGen mosso dalla tua voce registrata",
+     "I conti restano leggibili accanto al logo sulla maglia"
+    ],
+    "mb": 223,
+    "sha256": "9f3acbbc9c2a2c24dfce57a0aefaefde92d026c11991593597bb84d6e5488e3a",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "387520b81dcb7a0518b57abce3959daeb385c0cec97fba29b0bccf4bb380255b"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "14bd2dc3b013d5b0bcc7b87c4c3a3c4f5ea6fce12b7fa1b216d46e86ae8fb82e"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "89791d4a75e54a4f6ce92959e0c67bb3cc801ef061c813fa66139883b288f0e2"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "8640c331dd5d97c41bd09fa59e7c600699bc04ad369da1564393ba9d34b523b4"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "f2a17d38bafe04298af246e8a246a7f216ccbcf4136b0843a12fd755413eb5a5"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.10.0",
     "ramo": "v0.10.0",
     "novita": [
@@ -296,44 +330,6 @@
      {
       "file": "mac-x64-05.bin",
       "sha256": "c7ef2ed20ba7f040431b5e25acde84e2f08dcb413ad42e8cfa131845cec2a077"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.9.0",
-    "ramo": "v0.9.0",
-    "novita": [
-     "Il logo sulla maglia resta sempre libero: lo imposti una volta nel tuo brand",
-     "Nuova voce «Registrata in casa»: più presenza e meno rimbombo",
-     "Titolo grande su due righe, leggibile anche in piccolo",
-     "Aggiornamento immediato: appena esce una versione e non stai montando, il programma si aggiorna e si riapre"
-    ],
-    "mb": 236,
-    "sha256": "4a72edc1aa3bb324830d0564d70492a0ace36046352eb335fd0334600a4aa668",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "6793713dfd7be48a41565d01505e423e2f4251cd3ea3d96a227989189aac2ba3"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "187c6ed60c7ea0c8fe7deab2b772d1fa21dc5a6fe3913d9dcd24c43ee307215f"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "35e9bf2346b31270f8ad86d73216e875c69b7e77b2aefe43714e39e2f20886a4"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "e8d8e1bb4ab628a3bb3b25c1076036f03267fbbf3cce2bcc60bb8f313b07b67d"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "c64d27f5028b9de795ef28a432cb0bf7083c52687288966df2a918aa73b5cea8"
-     },
-     {
-      "file": "mac-x64-06.bin",
-      "sha256": "a80217ce233c2bc2dec2534faac66b1ba06412857b850a1b147f65606fb8d025"
      }
     ]
    }
