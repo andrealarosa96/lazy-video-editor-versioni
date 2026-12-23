@@ -2,6 +2,36 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.9.0",
+    "ramo": "v0.9.0",
+    "novita": [
+     "Il logo sulla maglia resta sempre libero: lo imposti una volta nel tuo brand",
+     "Nuova voce «Registrata in casa»: più presenza e meno rimbombo",
+     "Titolo grande su due righe, leggibile anche in piccolo",
+     "Aggiornamento immediato: appena esce una versione e non stai montando, il programma si aggiorna e si riapre"
+    ],
+    "mb": 176,
+    "sha256": "801c613d76fbc203a3f82eef629eead296cfdab26383c504ee6ec712b1b0d514",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "235d988763bfe96c441b4a5cb78e12477e3a566a7c433cf511a56650ab1b7112"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "ca8021243c27cb024b864a0c01d663a5b594655d58eada8ddfebc0d471356bbf"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "9f14a07cacfd01ace5e028a86dbd3260210839d9ca27209675ff255cce78833f"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "5bc3789208984e3c0e5d4ebc67a573a5677f088a30487f82cedd1b37c864c9e6"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.8.5",
     "ramo": "v0.8.5",
     "novita": [
@@ -26,33 +56,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "b6d325df4dc5dbc1b4c232590cedd66c79b4b302202c2e95207d4d53823c7661"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.8.4",
-    "ramo": "v0.8.4",
-    "novita": [
-     "Il programma si aggiorna da solo quando lo chiudi"
-    ],
-    "mb": 176,
-    "sha256": "f162c27e122a47de122532b66609eece8d1332676dfbbda2595b39a768560b9b",
-    "parti": [
-     {
-      "file": "parte-01.bin",
-      "sha256": "71188af81da8c93e6d9f9de13992cfe191570f8f4e36208564297b086347e9a2"
-     },
-     {
-      "file": "parte-02.bin",
-      "sha256": "ed99dc55cfa178b17fd766ba77e236b78073ee68fceebdffddbf9385ca87e2e4"
-     },
-     {
-      "file": "parte-03.bin",
-      "sha256": "8dfd993d0c915b56a35a79e90aa404e3ed9448d75038a1dc2287caa47d5853fb"
-     },
-     {
-      "file": "parte-04.bin",
-      "sha256": "0f732e1b4cf3582be53808570172b586a91533e21265c06f12b76c87a096e2bd"
      }
     ]
    }
@@ -91,6 +94,40 @@
  "mac-arm64": {
   "prova": {
    "ora": {
+    "versione": "0.9.0",
+    "ramo": "v0.9.0",
+    "novita": [
+     "Il logo sulla maglia resta sempre libero: lo imposti una volta nel tuo brand",
+     "Nuova voce «Registrata in casa»: più presenza e meno rimbombo",
+     "Titolo grande su due righe, leggibile anche in piccolo",
+     "Aggiornamento immediato: appena esce una versione e non stai montando, il programma si aggiorna e si riapre"
+    ],
+    "mb": 209,
+    "sha256": "bfcc35ce704a4ec2811ac5af15141cdbf2b76c3f0efd7136558713040a575537",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "72d5e9333f1bb255c7a8bf0934ae10acd743d46332c436d69d8d8e284f48440a"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "90d51d55726bcfc998ff13e75c3f2dd24b191d9fe6d8ca1597c22ea9808bb2f3"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "3f9c09a18406a34636aa844782c021acbc9c2752d726d496832f15dda7206446"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "338911ce0c9955d69feba9aa296105764d7465d2b608e2893743fe7c6ee5aecf"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "0226deb4b6067a06c2c2ac27fa9c2122ebc449ba5b4150b58ee5fc0a16dd30ae"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.8.5",
     "ramo": "v0.8.5",
     "novita": [
@@ -161,6 +198,44 @@
  "mac-x64": {
   "prova": {
    "ora": {
+    "versione": "0.9.0",
+    "ramo": "v0.9.0",
+    "novita": [
+     "Il logo sulla maglia resta sempre libero: lo imposti una volta nel tuo brand",
+     "Nuova voce «Registrata in casa»: più presenza e meno rimbombo",
+     "Titolo grande su due righe, leggibile anche in piccolo",
+     "Aggiornamento immediato: appena esce una versione e non stai montando, il programma si aggiorna e si riapre"
+    ],
+    "mb": 236,
+    "sha256": "4a72edc1aa3bb324830d0564d70492a0ace36046352eb335fd0334600a4aa668",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "6793713dfd7be48a41565d01505e423e2f4251cd3ea3d96a227989189aac2ba3"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "187c6ed60c7ea0c8fe7deab2b772d1fa21dc5a6fe3913d9dcd24c43ee307215f"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "35e9bf2346b31270f8ad86d73216e875c69b7e77b2aefe43714e39e2f20886a4"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "e8d8e1bb4ab628a3bb3b25c1076036f03267fbbf3cce2bcc60bb8f313b07b67d"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "c64d27f5028b9de795ef28a432cb0bf7083c52687288966df2a918aa73b5cea8"
+     },
+     {
+      "file": "mac-x64-06.bin",
+      "sha256": "a80217ce233c2bc2dec2534faac66b1ba06412857b850a1b147f65606fb8d025"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.8.5",
     "ramo": "v0.8.5",
     "novita": [
