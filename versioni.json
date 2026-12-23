@@ -2,6 +2,34 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.8.3",
+    "ramo": "v0.8.3",
+    "novita": [
+     "L'assistente non rifà più le richieste annullate o fermate",
+     "Dopo un errore basta scrivere «riprova»"
+    ],
+    "mb": 176,
+    "sha256": "4ff3da2eded884ff4a6b8f7a14f020cd5fb89433f268a85aa0d2c56cde1e7b33",
+    "parti": [
+     {
+      "file": "parte-01.bin",
+      "sha256": "e7114df5024a29cee6737afcafd2f3fc798a52818185fbb0a215280a77d9793a"
+     },
+     {
+      "file": "parte-02.bin",
+      "sha256": "173a87c11bd2d7db3ae21cc6b8fd7867a916f50fb41ccfd5a8ba9e518c3d963b"
+     },
+     {
+      "file": "parte-03.bin",
+      "sha256": "56d54434102085b6f06cfb150ff3d14e7dcd3c264c3494332544b0150485c417"
+     },
+     {
+      "file": "parte-04.bin",
+      "sha256": "fed85287accd7b2d341a78dd1b0f9c9c03d6970e3e3708297da242154d2572c0"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.8.2",
     "ramo": "v0.8.2",
     "novita": [
@@ -26,35 +54,6 @@
      {
       "file": "parte-04.bin",
       "sha256": "11822ed3c00ac9ed37f1f3bf357854c9e00c4a5d5a93f09a024fce39cbba636a"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.8.1",
-    "ramo": "v0.8.1",
-    "novita": [
-     "Quando Gemini è sovraccarico, l'assistente riprova e cambia modello da solo",
-     "Nuova schermata per chi apre il programma la prima volta",
-     "Messaggi più chiari"
-    ],
-    "mb": 176,
-    "sha256": "bf8181b3f68a90f6da6f41705bb39aa47c6c07a83ba4e19c6c8946e091d2b29d",
-    "parti": [
-     {
-      "file": "parte-01.bin",
-      "sha256": "d3f866f506e26b85a4e88c86fea6ab9c8883fd192ba4f65a665f1674b913cf8e"
-     },
-     {
-      "file": "parte-02.bin",
-      "sha256": "450662a48461ad268d14ca0fba504e7154314c5f48e720ff49f276242e9a5bb4"
-     },
-     {
-      "file": "parte-03.bin",
-      "sha256": "8d9cbf2f36beb5b382a8ba50d3a2189f7263df798a5b25d2022a22c588f9a9c3"
-     },
-     {
-      "file": "parte-04.bin",
-      "sha256": "bd4afd1ce504409aa40a14538c2a68b4e8a835ae47e5ded3807dbb92fb4c47cd"
      }
     ]
    }
