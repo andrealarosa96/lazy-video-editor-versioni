@@ -2,6 +2,34 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.8.5",
+    "ramo": "v0.8.5",
+    "novita": [
+     "Versione Mac aggiornata, con gli stessi strumenti di Windows",
+     "Il programma si aggiorna da solo quando lo chiudi"
+    ],
+    "mb": 176,
+    "sha256": "c5ac7bf3802fcafc3d8e11c7160eb445aae940642a29d231ce45e690e92ee27e",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "762d89634c87924f9d71edf60691fb6b5f58c6ed49de6130da2075d8e1338572"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "70db3feafef9765f36ae25b153bc359a4170c4164b31f1438dd1115a13859925"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "a2aa6397ceded3fa7ee1dd36c14e25d92c2082835bd45cd04f071d97d825baf0"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "b6d325df4dc5dbc1b4c232590cedd66c79b4b302202c2e95207d4d53823c7661"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.8.4",
     "ramo": "v0.8.4",
     "novita": [
@@ -27,32 +55,80 @@
       "sha256": "0f732e1b4cf3582be53808570172b586a91533e21265c06f12b76c87a096e2bd"
      }
     ]
-   },
-   "prima": {
-    "versione": "0.8.3",
-    "ramo": "v0.8.3",
+   }
+  }
+ },
+ "mac-arm64": {
+  "prova": {
+   "ora": {
+    "versione": "0.8.5",
+    "ramo": "v0.8.5",
     "novita": [
-     "L'assistente non rifà più le richieste annullate o fermate",
-     "Dopo un errore basta scrivere «riprova»"
+     "Versione Mac aggiornata, con gli stessi strumenti di Windows",
+     "Il programma si aggiorna da solo quando lo chiudi"
     ],
-    "mb": 176,
-    "sha256": "4ff3da2eded884ff4a6b8f7a14f020cd5fb89433f268a85aa0d2c56cde1e7b33",
+    "mb": 209,
+    "sha256": "9539e1274c4c2fe5f9cbe3cb003cc0b7a241c596c71f4838c7256e3fc1088bb2",
     "parti": [
      {
-      "file": "parte-01.bin",
-      "sha256": "e7114df5024a29cee6737afcafd2f3fc798a52818185fbb0a215280a77d9793a"
+      "file": "mac-arm64-01.bin",
+      "sha256": "06486b594e1920a6d683fe8adfacdf25daca993089b905d3f6e86665605acb7c"
      },
      {
-      "file": "parte-02.bin",
-      "sha256": "173a87c11bd2d7db3ae21cc6b8fd7867a916f50fb41ccfd5a8ba9e518c3d963b"
+      "file": "mac-arm64-02.bin",
+      "sha256": "23047b56fd5e37d1a32bbd50d2ec4b169fa4cb236125e2178a4fe2e1e9551448"
      },
      {
-      "file": "parte-03.bin",
-      "sha256": "56d54434102085b6f06cfb150ff3d14e7dcd3c264c3494332544b0150485c417"
+      "file": "mac-arm64-03.bin",
+      "sha256": "2722c9ef34238510a70217122889dda1674bd1cdd0ce43f36b7c47a8d88f77d2"
      },
      {
-      "file": "parte-04.bin",
-      "sha256": "fed85287accd7b2d341a78dd1b0f9c9c03d6970e3e3708297da242154d2572c0"
+      "file": "mac-arm64-04.bin",
+      "sha256": "23054ad13ff0e7b59a7ee23fd496faa4109e61ec0302b7a79fa81de0b7e6d191"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "f4e99258f422708a2a4746e68a8ea5335e30fd2b2bacc55c5e262005ed5f6161"
+     }
+    ]
+   }
+  }
+ },
+ "mac-x64": {
+  "prova": {
+   "ora": {
+    "versione": "0.8.5",
+    "ramo": "v0.8.5",
+    "novita": [
+     "Versione Mac aggiornata, con gli stessi strumenti di Windows",
+     "Il programma si aggiorna da solo quando lo chiudi"
+    ],
+    "mb": 236,
+    "sha256": "d527b6a2982d8b6ad2b8d3e275927667dc429680c2d6d98e71b5a1f3080e9ee9",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "f3367d3ee860225c4f95a762ea7f1386c0b68f9ccc8227b5e83fc4fd2e2172eb"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "31bbc780aab65556623d7d8ae91fe16a35a6ebe736e17bd554c3d3cb869f5976"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "52ff5deefe9970d6fb3ffa923070d6fac24453fb206b7f697742563c2e04bf87"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "64de727df53370c5f96b33dad2b5be78e07870235d2c59f01c9afee086cd0894"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "61c18b1802c1f66753516c584fde817074bae32e7288863928e1ba2e329c67b1"
+     },
+     {
+      "file": "mac-x64-06.bin",
+      "sha256": "a2f796b76cd9f2a2f18e6f107d4ecf943a6692e95d536eb6d7007aae6066315e"
      }
     ]
    }
