@@ -64,6 +64,36 @@
   },
   "clienti": {
    "ora": {
+    "versione": "0.13.2",
+    "ramo": "v0.13.2",
+    "novita": [
+     "Stile nuovo Reel 3D: bilance, muri di ore, telefoni e conti che raccontano quello che dici",
+     "Prima di montare ti chiede come lo vuoi: scopo, ritmo, quanto ti vuoi vedere, sottotitoli, musica e invito finale. La volta dopo trovi già le tue risposte",
+     "Sottotitoli accesi anche nei video orizzontali",
+     "Il video finito si guarda dentro il programma"
+    ],
+    "mb": 176,
+    "sha256": "2b443b3e9ceddb584ce6eb157b2d9e391165c202505e3c962adb7fc3397f3c4a",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "57a9e98b54352b99689b88c3041a6fd8e262188008f877e347447576122b18ff"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "7685e5d0bad74cd006e9af60ac70db4b5a2a50aac5f20eb2ce98351dbe27af6e"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "251dc7424fc61a2fbf62c4213897664764c790ea8cde3fcc78b640ad405d6056"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "7ebf122f851f6955415c3fe7e74174257595e8738ec78d4a78852fc01391e157"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.12.2",
     "ramo": "v0.12.2",
     "novita": [
@@ -90,36 +120,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "1a92474580531c960dfc8051f7cee14894fb780b657defcfb98f750081cee239"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.11.1",
-    "ramo": "v0.11.1",
-    "novita": [
-     "Modo Semplice: cinque passi per rifinire il video, scena per scena, con altri modi già pronti tra cui scegliere",
-     "Montaggio a mano: velocità e volume dei pezzi, inquadratura, movimento a punti, sottotitoli uno per uno, più musiche",
-     "Video orizzontali per YouTube e video lunghi fino a 40 minuti, con capitoli",
-     "Unisci più video, versioni salvate per tornare indietro, testo del post pronto"
-    ],
-    "mb": 176,
-    "sha256": "53897fec57b047d18edac2ad1be2127e08f992786c30f7a555f864365b18af0f",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "0cded453db429c88764716e8481e75e5a77d06ce75e186b39ce2f91e7b753baa"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "483b2d57b410fccc74543be99b461d92cd87dcf79e0a44b42819d4271c54a0a3"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "cb5d394da578f7556f47f25fad5c8b4c9e2a0dec57d13d9827d6d7037f22503c"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "8c95312bed102a5a934f8f604808570a5aeb3c6aca81caee950e142eccf9cf37"
      }
     ]
    }
@@ -198,6 +198,40 @@
   },
   "clienti": {
    "ora": {
+    "versione": "0.13.2",
+    "ramo": "v0.13.2",
+    "novita": [
+     "Stile nuovo Reel 3D: bilance, muri di ore, telefoni e conti che raccontano quello che dici",
+     "Prima di montare ti chiede come lo vuoi: scopo, ritmo, quanto ti vuoi vedere, sottotitoli, musica e invito finale. La volta dopo trovi già le tue risposte",
+     "Sottotitoli accesi anche nei video orizzontali",
+     "Il video finito si guarda dentro il programma"
+    ],
+    "mb": 200,
+    "sha256": "b2a6726e422cd6145b8aee9454208e2f0c7de1afb6f84a23bef0c2c09eb2f092",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "548e987100cf110d9d0b58e719c51895c5a2b648876350506a6e6a14abf791ed"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "14de27aa7f7279c6681c5cc8585f2a18a1f14fad678fa00aecc43ca5662912fc"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "e3dea91c3a4cbb2abb6aac895043d806f734bbf3f2b44bdb56203398a12aec3f"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "dfb518c986db5bae7b68258a2431af39477c1078169e74106e2b75394f39710d"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "27d4449a884bc8a271d7f03e1c67c7bd62b6ecd2443824d4074d1a146395babf"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.12.2",
     "ramo": "v0.12.2",
     "novita": [
@@ -228,40 +262,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "f77ba3b40c2140282e5afdd4ca009bff36aa24c1828da88c8d8bea47ab01d00d"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.11.1",
-    "ramo": "v0.11.1",
-    "novita": [
-     "Modo Semplice: cinque passi per rifinire il video, scena per scena, con altri modi già pronti tra cui scegliere",
-     "Montaggio a mano: velocità e volume dei pezzi, inquadratura, movimento a punti, sottotitoli uno per uno, più musiche",
-     "Video orizzontali per YouTube e video lunghi fino a 40 minuti, con capitoli",
-     "Unisci più video, versioni salvate per tornare indietro, testo del post pronto"
-    ],
-    "mb": 200,
-    "sha256": "95396768de200cae52d2565201ab3c6778f9ced582d0d2feb02e35788af47965",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "709b7b660d64a684395b54fe8855f356011204b92696d9200c2a91f3ad313e68"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "60821649c4aae6b7ecbc7a1a18989b6127c9c91777155c581ce05a6f6b6e6b09"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "f918c274976208f03a768a9b61de21b1d310dc9a61ddd032d7e5a929d3babefb"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "11617d1ef4fc72646bb71e0f9ae8ab1c41ee9e4133429eeb0b4a0d690efa75d1"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "e07459cac4a064bfd350e0663017d39838f0c371a03f96e22ad3cdbb7f536d32"
      }
     ]
    }
@@ -340,6 +340,40 @@
   },
   "clienti": {
    "ora": {
+    "versione": "0.13.2",
+    "ramo": "v0.13.2",
+    "novita": [
+     "Stile nuovo Reel 3D: bilance, muri di ore, telefoni e conti che raccontano quello che dici",
+     "Prima di montare ti chiede come lo vuoi: scopo, ritmo, quanto ti vuoi vedere, sottotitoli, musica e invito finale. La volta dopo trovi già le tue risposte",
+     "Sottotitoli accesi anche nei video orizzontali",
+     "Il video finito si guarda dentro il programma"
+    ],
+    "mb": 223,
+    "sha256": "c0ed2dd970ed8ef5286d4efd77d0b8e86114fafd68d5947af8b59362643259c5",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "2dadefc170468831e57f1982c07e28d4aafc778d52dc3d62000b5a111ce03f67"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "1c871d7fec74c27d808dda99c4637ad38584dbad2e951e3d63d3cbb943fc507f"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "42e8c3a1ca4f17474a589f42eee03638a6010c5ec9032561868207949b73736f"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "50c497d46d7072c8d2ab7d6823f09b4b7508abc37c06805e9425bde8aaac8664"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "f4b992ea345d781cccff7b9aff9a2dedafcfb80e5b884877d2ba354badb21e3c"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.12.2",
     "ramo": "v0.12.2",
     "novita": [
@@ -370,40 +404,6 @@
      {
       "file": "mac-x64-05.bin",
       "sha256": "ead8f220b6eb4e61fa72cb41dfc8a0767e447055e9b7085bbc07935eac25d7ba"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.11.1",
-    "ramo": "v0.11.1",
-    "novita": [
-     "Modo Semplice: cinque passi per rifinire il video, scena per scena, con altri modi già pronti tra cui scegliere",
-     "Montaggio a mano: velocità e volume dei pezzi, inquadratura, movimento a punti, sottotitoli uno per uno, più musiche",
-     "Video orizzontali per YouTube e video lunghi fino a 40 minuti, con capitoli",
-     "Unisci più video, versioni salvate per tornare indietro, testo del post pronto"
-    ],
-    "mb": 223,
-    "sha256": "634a81d3083c044c5d1e0bff42e123fc2630b7917be5d846c2a998e0f6a73168",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "385148d4212a6105ac4a919d4f53b323165a71d15a8f83cf2670ec50e0781508"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "b20bf1e2eb32dd078afe4c5055765a47966d786c97149a6d742bc5b1a992e995"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "6ae424093158ab731a5c5dbacbbe920bbaee03a64da13bc70f1b141b04d072af"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "eed1637df3322594e46a9748deef1e3276e01614ed6deacf5b26b56b0e6ac6d4"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "5b0f7971a32058bae6a0eafaf61099adba357f12004c0639239b1c7a32438f50"
      }
     ]
    }
