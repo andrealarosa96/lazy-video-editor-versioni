@@ -2,6 +2,36 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.14.0",
+    "ramo": "v0.14.0",
+    "novita": [
+     "Video YouTube montati meglio: fasce del tuo brand, schemi, scene 3D e zoom sulle frasi forti",
+     "Assaggio della frase più forte all'inizio e cartello con il titolo",
+     "Inviti che cambiano: iscrizione, Instagram, like, commenti o consulenza",
+     "Le scritte non coprono più il volto nei video orizzontali"
+    ],
+    "mb": 176,
+    "sha256": "a0521aaf9592a7bccafc02a34367dd2c1d23c0ec685e0b075e010eb337cabf21",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "0098f5de61a871dc8303e9a34275de338962fde22e3a69496a2fc2687a4422c1"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "652c2f5a5dff4f64f2e6888f7afdfa5fdbf7d9b436d95fe569110540e9827c9a"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "440261b5e913ac96b8096cee52e71ad9082b068ea2cff0735de4403b51785861"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "6edd587fba2dc216018c396b4b07daa04007c563fad81d3e0d3730861ce00767"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.13.2",
     "ramo": "v0.13.2",
     "novita": [
@@ -28,36 +58,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "7ebf122f851f6955415c3fe7e74174257595e8738ec78d4a78852fc01391e157"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.13.1",
-    "ramo": "v0.13.1",
-    "novita": [
-     "Stile nuovo Reel 3D: bilance, muri di ore, telefoni e conti che raccontano quello che dici",
-     "Prima di montare ti chiede come lo vuoi: scopo, ritmo, quanto ti vuoi vedere, sottotitoli, musica e invito finale. La volta dopo trovi già le tue risposte",
-     "Sottotitoli accesi anche nei video orizzontali",
-     "Il video finito si guarda dentro il programma"
-    ],
-    "mb": 176,
-    "sha256": "b095c798d477810a5d1185e9aea341101e7e000428a887e4c9c2f0c39c5b4971",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "835cea8bff14fc5700a4daf544174c5189a4c149be9d3067034a4f897917278c"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "713f4850b31e250fdfb6166d4b6eae0c4bf11d8cdc2934fc6a005f754ffba0e8"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "3d405a2756ac9257159843b088dccf0c61f7302d73578db917a356aa86ceb592"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "daef2b7fd28fba2f805da4f1989c0eb165125903e32ce1e2668c65780a2e99ba"
      }
     ]
    }
@@ -128,6 +128,40 @@
  "mac-arm64": {
   "prova": {
    "ora": {
+    "versione": "0.14.0",
+    "ramo": "v0.14.0",
+    "novita": [
+     "Video YouTube montati meglio: fasce del tuo brand, schemi, scene 3D e zoom sulle frasi forti",
+     "Assaggio della frase più forte all'inizio e cartello con il titolo",
+     "Inviti che cambiano: iscrizione, Instagram, like, commenti o consulenza",
+     "Le scritte non coprono più il volto nei video orizzontali"
+    ],
+    "mb": 200,
+    "sha256": "9ff3b234ddcf23960e9245456c530c8c49dae26e0ebb1a04701fbcea75f88b67",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "b130c24e554004e933b88c62d3f95ebcf7579fc5c113ee2afa265342fd1fd455"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "ef7cf751c2a5e0af1990e4a2eaf1f79e1ab7b046f1781bbd77ad1315af01bc90"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "ecada77b8337602fb3845212dc911913c67e9b30e5f1613f1adc1ef18ebac609"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "acee4e19d82bcf2956a84be8084e5c0092c6157032ef0b97be6b44e133a320d6"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "4ee557111c2b7d720edf1a96e8c7b68feab806c0622d355a49fd045704723792"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.13.2",
     "ramo": "v0.13.2",
     "novita": [
@@ -158,40 +192,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "27d4449a884bc8a271d7f03e1c67c7bd62b6ecd2443824d4074d1a146395babf"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.13.1",
-    "ramo": "v0.13.1",
-    "novita": [
-     "Stile nuovo Reel 3D: bilance, muri di ore, telefoni e conti che raccontano quello che dici",
-     "Prima di montare ti chiede come lo vuoi: scopo, ritmo, quanto ti vuoi vedere, sottotitoli, musica e invito finale. La volta dopo trovi già le tue risposte",
-     "Sottotitoli accesi anche nei video orizzontali",
-     "Il video finito si guarda dentro il programma"
-    ],
-    "mb": 200,
-    "sha256": "9ca424a844dd70b5907066f7a5bec58218573dbe3e8781a4b6802532c0903eee",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "bc8767415f35266e088e5adfea6d03fcddd5112f19a77c2c4caafac773180537"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "106328024821205c82ec0334ea02d2f06a594371cd232fa6848642d53b3c4f49"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "f9549633ecab886929f4e66bfa8badc6750fbc8e8382712caff2deef28bb7d21"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "bd9a3f3703e68f2418a9d7f9c5a14e131707129b565b9764bb940b963831c865"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "8cb4f522c421e4b570e3fc09d5683fa024bce94b2c9bffb35bac054b812ddded"
      }
     ]
    }
@@ -270,6 +270,40 @@
  "mac-x64": {
   "prova": {
    "ora": {
+    "versione": "0.14.0",
+    "ramo": "v0.14.0",
+    "novita": [
+     "Video YouTube montati meglio: fasce del tuo brand, schemi, scene 3D e zoom sulle frasi forti",
+     "Assaggio della frase più forte all'inizio e cartello con il titolo",
+     "Inviti che cambiano: iscrizione, Instagram, like, commenti o consulenza",
+     "Le scritte non coprono più il volto nei video orizzontali"
+    ],
+    "mb": 223,
+    "sha256": "219e91b2516fbc83644b7db592f2727932a7d37fb514612f264964c596ea069d",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "2907a4bd8c3dbd238dd85588d67a3971c4ff883b4300b2500bb4b439d70c2e04"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "39aae7254c78ea9d1b8446aa5428bf6f1eb8b7e018181395cd7efdc2dbf027bc"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "4ab3ad7e36bb05bbb2ce116491961fd1d76acc4e2dec3686fc0ce12011764e50"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "d6729140712c087757419f36f1323ae01b4c4b6ac0fcdf9bc0e2c792bcfa7477"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "2181441fdf572c4c3a9c2a003c55ffa48f9df38ec37c7cbbd517e6b8fa313a1d"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.13.2",
     "ramo": "v0.13.2",
     "novita": [
@@ -300,40 +334,6 @@
      {
       "file": "mac-x64-05.bin",
       "sha256": "f4b992ea345d781cccff7b9aff9a2dedafcfb80e5b884877d2ba354badb21e3c"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.13.1",
-    "ramo": "v0.13.1",
-    "novita": [
-     "Stile nuovo Reel 3D: bilance, muri di ore, telefoni e conti che raccontano quello che dici",
-     "Prima di montare ti chiede come lo vuoi: scopo, ritmo, quanto ti vuoi vedere, sottotitoli, musica e invito finale. La volta dopo trovi già le tue risposte",
-     "Sottotitoli accesi anche nei video orizzontali",
-     "Il video finito si guarda dentro il programma"
-    ],
-    "mb": 223,
-    "sha256": "4374faf6f0999caec4775ae8c84f2953f8497bb75787f94babd855f33afd7f71",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "fa02068a63f219bc71506021a6ef3efce2545e4a86956f63a143d9e374d15e1a"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "99d03bcd8b46778c8019871f2b12c8c0530e0d11c65ab73d77c09d3b2c6bc662"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "00a6d716433ec378aef56d32314060431c402797b84862703bb905ef2bb7d146"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "8bfc818eb8d2a0ba5655f5703f1e950434a488ab14cab45993e96beb4f4c7c03"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "d5ee739d5cda7bdf056f0ad56a46bc62655f30317ae98eba5eb97aa178da7dcc"
      }
     ]
    }
