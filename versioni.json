@@ -2,6 +2,36 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.13.2",
+    "ramo": "v0.13.2",
+    "novita": [
+     "Stile nuovo Reel 3D: bilance, muri di ore, telefoni e conti che raccontano quello che dici",
+     "Prima di montare ti chiede come lo vuoi: scopo, ritmo, quanto ti vuoi vedere, sottotitoli, musica e invito finale. La volta dopo trovi già le tue risposte",
+     "Sottotitoli accesi anche nei video orizzontali",
+     "Il video finito si guarda dentro il programma"
+    ],
+    "mb": 176,
+    "sha256": "2b443b3e9ceddb584ce6eb157b2d9e391165c202505e3c962adb7fc3397f3c4a",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "57a9e98b54352b99689b88c3041a6fd8e262188008f877e347447576122b18ff"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "7685e5d0bad74cd006e9af60ac70db4b5a2a50aac5f20eb2ce98351dbe27af6e"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "251dc7424fc61a2fbf62c4213897664764c790ea8cde3fcc78b640ad405d6056"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "7ebf122f851f6955415c3fe7e74174257595e8738ec78d4a78852fc01391e157"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.13.1",
     "ramo": "v0.13.1",
     "novita": [
@@ -28,36 +58,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "daef2b7fd28fba2f805da4f1989c0eb165125903e32ce1e2668c65780a2e99ba"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.13.0",
-    "ramo": "v0.13.0",
-    "novita": [
-     "Stile nuovo Reel 3D: bilance, muri di ore, telefoni e conti che raccontano quello che dici",
-     "Prima di montare ti chiede come lo vuoi: scopo, ritmo, quanto ti vuoi vedere, sottotitoli, musica e invito finale. La volta dopo trovi già le tue risposte",
-     "Sottotitoli accesi anche nei video orizzontali",
-     "Il video finito si guarda dentro il programma"
-    ],
-    "mb": 176,
-    "sha256": "c3c02c2b759db71e466d5108e9414689d4694287c3757fcd266d9980df58dcb4",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "ea465ce66c3207b69c6c9c7658569679e7fd4f81ded7905d005f9ea0915929d2"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "37c8849fd3c1325ecee2e9eff3e438c41b524d008d433b6c0af28ab50ab627dc"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "899519c1cb585a5225821800cb668eecda87b61b325dda31fac636ddda12e7b4"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "a07029c45de2b6e777fc64dded3576ac011d0ea6f2b4dd2995d69af65ddb6f4d"
      }
     ]
    }
@@ -128,6 +128,40 @@
  "mac-arm64": {
   "prova": {
    "ora": {
+    "versione": "0.13.2",
+    "ramo": "v0.13.2",
+    "novita": [
+     "Stile nuovo Reel 3D: bilance, muri di ore, telefoni e conti che raccontano quello che dici",
+     "Prima di montare ti chiede come lo vuoi: scopo, ritmo, quanto ti vuoi vedere, sottotitoli, musica e invito finale. La volta dopo trovi già le tue risposte",
+     "Sottotitoli accesi anche nei video orizzontali",
+     "Il video finito si guarda dentro il programma"
+    ],
+    "mb": 200,
+    "sha256": "b2a6726e422cd6145b8aee9454208e2f0c7de1afb6f84a23bef0c2c09eb2f092",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "548e987100cf110d9d0b58e719c51895c5a2b648876350506a6e6a14abf791ed"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "14de27aa7f7279c6681c5cc8585f2a18a1f14fad678fa00aecc43ca5662912fc"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "e3dea91c3a4cbb2abb6aac895043d806f734bbf3f2b44bdb56203398a12aec3f"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "dfb518c986db5bae7b68258a2431af39477c1078169e74106e2b75394f39710d"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "27d4449a884bc8a271d7f03e1c67c7bd62b6ecd2443824d4074d1a146395babf"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.13.1",
     "ramo": "v0.13.1",
     "novita": [
@@ -158,40 +192,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "8cb4f522c421e4b570e3fc09d5683fa024bce94b2c9bffb35bac054b812ddded"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.13.0",
-    "ramo": "v0.13.0",
-    "novita": [
-     "Stile nuovo Reel 3D: bilance, muri di ore, telefoni e conti che raccontano quello che dici",
-     "Prima di montare ti chiede come lo vuoi: scopo, ritmo, quanto ti vuoi vedere, sottotitoli, musica e invito finale. La volta dopo trovi già le tue risposte",
-     "Sottotitoli accesi anche nei video orizzontali",
-     "Il video finito si guarda dentro il programma"
-    ],
-    "mb": 200,
-    "sha256": "93b4bb0ab81387c33c03c29963255541fb1951da194d57fa08c7a7185329922b",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "ded9fc0f165681f9997e605241de6677eb33d32f9aa02a71b899b2abe0d83f8f"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "0aa204b5dcf102eaf74ffa042e2f3f8a5e1f2ba32dd1d619a2c7d26ccfe99d35"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "f07123e4b7634fecd9ab6ccf40ce668c2cf79bf971c14d233db3e3356517cae3"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "9b3525c4ec571cc783ea220d3543829ea91dda07ba7cb884261c3099fc3c521f"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "fe8471fa27f2a8e3ad164353c06dcb6c8a2825f6fe875c28bede206bb67bb8a5"
      }
     ]
    }
@@ -270,6 +270,40 @@
  "mac-x64": {
   "prova": {
    "ora": {
+    "versione": "0.13.2",
+    "ramo": "v0.13.2",
+    "novita": [
+     "Stile nuovo Reel 3D: bilance, muri di ore, telefoni e conti che raccontano quello che dici",
+     "Prima di montare ti chiede come lo vuoi: scopo, ritmo, quanto ti vuoi vedere, sottotitoli, musica e invito finale. La volta dopo trovi già le tue risposte",
+     "Sottotitoli accesi anche nei video orizzontali",
+     "Il video finito si guarda dentro il programma"
+    ],
+    "mb": 223,
+    "sha256": "c0ed2dd970ed8ef5286d4efd77d0b8e86114fafd68d5947af8b59362643259c5",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "2dadefc170468831e57f1982c07e28d4aafc778d52dc3d62000b5a111ce03f67"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "1c871d7fec74c27d808dda99c4637ad38584dbad2e951e3d63d3cbb943fc507f"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "42e8c3a1ca4f17474a589f42eee03638a6010c5ec9032561868207949b73736f"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "50c497d46d7072c8d2ab7d6823f09b4b7508abc37c06805e9425bde8aaac8664"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "f4b992ea345d781cccff7b9aff9a2dedafcfb80e5b884877d2ba354badb21e3c"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.13.1",
     "ramo": "v0.13.1",
     "novita": [
@@ -300,40 +334,6 @@
      {
       "file": "mac-x64-05.bin",
       "sha256": "d5ee739d5cda7bdf056f0ad56a46bc62655f30317ae98eba5eb97aa178da7dcc"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.13.0",
-    "ramo": "v0.13.0",
-    "novita": [
-     "Stile nuovo Reel 3D: bilance, muri di ore, telefoni e conti che raccontano quello che dici",
-     "Prima di montare ti chiede come lo vuoi: scopo, ritmo, quanto ti vuoi vedere, sottotitoli, musica e invito finale. La volta dopo trovi già le tue risposte",
-     "Sottotitoli accesi anche nei video orizzontali",
-     "Il video finito si guarda dentro il programma"
-    ],
-    "mb": 223,
-    "sha256": "e5765dc189be951278ca68f51deeb9ec460a0904bc80cdde7dfec382e71a3327",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "3e57206d9517c73044a924bb4b9071e6ac8f2be2cf86f74f2a9e8f8b0da0f8d6"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "95265aa06da1f92c21e3ea4bb833b89a00d037b6eb4c2f7de87d0ea7aef8122b"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "b7f55af7511e956ebc7df97ae25a3a6fbcd9ba5b5db5fdfbd03d827515427026"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "24c5cafa3660d2e7cd4a05d3fe02eed918087bbf1108939e4f9f6ec480668524"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "5ba9bf5bfa16bd732b7ea846224f559d8e29090c4452d4a7dc2c99db2229f38c"
      }
     ]
    }
