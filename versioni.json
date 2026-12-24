@@ -2,6 +2,37 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.14.4",
+    "ramo": "v0.14.4",
+    "novita": [
+     "Video YouTube montati meglio: fasce del tuo brand, schemi, scene 3D e zoom sulle frasi forti",
+     "Assaggio della frase più forte all'inizio e cartello con il titolo",
+     "Inviti che cambiano: iscrizione, Instagram, like, commenti o consulenza",
+     "Niente tratti lunghi senza grafica: l'assistente ricontrolla i vuoti",
+     "Le scritte non coprono più il volto nei video orizzontali"
+    ],
+    "mb": 176,
+    "sha256": "f886abccb90e3e858ff61ba7ebaeac735d46413836577cde6aa440b631fb435f",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "ffa95838e0c0c044da85b3a7305d8cda700eb6b5b53eda4a3282790f6664d2eb"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "1bf28ed9631414375711be3317b3d4444befa368f6b0afed1eb0892ee4239940"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "db03668f9309f0031bfae69991f2114320eabf2131d30209039fd8e3cc2426c5"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "76f913f4fcc996e182374af8c4c3c95a2fac59be6696dc9143e953e9dca01678"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.14.3",
     "ramo": "v0.14.3",
     "novita": [
@@ -29,37 +60,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "1347f259b4ed9427566f1f8fb56c930b4a8ef1758183bc283fe63998d626173d"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.14.2",
-    "ramo": "v0.14.2",
-    "novita": [
-     "Video YouTube montati meglio: fasce del tuo brand, schemi, scene 3D e zoom sulle frasi forti",
-     "Assaggio della frase più forte all'inizio e cartello con il titolo",
-     "Inviti che cambiano: iscrizione, Instagram, like, commenti o consulenza",
-     "Niente tratti lunghi senza grafica: l'assistente ricontrolla i vuoti",
-     "Le scritte non coprono più il volto nei video orizzontali"
-    ],
-    "mb": 176,
-    "sha256": "4b0124ea315a10a4b99043439fcc533b9c649bb188078bd82f39718ed508728e",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "ae95edea6f36a39b1282bb6525539f2c080937666f7e2ce1dfcbb630be7a330b"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "6190efc4ff24b33d43232e0e21965e741b794bd63c1ce22853896541b375111a"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "2553b5eb1207592888b06ba751194c0cbe5ce2ad3369def1492b11c340b150af"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "dc4ca721e667ddc6fbe4cbd80b21440be3db30448e2717bf57e56d71e661559c"
      }
     ]
    }
@@ -130,6 +130,41 @@
  "mac-arm64": {
   "prova": {
    "ora": {
+    "versione": "0.14.4",
+    "ramo": "v0.14.4",
+    "novita": [
+     "Video YouTube montati meglio: fasce del tuo brand, schemi, scene 3D e zoom sulle frasi forti",
+     "Assaggio della frase più forte all'inizio e cartello con il titolo",
+     "Inviti che cambiano: iscrizione, Instagram, like, commenti o consulenza",
+     "Niente tratti lunghi senza grafica: l'assistente ricontrolla i vuoti",
+     "Le scritte non coprono più il volto nei video orizzontali"
+    ],
+    "mb": 200,
+    "sha256": "3a77928c8ca2204a1dc4090ce2f9dbeee88c27fe00a6518f2248a105d0e544a1",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "f4b16608b4ab879a7b8b4ccfe3027b8e7c250f327aa8eae42fb3b6b4cf1f2418"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "60ff6a30a4e5d30ed567acf0044caa3c0f1810aabea167a1bb16a84695ed0a31"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "67878cf4d39d3d56ce78316cbb703e9212bbdf8c160dfa12f96fdf7a6a1ffc4b"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "64eb1f0667b8ef6f52090f77e215a2cf0f4268e61d461419cafb164db3723478"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "256deb6686db050677f419c1db0fe6a9df55bcfd08384d5584eba6744a5ee779"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.14.3",
     "ramo": "v0.14.3",
     "novita": [
@@ -161,41 +196,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "771cb18e224fca2e77253b8c04ddc1707284de2b0c0c410be5f68f8be04de311"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.14.2",
-    "ramo": "v0.14.2",
-    "novita": [
-     "Video YouTube montati meglio: fasce del tuo brand, schemi, scene 3D e zoom sulle frasi forti",
-     "Assaggio della frase più forte all'inizio e cartello con il titolo",
-     "Inviti che cambiano: iscrizione, Instagram, like, commenti o consulenza",
-     "Niente tratti lunghi senza grafica: l'assistente ricontrolla i vuoti",
-     "Le scritte non coprono più il volto nei video orizzontali"
-    ],
-    "mb": 200,
-    "sha256": "8a29c05e57188e0a1694878b27b9e7d4315c685b9c6b90c1f21b468e399ea9f2",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "95a600ad27ad69b242b5dcef305e46363bbd9a67616f638cdeb2ed06683c737e"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "44db0bb439b6855017902842fa0fcc99626db3d25eb244eca20e5e62a8139d84"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "3f41ac5e192e398d154dd52eeec4f7c4f9beb9358930b071acf8744607a7aee9"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "88da25de87664a008ff0ac1fb043cb6564a746032f2513dd40ff4fab842bdd4b"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "4a7ace47256703b02af1c2a498c1e41f576407c2ca028a416822ca69a3a6b319"
      }
     ]
    }
@@ -274,6 +274,41 @@
  "mac-x64": {
   "prova": {
    "ora": {
+    "versione": "0.14.4",
+    "ramo": "v0.14.4",
+    "novita": [
+     "Video YouTube montati meglio: fasce del tuo brand, schemi, scene 3D e zoom sulle frasi forti",
+     "Assaggio della frase più forte all'inizio e cartello con il titolo",
+     "Inviti che cambiano: iscrizione, Instagram, like, commenti o consulenza",
+     "Niente tratti lunghi senza grafica: l'assistente ricontrolla i vuoti",
+     "Le scritte non coprono più il volto nei video orizzontali"
+    ],
+    "mb": 223,
+    "sha256": "64e5c364c24c8f7dcfe17dcc8305b1888fe6ae5a2c639362ae5d3bba4859b33f",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "a912d8e2ed9c2f6ea709f0c8b05c52fc6e8080484a9776bd4cf73122a86732ad"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "7754739c430a77c9bce9fa9a667cf3274437254539baa98da38b45dfeb09816b"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "dbe52cc126d124b2293bad2f187a733cf193af74c50fe978e0a62cda4b39ff84"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "84b49abb71135a09e73be09bd743138cdeb71702888227853042ba6473df9429"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "08371c9a7a9220f574a972eb9c242a9214b2624047a7667d0411dd832661b621"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.14.3",
     "ramo": "v0.14.3",
     "novita": [
@@ -305,41 +340,6 @@
      {
       "file": "mac-x64-05.bin",
       "sha256": "85ff1a06f524e6e18841cb32a010ba8bf46dd1624c5576606b13663bf7987e91"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.14.2",
-    "ramo": "v0.14.2",
-    "novita": [
-     "Video YouTube montati meglio: fasce del tuo brand, schemi, scene 3D e zoom sulle frasi forti",
-     "Assaggio della frase più forte all'inizio e cartello con il titolo",
-     "Inviti che cambiano: iscrizione, Instagram, like, commenti o consulenza",
-     "Niente tratti lunghi senza grafica: l'assistente ricontrolla i vuoti",
-     "Le scritte non coprono più il volto nei video orizzontali"
-    ],
-    "mb": 223,
-    "sha256": "d9065ea92ab675ad1ac091cd92fa724d46ad13618b598f83ddece643d453184f",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "961ecdfd6f491961614f44df076b4729abfac75664761126a725ca443a036cd8"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "1efa2c3df8a53fac1cf2596467edfbfd6f6623919d3daf7a6d064f4c423b59b0"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "dd7380d5e307246b8149764cc7f4ee269b990f39ef32a7e98324bb7bea86ffa7"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "9bbeeab396a98864c6b4a4bb5456fce883f05d106556af2063cc7ae7ef63c087"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "9917d0521f5fb33921f24ed5d83bdf20a55d8b76810d8e47bd38d6090110387d"
      }
     ]
    }
