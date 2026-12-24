@@ -64,6 +64,36 @@
   },
   "clienti": {
    "ora": {
+    "versione": "0.12.2",
+    "ramo": "v0.12.2",
+    "novita": [
+     "Capisce il discorso: con Gemini collegato corregge le parole, sceglie titolo, capitoli e scene",
+     "Toglie da solo le prove di microfono e le frasi ripetute. Vedi cosa ha tolto e lo rimetti con un clic",
+     "Se spieghi con una lavagna alle spalle non la copre più",
+     "Meno scritte inutili nei video orizzontali e b-roll più pertinenti"
+    ],
+    "mb": 176,
+    "sha256": "e6be66d4baca9c431bbe41795593e0185dd0252cfd851f71dee9fe37ff5ce52a",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "78a629d6fdf4c6797f54b2372836beaf77ab72e8086f9cc340abbd505ff6fd39"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "ac8f83edb30871f3854fcd139a0ef4f0c1d712d6f04f91b9e13a4ea6d50982bc"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "c503397d8d7770591427e4e8469f3c1c04bec13eab17127d7d9f25d10edd84bf"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "1a92474580531c960dfc8051f7cee14894fb780b657defcfb98f750081cee239"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.11.1",
     "ramo": "v0.11.1",
     "novita": [
@@ -90,36 +120,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "8c95312bed102a5a934f8f604808570a5aeb3c6aca81caee950e142eccf9cf37"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.10.1",
-    "ramo": "v0.10.1",
-    "novita": [
-     "Importa lo stile di un video che ti piace, o creane uno tuo",
-     "Scene nuove: foglio con la penna, profilo a tappe, profili tutti uguali, muro di persone, taglio con la lama",
-     "Avatar HeyGen mosso dalla tua voce registrata",
-     "I conti restano leggibili accanto al logo sulla maglia"
-    ],
-    "mb": 176,
-    "sha256": "12ae3c10764128471723c82d6d8eacc1503d5be0a86ed5c45dcd97813b650885",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "64386e8a57b6d914408878295d447b642de9ce25dadbb6486ba50d436509f462"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "0303e400f2bbbec995e6fe73909e01e827201939494858507d5cb1550b11ac4b"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "98b7272ab954240614d59a2290d0587cc1111569122641961a86245ba11281b7"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "db2a078a53c395f91d8c4f938a513268b87b4138725b7eccb4244ac02913783a"
      }
     ]
    }
@@ -198,6 +198,40 @@
   },
   "clienti": {
    "ora": {
+    "versione": "0.12.2",
+    "ramo": "v0.12.2",
+    "novita": [
+     "Capisce il discorso: con Gemini collegato corregge le parole, sceglie titolo, capitoli e scene",
+     "Toglie da solo le prove di microfono e le frasi ripetute. Vedi cosa ha tolto e lo rimetti con un clic",
+     "Se spieghi con una lavagna alle spalle non la copre più",
+     "Meno scritte inutili nei video orizzontali e b-roll più pertinenti"
+    ],
+    "mb": 200,
+    "sha256": "fd19e73c3b7fb98e62b3d56f1e179e1b2b6924b26ef03b3e19f05c04fbb98c51",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "0daf9b3d4d228f3824008b4b1ba92b9a1dbb03bf4518d8e41540343040ef9fd1"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "64a3513d6c28024fad9e404f6796a5385a5c2d91d43e5481500d96bb64cd576b"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "753a94e1f4cb30119ed97351ed0986cc2cd7e994643b604845488e8bd7eb58c7"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "3e2d3cc58c9487433bc9e1c779ce0a624abe79fc22dac563c540ff5879da68b7"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "f77ba3b40c2140282e5afdd4ca009bff36aa24c1828da88c8d8bea47ab01d00d"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.11.1",
     "ramo": "v0.11.1",
     "novita": [
@@ -228,40 +262,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "e07459cac4a064bfd350e0663017d39838f0c371a03f96e22ad3cdbb7f536d32"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.10.1",
-    "ramo": "v0.10.1",
-    "novita": [
-     "Importa lo stile di un video che ti piace, o creane uno tuo",
-     "Scene nuove: foglio con la penna, profilo a tappe, profili tutti uguali, muro di persone, taglio con la lama",
-     "Avatar HeyGen mosso dalla tua voce registrata",
-     "I conti restano leggibili accanto al logo sulla maglia"
-    ],
-    "mb": 200,
-    "sha256": "0ff5272176df74ab213b8f307c6a0992376d7a8ff6e5ffc4cf804211cea4b2f5",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "b5ddc50176b06641bd43dabfe29e5dc95d564cb4e90d93f87a859048279890e6"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "c1d3153539d662e68b4ec7d3415a80ced8e4faeb99ebaf4a3f0d6de383cb5f64"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "4ed17841eb1afc72e9a55c6ced755a92450a2eb63a4f405501b5e818f67321e7"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "f529c86a07a0d709b3ec7bea9cb498239e5cc08460c01a4c992eafd1475c3e43"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "379e4030e8a16189b875546805d6f602e0dde4f019d6c459bb73ff5c10652119"
      }
     ]
    }
@@ -340,6 +340,40 @@
   },
   "clienti": {
    "ora": {
+    "versione": "0.12.2",
+    "ramo": "v0.12.2",
+    "novita": [
+     "Capisce il discorso: con Gemini collegato corregge le parole, sceglie titolo, capitoli e scene",
+     "Toglie da solo le prove di microfono e le frasi ripetute. Vedi cosa ha tolto e lo rimetti con un clic",
+     "Se spieghi con una lavagna alle spalle non la copre più",
+     "Meno scritte inutili nei video orizzontali e b-roll più pertinenti"
+    ],
+    "mb": 223,
+    "sha256": "7a11575f80838174a338f5addc63a5ca00314b7106d7afb6d19f26c343901091",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "7b9b955e26c1192f47983b264ab8285f109beefbb0ded38a98656766cfdd7d60"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "e340ad0cf3cf5885bed2e761270ea18f58164f20348bbf1f0dbd1bc483c830e2"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "8724d0cb73f2e5dd060bfba550a48afe0a3b2c62f7e23429dcb07019511b078f"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "e9190bd5e403f729c3987ff1ef5ebc04362d9d70903d077e050cc6ff0dcc04ab"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "ead8f220b6eb4e61fa72cb41dfc8a0767e447055e9b7085bbc07935eac25d7ba"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.11.1",
     "ramo": "v0.11.1",
     "novita": [
@@ -370,40 +404,6 @@
      {
       "file": "mac-x64-05.bin",
       "sha256": "5b0f7971a32058bae6a0eafaf61099adba357f12004c0639239b1c7a32438f50"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.10.1",
-    "ramo": "v0.10.1",
-    "novita": [
-     "Importa lo stile di un video che ti piace, o creane uno tuo",
-     "Scene nuove: foglio con la penna, profilo a tappe, profili tutti uguali, muro di persone, taglio con la lama",
-     "Avatar HeyGen mosso dalla tua voce registrata",
-     "I conti restano leggibili accanto al logo sulla maglia"
-    ],
-    "mb": 223,
-    "sha256": "9f3acbbc9c2a2c24dfce57a0aefaefde92d026c11991593597bb84d6e5488e3a",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "387520b81dcb7a0518b57abce3959daeb385c0cec97fba29b0bccf4bb380255b"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "14bd2dc3b013d5b0bcc7b87c4c3a3c4f5ea6fce12b7fa1b216d46e86ae8fb82e"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "89791d4a75e54a4f6ce92959e0c67bb3cc801ef061c813fa66139883b288f0e2"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "8640c331dd5d97c41bd09fa59e7c600699bc04ad369da1564393ba9d34b523b4"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "f2a17d38bafe04298af246e8a246a7f216ccbcf4136b0843a12fd755413eb5a5"
      }
     ]
    }
