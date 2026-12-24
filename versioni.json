@@ -66,6 +66,37 @@
   },
   "clienti": {
    "ora": {
+    "versione": "0.14.4",
+    "ramo": "v0.14.4",
+    "novita": [
+     "Video YouTube montati meglio: fasce del tuo brand, schemi, scene 3D e zoom sulle frasi forti",
+     "Assaggio della frase più forte all'inizio e cartello con il titolo",
+     "Inviti che cambiano: iscrizione, Instagram, like, commenti o consulenza",
+     "Niente tratti lunghi senza grafica: l'assistente ricontrolla i vuoti",
+     "Le scritte non coprono più il volto nei video orizzontali"
+    ],
+    "mb": 176,
+    "sha256": "f886abccb90e3e858ff61ba7ebaeac735d46413836577cde6aa440b631fb435f",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "ffa95838e0c0c044da85b3a7305d8cda700eb6b5b53eda4a3282790f6664d2eb"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "1bf28ed9631414375711be3317b3d4444befa368f6b0afed1eb0892ee4239940"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "db03668f9309f0031bfae69991f2114320eabf2131d30209039fd8e3cc2426c5"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "76f913f4fcc996e182374af8c4c3c95a2fac59be6696dc9143e953e9dca01678"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.13.2",
     "ramo": "v0.13.2",
     "novita": [
@@ -92,36 +123,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "7ebf122f851f6955415c3fe7e74174257595e8738ec78d4a78852fc01391e157"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.12.2",
-    "ramo": "v0.12.2",
-    "novita": [
-     "Capisce il discorso: con Gemini collegato corregge le parole, sceglie titolo, capitoli e scene",
-     "Toglie da solo le prove di microfono e le frasi ripetute. Vedi cosa ha tolto e lo rimetti con un clic",
-     "Se spieghi con una lavagna alle spalle non la copre più",
-     "Meno scritte inutili nei video orizzontali e b-roll più pertinenti"
-    ],
-    "mb": 176,
-    "sha256": "e6be66d4baca9c431bbe41795593e0185dd0252cfd851f71dee9fe37ff5ce52a",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "78a629d6fdf4c6797f54b2372836beaf77ab72e8086f9cc340abbd505ff6fd39"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "ac8f83edb30871f3854fcd139a0ef4f0c1d712d6f04f91b9e13a4ea6d50982bc"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "c503397d8d7770591427e4e8469f3c1c04bec13eab17127d7d9f25d10edd84bf"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "1a92474580531c960dfc8051f7cee14894fb780b657defcfb98f750081cee239"
      }
     ]
    }
@@ -202,6 +203,41 @@
   },
   "clienti": {
    "ora": {
+    "versione": "0.14.4",
+    "ramo": "v0.14.4",
+    "novita": [
+     "Video YouTube montati meglio: fasce del tuo brand, schemi, scene 3D e zoom sulle frasi forti",
+     "Assaggio della frase più forte all'inizio e cartello con il titolo",
+     "Inviti che cambiano: iscrizione, Instagram, like, commenti o consulenza",
+     "Niente tratti lunghi senza grafica: l'assistente ricontrolla i vuoti",
+     "Le scritte non coprono più il volto nei video orizzontali"
+    ],
+    "mb": 200,
+    "sha256": "3a77928c8ca2204a1dc4090ce2f9dbeee88c27fe00a6518f2248a105d0e544a1",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "f4b16608b4ab879a7b8b4ccfe3027b8e7c250f327aa8eae42fb3b6b4cf1f2418"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "60ff6a30a4e5d30ed567acf0044caa3c0f1810aabea167a1bb16a84695ed0a31"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "67878cf4d39d3d56ce78316cbb703e9212bbdf8c160dfa12f96fdf7a6a1ffc4b"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "64eb1f0667b8ef6f52090f77e215a2cf0f4268e61d461419cafb164db3723478"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "256deb6686db050677f419c1db0fe6a9df55bcfd08384d5584eba6744a5ee779"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.13.2",
     "ramo": "v0.13.2",
     "novita": [
@@ -232,40 +268,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "27d4449a884bc8a271d7f03e1c67c7bd62b6ecd2443824d4074d1a146395babf"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.12.2",
-    "ramo": "v0.12.2",
-    "novita": [
-     "Capisce il discorso: con Gemini collegato corregge le parole, sceglie titolo, capitoli e scene",
-     "Toglie da solo le prove di microfono e le frasi ripetute. Vedi cosa ha tolto e lo rimetti con un clic",
-     "Se spieghi con una lavagna alle spalle non la copre più",
-     "Meno scritte inutili nei video orizzontali e b-roll più pertinenti"
-    ],
-    "mb": 200,
-    "sha256": "fd19e73c3b7fb98e62b3d56f1e179e1b2b6924b26ef03b3e19f05c04fbb98c51",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "0daf9b3d4d228f3824008b4b1ba92b9a1dbb03bf4518d8e41540343040ef9fd1"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "64a3513d6c28024fad9e404f6796a5385a5c2d91d43e5481500d96bb64cd576b"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "753a94e1f4cb30119ed97351ed0986cc2cd7e994643b604845488e8bd7eb58c7"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "3e2d3cc58c9487433bc9e1c779ce0a624abe79fc22dac563c540ff5879da68b7"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "f77ba3b40c2140282e5afdd4ca009bff36aa24c1828da88c8d8bea47ab01d00d"
      }
     ]
    }
@@ -346,6 +348,41 @@
   },
   "clienti": {
    "ora": {
+    "versione": "0.14.4",
+    "ramo": "v0.14.4",
+    "novita": [
+     "Video YouTube montati meglio: fasce del tuo brand, schemi, scene 3D e zoom sulle frasi forti",
+     "Assaggio della frase più forte all'inizio e cartello con il titolo",
+     "Inviti che cambiano: iscrizione, Instagram, like, commenti o consulenza",
+     "Niente tratti lunghi senza grafica: l'assistente ricontrolla i vuoti",
+     "Le scritte non coprono più il volto nei video orizzontali"
+    ],
+    "mb": 223,
+    "sha256": "64e5c364c24c8f7dcfe17dcc8305b1888fe6ae5a2c639362ae5d3bba4859b33f",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "a912d8e2ed9c2f6ea709f0c8b05c52fc6e8080484a9776bd4cf73122a86732ad"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "7754739c430a77c9bce9fa9a667cf3274437254539baa98da38b45dfeb09816b"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "dbe52cc126d124b2293bad2f187a733cf193af74c50fe978e0a62cda4b39ff84"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "84b49abb71135a09e73be09bd743138cdeb71702888227853042ba6473df9429"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "08371c9a7a9220f574a972eb9c242a9214b2624047a7667d0411dd832661b621"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.13.2",
     "ramo": "v0.13.2",
     "novita": [
@@ -376,40 +413,6 @@
      {
       "file": "mac-x64-05.bin",
       "sha256": "f4b992ea345d781cccff7b9aff9a2dedafcfb80e5b884877d2ba354badb21e3c"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.12.2",
-    "ramo": "v0.12.2",
-    "novita": [
-     "Capisce il discorso: con Gemini collegato corregge le parole, sceglie titolo, capitoli e scene",
-     "Toglie da solo le prove di microfono e le frasi ripetute. Vedi cosa ha tolto e lo rimetti con un clic",
-     "Se spieghi con una lavagna alle spalle non la copre più",
-     "Meno scritte inutili nei video orizzontali e b-roll più pertinenti"
-    ],
-    "mb": 223,
-    "sha256": "7a11575f80838174a338f5addc63a5ca00314b7106d7afb6d19f26c343901091",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "7b9b955e26c1192f47983b264ab8285f109beefbb0ded38a98656766cfdd7d60"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "e340ad0cf3cf5885bed2e761270ea18f58164f20348bbf1f0dbd1bc483c830e2"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "8724d0cb73f2e5dd060bfba550a48afe0a3b2c62f7e23429dcb07019511b078f"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "e9190bd5e403f729c3987ff1ef5ebc04362d9d70903d077e050cc6ff0dcc04ab"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "ead8f220b6eb4e61fa72cb41dfc8a0767e447055e9b7085bbc07935eac25d7ba"
      }
     ]
    }
