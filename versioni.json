@@ -2,6 +2,36 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.13.1",
+    "ramo": "v0.13.1",
+    "novita": [
+     "Stile nuovo Reel 3D: bilance, muri di ore, telefoni e conti che raccontano quello che dici",
+     "Prima di montare ti chiede come lo vuoi: scopo, ritmo, quanto ti vuoi vedere, sottotitoli, musica e invito finale. La volta dopo trovi già le tue risposte",
+     "Sottotitoli accesi anche nei video orizzontali",
+     "Il video finito si guarda dentro il programma"
+    ],
+    "mb": 176,
+    "sha256": "b095c798d477810a5d1185e9aea341101e7e000428a887e4c9c2f0c39c5b4971",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "835cea8bff14fc5700a4daf544174c5189a4c149be9d3067034a4f897917278c"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "713f4850b31e250fdfb6166d4b6eae0c4bf11d8cdc2934fc6a005f754ffba0e8"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "3d405a2756ac9257159843b088dccf0c61f7302d73578db917a356aa86ceb592"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "daef2b7fd28fba2f805da4f1989c0eb165125903e32ce1e2668c65780a2e99ba"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.13.0",
     "ramo": "v0.13.0",
     "novita": [
@@ -28,36 +58,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "a07029c45de2b6e777fc64dded3576ac011d0ea6f2b4dd2995d69af65ddb6f4d"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.12.2",
-    "ramo": "v0.12.2",
-    "novita": [
-     "Capisce il discorso: con Gemini collegato corregge le parole, sceglie titolo, capitoli e scene",
-     "Toglie da solo le prove di microfono e le frasi ripetute. Vedi cosa ha tolto e lo rimetti con un clic",
-     "Se spieghi con una lavagna alle spalle non la copre più",
-     "Meno scritte inutili nei video orizzontali e b-roll più pertinenti"
-    ],
-    "mb": 176,
-    "sha256": "e6be66d4baca9c431bbe41795593e0185dd0252cfd851f71dee9fe37ff5ce52a",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "78a629d6fdf4c6797f54b2372836beaf77ab72e8086f9cc340abbd505ff6fd39"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "ac8f83edb30871f3854fcd139a0ef4f0c1d712d6f04f91b9e13a4ea6d50982bc"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "c503397d8d7770591427e4e8469f3c1c04bec13eab17127d7d9f25d10edd84bf"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "1a92474580531c960dfc8051f7cee14894fb780b657defcfb98f750081cee239"
      }
     ]
    }
@@ -128,6 +128,40 @@
  "mac-arm64": {
   "prova": {
    "ora": {
+    "versione": "0.13.1",
+    "ramo": "v0.13.1",
+    "novita": [
+     "Stile nuovo Reel 3D: bilance, muri di ore, telefoni e conti che raccontano quello che dici",
+     "Prima di montare ti chiede come lo vuoi: scopo, ritmo, quanto ti vuoi vedere, sottotitoli, musica e invito finale. La volta dopo trovi già le tue risposte",
+     "Sottotitoli accesi anche nei video orizzontali",
+     "Il video finito si guarda dentro il programma"
+    ],
+    "mb": 200,
+    "sha256": "9ca424a844dd70b5907066f7a5bec58218573dbe3e8781a4b6802532c0903eee",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "bc8767415f35266e088e5adfea6d03fcddd5112f19a77c2c4caafac773180537"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "106328024821205c82ec0334ea02d2f06a594371cd232fa6848642d53b3c4f49"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "f9549633ecab886929f4e66bfa8badc6750fbc8e8382712caff2deef28bb7d21"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "bd9a3f3703e68f2418a9d7f9c5a14e131707129b565b9764bb940b963831c865"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "8cb4f522c421e4b570e3fc09d5683fa024bce94b2c9bffb35bac054b812ddded"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.13.0",
     "ramo": "v0.13.0",
     "novita": [
@@ -158,40 +192,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "fe8471fa27f2a8e3ad164353c06dcb6c8a2825f6fe875c28bede206bb67bb8a5"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.12.2",
-    "ramo": "v0.12.2",
-    "novita": [
-     "Capisce il discorso: con Gemini collegato corregge le parole, sceglie titolo, capitoli e scene",
-     "Toglie da solo le prove di microfono e le frasi ripetute. Vedi cosa ha tolto e lo rimetti con un clic",
-     "Se spieghi con una lavagna alle spalle non la copre più",
-     "Meno scritte inutili nei video orizzontali e b-roll più pertinenti"
-    ],
-    "mb": 200,
-    "sha256": "fd19e73c3b7fb98e62b3d56f1e179e1b2b6924b26ef03b3e19f05c04fbb98c51",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "0daf9b3d4d228f3824008b4b1ba92b9a1dbb03bf4518d8e41540343040ef9fd1"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "64a3513d6c28024fad9e404f6796a5385a5c2d91d43e5481500d96bb64cd576b"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "753a94e1f4cb30119ed97351ed0986cc2cd7e994643b604845488e8bd7eb58c7"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "3e2d3cc58c9487433bc9e1c779ce0a624abe79fc22dac563c540ff5879da68b7"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "f77ba3b40c2140282e5afdd4ca009bff36aa24c1828da88c8d8bea47ab01d00d"
      }
     ]
    }
@@ -270,6 +270,40 @@
  "mac-x64": {
   "prova": {
    "ora": {
+    "versione": "0.13.1",
+    "ramo": "v0.13.1",
+    "novita": [
+     "Stile nuovo Reel 3D: bilance, muri di ore, telefoni e conti che raccontano quello che dici",
+     "Prima di montare ti chiede come lo vuoi: scopo, ritmo, quanto ti vuoi vedere, sottotitoli, musica e invito finale. La volta dopo trovi già le tue risposte",
+     "Sottotitoli accesi anche nei video orizzontali",
+     "Il video finito si guarda dentro il programma"
+    ],
+    "mb": 223,
+    "sha256": "4374faf6f0999caec4775ae8c84f2953f8497bb75787f94babd855f33afd7f71",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "fa02068a63f219bc71506021a6ef3efce2545e4a86956f63a143d9e374d15e1a"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "99d03bcd8b46778c8019871f2b12c8c0530e0d11c65ab73d77c09d3b2c6bc662"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "00a6d716433ec378aef56d32314060431c402797b84862703bb905ef2bb7d146"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "8bfc818eb8d2a0ba5655f5703f1e950434a488ab14cab45993e96beb4f4c7c03"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "d5ee739d5cda7bdf056f0ad56a46bc62655f30317ae98eba5eb97aa178da7dcc"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.13.0",
     "ramo": "v0.13.0",
     "novita": [
@@ -300,40 +334,6 @@
      {
       "file": "mac-x64-05.bin",
       "sha256": "5ba9bf5bfa16bd732b7ea846224f559d8e29090c4452d4a7dc2c99db2229f38c"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.12.2",
-    "ramo": "v0.12.2",
-    "novita": [
-     "Capisce il discorso: con Gemini collegato corregge le parole, sceglie titolo, capitoli e scene",
-     "Toglie da solo le prove di microfono e le frasi ripetute. Vedi cosa ha tolto e lo rimetti con un clic",
-     "Se spieghi con una lavagna alle spalle non la copre più",
-     "Meno scritte inutili nei video orizzontali e b-roll più pertinenti"
-    ],
-    "mb": 223,
-    "sha256": "7a11575f80838174a338f5addc63a5ca00314b7106d7afb6d19f26c343901091",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "7b9b955e26c1192f47983b264ab8285f109beefbb0ded38a98656766cfdd7d60"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "e340ad0cf3cf5885bed2e761270ea18f58164f20348bbf1f0dbd1bc483c830e2"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "8724d0cb73f2e5dd060bfba550a48afe0a3b2c62f7e23429dcb07019511b078f"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "e9190bd5e403f729c3987ff1ef5ebc04362d9d70903d077e050cc6ff0dcc04ab"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "ead8f220b6eb4e61fa72cb41dfc8a0767e447055e9b7085bbc07935eac25d7ba"
      }
     ]
    }
