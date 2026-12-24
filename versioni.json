@@ -2,6 +2,36 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.12.2",
+    "ramo": "v0.12.2",
+    "novita": [
+     "Capisce il discorso: con Gemini collegato corregge le parole, sceglie titolo, capitoli e scene",
+     "Toglie da solo le prove di microfono e le frasi ripetute. Vedi cosa ha tolto e lo rimetti con un clic",
+     "Se spieghi con una lavagna alle spalle non la copre più",
+     "Meno scritte inutili nei video orizzontali e b-roll più pertinenti"
+    ],
+    "mb": 176,
+    "sha256": "e6be66d4baca9c431bbe41795593e0185dd0252cfd851f71dee9fe37ff5ce52a",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "78a629d6fdf4c6797f54b2372836beaf77ab72e8086f9cc340abbd505ff6fd39"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "ac8f83edb30871f3854fcd139a0ef4f0c1d712d6f04f91b9e13a4ea6d50982bc"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "c503397d8d7770591427e4e8469f3c1c04bec13eab17127d7d9f25d10edd84bf"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "1a92474580531c960dfc8051f7cee14894fb780b657defcfb98f750081cee239"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.12.1",
     "ramo": "v0.12.1",
     "novita": [
@@ -28,36 +58,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "497041be6e3e51b0fcfade6de7122414f5917f41b17eb283a3082d26bbcfa7e4"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.12.0",
-    "ramo": "v0.12.0",
-    "novita": [
-     "Capisce il discorso: con Gemini collegato corregge le parole, sceglie titolo, capitoli e scene",
-     "Toglie da solo le prove di microfono e le frasi ripetute. Vedi cosa ha tolto e lo rimetti con un clic",
-     "Se spieghi con una lavagna alle spalle non la copre più",
-     "Meno scritte inutili nei video orizzontali e b-roll più pertinenti"
-    ],
-    "mb": 176,
-    "sha256": "ad93489f1af156d37664fcb106f3c99e8b6df56a453d82a1c41e4402d6f70381",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "8264f3314c5f7901dbed78a186052d9110b9f8a9d1521d62e3d5e3bee13f73a0"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "c862c4bbffc56b1403add48f29cecfdfd48a17f65506414bf58dbfe3c5acc61d"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "e51ea59734ea4c09504a5b7f40dab0c712468fb88eccbe18062049b96d3d0b06"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "dfadecf48e573b55ec638c2b949fffe06edd65f41810006830ec70e80915b57b"
      }
     ]
    }
@@ -128,6 +128,40 @@
  "mac-arm64": {
   "prova": {
    "ora": {
+    "versione": "0.12.2",
+    "ramo": "v0.12.2",
+    "novita": [
+     "Capisce il discorso: con Gemini collegato corregge le parole, sceglie titolo, capitoli e scene",
+     "Toglie da solo le prove di microfono e le frasi ripetute. Vedi cosa ha tolto e lo rimetti con un clic",
+     "Se spieghi con una lavagna alle spalle non la copre più",
+     "Meno scritte inutili nei video orizzontali e b-roll più pertinenti"
+    ],
+    "mb": 200,
+    "sha256": "fd19e73c3b7fb98e62b3d56f1e179e1b2b6924b26ef03b3e19f05c04fbb98c51",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "0daf9b3d4d228f3824008b4b1ba92b9a1dbb03bf4518d8e41540343040ef9fd1"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "64a3513d6c28024fad9e404f6796a5385a5c2d91d43e5481500d96bb64cd576b"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "753a94e1f4cb30119ed97351ed0986cc2cd7e994643b604845488e8bd7eb58c7"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "3e2d3cc58c9487433bc9e1c779ce0a624abe79fc22dac563c540ff5879da68b7"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "f77ba3b40c2140282e5afdd4ca009bff36aa24c1828da88c8d8bea47ab01d00d"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.12.1",
     "ramo": "v0.12.1",
     "novita": [
@@ -158,40 +192,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "d4739c866a7cbf1071cc271e6c55813977d745d6374d4fd48bf1ff7005d6d336"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.12.0",
-    "ramo": "v0.12.0",
-    "novita": [
-     "Capisce il discorso: con Gemini collegato corregge le parole, sceglie titolo, capitoli e scene",
-     "Toglie da solo le prove di microfono e le frasi ripetute. Vedi cosa ha tolto e lo rimetti con un clic",
-     "Se spieghi con una lavagna alle spalle non la copre più",
-     "Meno scritte inutili nei video orizzontali e b-roll più pertinenti"
-    ],
-    "mb": 200,
-    "sha256": "b81ee3067afa7439f6c30f4d39708717aa072e15a32bc2a572b5a7974e2daa34",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "bd886d61ad4c52da9c7e1f014a434bbf00a619eb9292df3d2f62daaff2ef3775"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "aafb12109930e7b4dc04077e54971952ca94aa55c47324afa8383aabe1e4fc27"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "26cea4c25339c1d0fe7068dc59786ea9b51ab474509d45623d5532d0a1e1cb08"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "4a1bb49bcee64314e1225dde3713aba17e41e332dc64d5da030cf9cd45360c54"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "a7e132b7f26aa9363199618252e102d7388956f5369810f510178976fc7db6cb"
      }
     ]
    }
@@ -270,6 +270,40 @@
  "mac-x64": {
   "prova": {
    "ora": {
+    "versione": "0.12.2",
+    "ramo": "v0.12.2",
+    "novita": [
+     "Capisce il discorso: con Gemini collegato corregge le parole, sceglie titolo, capitoli e scene",
+     "Toglie da solo le prove di microfono e le frasi ripetute. Vedi cosa ha tolto e lo rimetti con un clic",
+     "Se spieghi con una lavagna alle spalle non la copre più",
+     "Meno scritte inutili nei video orizzontali e b-roll più pertinenti"
+    ],
+    "mb": 223,
+    "sha256": "7a11575f80838174a338f5addc63a5ca00314b7106d7afb6d19f26c343901091",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "7b9b955e26c1192f47983b264ab8285f109beefbb0ded38a98656766cfdd7d60"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "e340ad0cf3cf5885bed2e761270ea18f58164f20348bbf1f0dbd1bc483c830e2"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "8724d0cb73f2e5dd060bfba550a48afe0a3b2c62f7e23429dcb07019511b078f"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "e9190bd5e403f729c3987ff1ef5ebc04362d9d70903d077e050cc6ff0dcc04ab"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "ead8f220b6eb4e61fa72cb41dfc8a0767e447055e9b7085bbc07935eac25d7ba"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.12.1",
     "ramo": "v0.12.1",
     "novita": [
@@ -300,40 +334,6 @@
      {
       "file": "mac-x64-05.bin",
       "sha256": "c5ab7a2f3fac5d67f9aa0d4a0a3813906209c389d988f95f3e4b42b68648223c"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.12.0",
-    "ramo": "v0.12.0",
-    "novita": [
-     "Capisce il discorso: con Gemini collegato corregge le parole, sceglie titolo, capitoli e scene",
-     "Toglie da solo le prove di microfono e le frasi ripetute. Vedi cosa ha tolto e lo rimetti con un clic",
-     "Se spieghi con una lavagna alle spalle non la copre più",
-     "Meno scritte inutili nei video orizzontali e b-roll più pertinenti"
-    ],
-    "mb": 223,
-    "sha256": "b557d4d78bbb707879d217e8769ec1de8d3dac61e6dea818788341150d6ad00a",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "01307d130b20f67ca649b0c3d1f9e20663b85e2f45bc664bc4c3be55ebdd241f"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "47ffde2d694ee4eee3119f1406267bfff6580f8268e6085f6bf3f3e2d8780ca3"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "3382a79420dd509f5b9a59678d9a557aae815b1c8c60c4021c9872a4c2bb80c4"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "6a040ae1e499877e65cd737932b6c837cefec9449393a9b29359f51a4ac11d12"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "2cc2ad21568c68262d10d1f469726acb06c7a4ede57e374da7fb2fc58ec3778c"
      }
     ]
    }
