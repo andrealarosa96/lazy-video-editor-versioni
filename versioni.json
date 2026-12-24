@@ -2,6 +2,36 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.11.1",
+    "ramo": "v0.11.1",
+    "novita": [
+     "Modo Semplice: cinque passi per rifinire il video, scena per scena, con altri modi già pronti tra cui scegliere",
+     "Montaggio a mano: velocità e volume dei pezzi, inquadratura, movimento a punti, sottotitoli uno per uno, più musiche",
+     "Video orizzontali per YouTube e video lunghi fino a 40 minuti, con capitoli",
+     "Unisci più video, versioni salvate per tornare indietro, testo del post pronto"
+    ],
+    "mb": 176,
+    "sha256": "53897fec57b047d18edac2ad1be2127e08f992786c30f7a555f864365b18af0f",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "0cded453db429c88764716e8481e75e5a77d06ce75e186b39ce2f91e7b753baa"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "483b2d57b410fccc74543be99b461d92cd87dcf79e0a44b42819d4271c54a0a3"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "cb5d394da578f7556f47f25fad5c8b4c9e2a0dec57d13d9827d6d7037f22503c"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "8c95312bed102a5a934f8f604808570a5aeb3c6aca81caee950e142eccf9cf37"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.11.0",
     "ramo": "v0.11.0",
     "novita": [
@@ -28,36 +58,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "f81f970cc6dea90c5795506e3a23917167b86acaa3765195ede5e187676808b7"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.10.1",
-    "ramo": "v0.10.1",
-    "novita": [
-     "Importa lo stile di un video che ti piace, o creane uno tuo",
-     "Scene nuove: foglio con la penna, profilo a tappe, profili tutti uguali, muro di persone, taglio con la lama",
-     "Avatar HeyGen mosso dalla tua voce registrata",
-     "I conti restano leggibili accanto al logo sulla maglia"
-    ],
-    "mb": 176,
-    "sha256": "12ae3c10764128471723c82d6d8eacc1503d5be0a86ed5c45dcd97813b650885",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "64386e8a57b6d914408878295d447b642de9ce25dadbb6486ba50d436509f462"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "0303e400f2bbbec995e6fe73909e01e827201939494858507d5cb1550b11ac4b"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "98b7272ab954240614d59a2290d0587cc1111569122641961a86245ba11281b7"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "db2a078a53c395f91d8c4f938a513268b87b4138725b7eccb4244ac02913783a"
      }
     ]
    }
@@ -128,6 +128,40 @@
  "mac-arm64": {
   "prova": {
    "ora": {
+    "versione": "0.11.1",
+    "ramo": "v0.11.1",
+    "novita": [
+     "Modo Semplice: cinque passi per rifinire il video, scena per scena, con altri modi già pronti tra cui scegliere",
+     "Montaggio a mano: velocità e volume dei pezzi, inquadratura, movimento a punti, sottotitoli uno per uno, più musiche",
+     "Video orizzontali per YouTube e video lunghi fino a 40 minuti, con capitoli",
+     "Unisci più video, versioni salvate per tornare indietro, testo del post pronto"
+    ],
+    "mb": 200,
+    "sha256": "95396768de200cae52d2565201ab3c6778f9ced582d0d2feb02e35788af47965",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "709b7b660d64a684395b54fe8855f356011204b92696d9200c2a91f3ad313e68"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "60821649c4aae6b7ecbc7a1a18989b6127c9c91777155c581ce05a6f6b6e6b09"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "f918c274976208f03a768a9b61de21b1d310dc9a61ddd032d7e5a929d3babefb"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "11617d1ef4fc72646bb71e0f9ae8ab1c41ee9e4133429eeb0b4a0d690efa75d1"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "e07459cac4a064bfd350e0663017d39838f0c371a03f96e22ad3cdbb7f536d32"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.11.0",
     "ramo": "v0.11.0",
     "novita": [
@@ -158,40 +192,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "e6b522e93407a9d62adaf95285176f52028418ba48367cc9976e31174d0494dd"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.10.1",
-    "ramo": "v0.10.1",
-    "novita": [
-     "Importa lo stile di un video che ti piace, o creane uno tuo",
-     "Scene nuove: foglio con la penna, profilo a tappe, profili tutti uguali, muro di persone, taglio con la lama",
-     "Avatar HeyGen mosso dalla tua voce registrata",
-     "I conti restano leggibili accanto al logo sulla maglia"
-    ],
-    "mb": 200,
-    "sha256": "0ff5272176df74ab213b8f307c6a0992376d7a8ff6e5ffc4cf804211cea4b2f5",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "b5ddc50176b06641bd43dabfe29e5dc95d564cb4e90d93f87a859048279890e6"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "c1d3153539d662e68b4ec7d3415a80ced8e4faeb99ebaf4a3f0d6de383cb5f64"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "4ed17841eb1afc72e9a55c6ced755a92450a2eb63a4f405501b5e818f67321e7"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "f529c86a07a0d709b3ec7bea9cb498239e5cc08460c01a4c992eafd1475c3e43"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "379e4030e8a16189b875546805d6f602e0dde4f019d6c459bb73ff5c10652119"
      }
     ]
    }
@@ -270,6 +270,40 @@
  "mac-x64": {
   "prova": {
    "ora": {
+    "versione": "0.11.1",
+    "ramo": "v0.11.1",
+    "novita": [
+     "Modo Semplice: cinque passi per rifinire il video, scena per scena, con altri modi già pronti tra cui scegliere",
+     "Montaggio a mano: velocità e volume dei pezzi, inquadratura, movimento a punti, sottotitoli uno per uno, più musiche",
+     "Video orizzontali per YouTube e video lunghi fino a 40 minuti, con capitoli",
+     "Unisci più video, versioni salvate per tornare indietro, testo del post pronto"
+    ],
+    "mb": 223,
+    "sha256": "634a81d3083c044c5d1e0bff42e123fc2630b7917be5d846c2a998e0f6a73168",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "385148d4212a6105ac4a919d4f53b323165a71d15a8f83cf2670ec50e0781508"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "b20bf1e2eb32dd078afe4c5055765a47966d786c97149a6d742bc5b1a992e995"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "6ae424093158ab731a5c5dbacbbe920bbaee03a64da13bc70f1b141b04d072af"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "eed1637df3322594e46a9748deef1e3276e01614ed6deacf5b26b56b0e6ac6d4"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "5b0f7971a32058bae6a0eafaf61099adba357f12004c0639239b1c7a32438f50"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.11.0",
     "ramo": "v0.11.0",
     "novita": [
@@ -300,40 +334,6 @@
      {
       "file": "mac-x64-05.bin",
       "sha256": "ba4d45f3628390cf26d8eb42f0498634f440a56bc31d18349f8b95d4b42d989f"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.10.1",
-    "ramo": "v0.10.1",
-    "novita": [
-     "Importa lo stile di un video che ti piace, o creane uno tuo",
-     "Scene nuove: foglio con la penna, profilo a tappe, profili tutti uguali, muro di persone, taglio con la lama",
-     "Avatar HeyGen mosso dalla tua voce registrata",
-     "I conti restano leggibili accanto al logo sulla maglia"
-    ],
-    "mb": 223,
-    "sha256": "9f3acbbc9c2a2c24dfce57a0aefaefde92d026c11991593597bb84d6e5488e3a",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "387520b81dcb7a0518b57abce3959daeb385c0cec97fba29b0bccf4bb380255b"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "14bd2dc3b013d5b0bcc7b87c4c3a3c4f5ea6fce12b7fa1b216d46e86ae8fb82e"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "89791d4a75e54a4f6ce92959e0c67bb3cc801ef061c813fa66139883b288f0e2"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "8640c331dd5d97c41bd09fa59e7c600699bc04ad369da1564393ba9d34b523b4"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "f2a17d38bafe04298af246e8a246a7f216ccbcf4136b0843a12fd755413eb5a5"
      }
     ]
    }
