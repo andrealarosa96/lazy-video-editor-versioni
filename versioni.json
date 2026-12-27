@@ -66,6 +66,37 @@
   },
   "clienti": {
    "ora": {
+    "versione": "0.15.1",
+    "ramo": "v0.15.1",
+    "novita": [
+     "Home nuova con il menu: i miei video, i miei stili, raccolta, brand",
+     "Impara dalle tue correzioni: quello che cambi in due video, dal terzo lo fa da solo",
+     "Com'è venuto? Dopo l'esportazione gli dici cosa non va e può rimontare",
+     "Stile Diviso rifatto: scene 3D sopra e tu sempre visibile sotto",
+     "Cifre e frasi a schermo nel momento esatto in cui le dici, con le tue parole"
+    ],
+    "mb": 176,
+    "sha256": "606f6747cb5a0dd4ee31eb21dcee2880aa6390323c2be293fb8d468b8c2d5350",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "3b0ddc385381510e571f84c3c8582cb1ad26e982e4afafba7508d624f2832ac6"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "df3a95b1387499ff3382109063c87c0c4b7b5e0b5e8fca5a434418cff4c059a4"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "df472fdbead553fce5d86c54aa90f22ab58fae843f911a79e296129a8a3dca6f"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "d62933645b81fb1bc56088327cc9002f0289640d1cf54daec3e7f031e3a4e150"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.14.4",
     "ramo": "v0.14.4",
     "novita": [
@@ -93,36 +124,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "76f913f4fcc996e182374af8c4c3c95a2fac59be6696dc9143e953e9dca01678"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.13.2",
-    "ramo": "v0.13.2",
-    "novita": [
-     "Stile nuovo Reel 3D: bilance, muri di ore, telefoni e conti che raccontano quello che dici",
-     "Prima di montare ti chiede come lo vuoi: scopo, ritmo, quanto ti vuoi vedere, sottotitoli, musica e invito finale. La volta dopo trovi già le tue risposte",
-     "Sottotitoli accesi anche nei video orizzontali",
-     "Il video finito si guarda dentro il programma"
-    ],
-    "mb": 176,
-    "sha256": "2b443b3e9ceddb584ce6eb157b2d9e391165c202505e3c962adb7fc3397f3c4a",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "57a9e98b54352b99689b88c3041a6fd8e262188008f877e347447576122b18ff"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "7685e5d0bad74cd006e9af60ac70db4b5a2a50aac5f20eb2ce98351dbe27af6e"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "251dc7424fc61a2fbf62c4213897664764c790ea8cde3fcc78b640ad405d6056"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "7ebf122f851f6955415c3fe7e74174257595e8738ec78d4a78852fc01391e157"
      }
     ]
    }
@@ -203,6 +204,41 @@
   },
   "clienti": {
    "ora": {
+    "versione": "0.15.1",
+    "ramo": "v0.15.1",
+    "novita": [
+     "Home nuova con il menu: i miei video, i miei stili, raccolta, brand",
+     "Impara dalle tue correzioni: quello che cambi in due video, dal terzo lo fa da solo",
+     "Com'è venuto? Dopo l'esportazione gli dici cosa non va e può rimontare",
+     "Stile Diviso rifatto: scene 3D sopra e tu sempre visibile sotto",
+     "Cifre e frasi a schermo nel momento esatto in cui le dici, con le tue parole"
+    ],
+    "mb": 200,
+    "sha256": "66c01ffcefba2f817b7d2b17c8c050272b043fde0f5ed1ff6957527d2192bbcb",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "d2fc8b11482a96119da37ea5002d96c779a024d36192134f97393ed8fae591e0"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "941ace36808071fcb18e742bc1f62fed179cca6cc963d1939666d70b161ce8e4"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "5cbc25c0a547e43e9563d7102202519541a61ce4e5857199dd6fc5fc415db741"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "9bc317a518bbda38298886a13fb3026929f3382627711169e07f2560e90e08f5"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "70d134a7a89726f86979eb3a0b88567faaf04d150d8363d14aa584a379d325f5"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.14.4",
     "ramo": "v0.14.4",
     "novita": [
@@ -234,40 +270,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "256deb6686db050677f419c1db0fe6a9df55bcfd08384d5584eba6744a5ee779"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.13.2",
-    "ramo": "v0.13.2",
-    "novita": [
-     "Stile nuovo Reel 3D: bilance, muri di ore, telefoni e conti che raccontano quello che dici",
-     "Prima di montare ti chiede come lo vuoi: scopo, ritmo, quanto ti vuoi vedere, sottotitoli, musica e invito finale. La volta dopo trovi già le tue risposte",
-     "Sottotitoli accesi anche nei video orizzontali",
-     "Il video finito si guarda dentro il programma"
-    ],
-    "mb": 200,
-    "sha256": "b2a6726e422cd6145b8aee9454208e2f0c7de1afb6f84a23bef0c2c09eb2f092",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "548e987100cf110d9d0b58e719c51895c5a2b648876350506a6e6a14abf791ed"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "14de27aa7f7279c6681c5cc8585f2a18a1f14fad678fa00aecc43ca5662912fc"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "e3dea91c3a4cbb2abb6aac895043d806f734bbf3f2b44bdb56203398a12aec3f"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "dfb518c986db5bae7b68258a2431af39477c1078169e74106e2b75394f39710d"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "27d4449a884bc8a271d7f03e1c67c7bd62b6ecd2443824d4074d1a146395babf"
      }
     ]
    }
@@ -348,6 +350,41 @@
   },
   "clienti": {
    "ora": {
+    "versione": "0.15.1",
+    "ramo": "v0.15.1",
+    "novita": [
+     "Home nuova con il menu: i miei video, i miei stili, raccolta, brand",
+     "Impara dalle tue correzioni: quello che cambi in due video, dal terzo lo fa da solo",
+     "Com'è venuto? Dopo l'esportazione gli dici cosa non va e può rimontare",
+     "Stile Diviso rifatto: scene 3D sopra e tu sempre visibile sotto",
+     "Cifre e frasi a schermo nel momento esatto in cui le dici, con le tue parole"
+    ],
+    "mb": 223,
+    "sha256": "0ae2192638215bb23442f9bc6791621a4fd19e83d96ae78631d8b17619753d3a",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "d5c0cc14f630733db9d085350ffe54557114e2a88a88c6584f38edd58518752d"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "145b9c9c26b83d543594b816ea10808bfb5b18e57e67ff21f9cc4cdef3fd99cd"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "1622be993249f5232de24476aa99b889526bfa9a682cad7473d02844214bfcde"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "532089d43d0247bd941d73a904d1b94c92a8e7f5b149c40cd42cdc5a0de3c29d"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "43189e1c3340efe27489ad0eb5503247aff56d4dac8a9306d0e1f56529716aea"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.14.4",
     "ramo": "v0.14.4",
     "novita": [
@@ -379,40 +416,6 @@
      {
       "file": "mac-x64-05.bin",
       "sha256": "08371c9a7a9220f574a972eb9c242a9214b2624047a7667d0411dd832661b621"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.13.2",
-    "ramo": "v0.13.2",
-    "novita": [
-     "Stile nuovo Reel 3D: bilance, muri di ore, telefoni e conti che raccontano quello che dici",
-     "Prima di montare ti chiede come lo vuoi: scopo, ritmo, quanto ti vuoi vedere, sottotitoli, musica e invito finale. La volta dopo trovi già le tue risposte",
-     "Sottotitoli accesi anche nei video orizzontali",
-     "Il video finito si guarda dentro il programma"
-    ],
-    "mb": 223,
-    "sha256": "c0ed2dd970ed8ef5286d4efd77d0b8e86114fafd68d5947af8b59362643259c5",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "2dadefc170468831e57f1982c07e28d4aafc778d52dc3d62000b5a111ce03f67"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "1c871d7fec74c27d808dda99c4637ad38584dbad2e951e3d63d3cbb943fc507f"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "42e8c3a1ca4f17474a589f42eee03638a6010c5ec9032561868207949b73736f"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "50c497d46d7072c8d2ab7d6823f09b4b7508abc37c06805e9425bde8aaac8664"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "f4b992ea345d781cccff7b9aff9a2dedafcfb80e5b884877d2ba354badb21e3c"
      }
     ]
    }
