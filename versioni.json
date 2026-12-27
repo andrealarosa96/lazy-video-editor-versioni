@@ -66,6 +66,37 @@
   },
   "clienti": {
    "ora": {
+    "versione": "0.16.2",
+    "ramo": "v0.16.2",
+    "novita": [
+     "Dalla Home il video scelto si apre subito, pronto da montare",
+     "Le scritte dicono le frasi come le hai dette, mai una parola sola",
+     "Basta scatti all'inizio e grafiche che sfarfallano",
+     "I numeri dicono anche «quasi», «circa» e «più di»",
+     "Installazione da zero di nuovo funzionante"
+    ],
+    "mb": 177,
+    "sha256": "91741ca72d7a692e14540582176c5dee98905339837360da4ebd909b19af1ecc",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "d134ff1db311bdbfe2f449ce11fd9f85bdf1f9a39f74999d702e70ad73a048f5"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "e281ac2fd385c5a8a80153a59d2e98753bc7145ecc57312842f4941849820a72"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "c8da9bec06f709c75cc9095c52df41bcca18310ba74b933d47559aa6f75165cb"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "959d638045d9ba00caf001ac68f931fa794b8c2664c60cb3d91a14403652d876"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.16.0",
     "ramo": "v0.16.0",
     "novita": [
@@ -94,37 +125,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "7674638c1a74356246f60f4f4243f1fc212c5bd20a7cdf512270ff4828c4d01d"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.15.1",
-    "ramo": "v0.15.1",
-    "novita": [
-     "Home nuova con il menu: i miei video, i miei stili, raccolta, brand",
-     "Impara dalle tue correzioni: quello che cambi in due video, dal terzo lo fa da solo",
-     "Com'è venuto? Dopo l'esportazione gli dici cosa non va e può rimontare",
-     "Stile Diviso rifatto: scene 3D sopra e tu sempre visibile sotto",
-     "Cifre e frasi a schermo nel momento esatto in cui le dici, con le tue parole"
-    ],
-    "mb": 176,
-    "sha256": "606f6747cb5a0dd4ee31eb21dcee2880aa6390323c2be293fb8d468b8c2d5350",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "3b0ddc385381510e571f84c3c8582cb1ad26e982e4afafba7508d624f2832ac6"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "df3a95b1387499ff3382109063c87c0c4b7b5e0b5e8fca5a434418cff4c059a4"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "df472fdbead553fce5d86c54aa90f22ab58fae843f911a79e296129a8a3dca6f"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "d62933645b81fb1bc56088327cc9002f0289640d1cf54daec3e7f031e3a4e150"
      }
     ]
    }
@@ -205,6 +205,41 @@
   },
   "clienti": {
    "ora": {
+    "versione": "0.16.2",
+    "ramo": "v0.16.2",
+    "novita": [
+     "Dalla Home il video scelto si apre subito, pronto da montare",
+     "Le scritte dicono le frasi come le hai dette, mai una parola sola",
+     "Basta scatti all'inizio e grafiche che sfarfallano",
+     "I numeri dicono anche «quasi», «circa» e «più di»",
+     "Installazione da zero di nuovo funzionante"
+    ],
+    "mb": 200,
+    "sha256": "39186b17f7901db6f2696c2eb44cfdfda0f266e4f7a83ac33fc2690313d773e5",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "744881942256fff51706132eb570f5bf6c331f597485ca9cfe065676e2f3e5d7"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "7b678707b31e7ec02d93e7a4e295a4eb39b2cf595f92e946c91e06bd8a8aacaa"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "3b49ce5931fc81ecf2323b3a9d55979156e9d675830a2709d73775f095a4cef2"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "a0578638e219e87db13176f9e13e0d25dd53bcb636ee08a5236957ee15bab52e"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "c82e3e1c0383294f086e149f3d00019c30f3ff74b08a81bb80086d3b23cce9ca"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.16.0",
     "ramo": "v0.16.0",
     "novita": [
@@ -237,41 +272,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "7c7316690b46f28de6d6d162cd784227d891d42c947ffe606a70edfe18fdf44e"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.15.1",
-    "ramo": "v0.15.1",
-    "novita": [
-     "Home nuova con il menu: i miei video, i miei stili, raccolta, brand",
-     "Impara dalle tue correzioni: quello che cambi in due video, dal terzo lo fa da solo",
-     "Com'è venuto? Dopo l'esportazione gli dici cosa non va e può rimontare",
-     "Stile Diviso rifatto: scene 3D sopra e tu sempre visibile sotto",
-     "Cifre e frasi a schermo nel momento esatto in cui le dici, con le tue parole"
-    ],
-    "mb": 200,
-    "sha256": "66c01ffcefba2f817b7d2b17c8c050272b043fde0f5ed1ff6957527d2192bbcb",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "d2fc8b11482a96119da37ea5002d96c779a024d36192134f97393ed8fae591e0"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "941ace36808071fcb18e742bc1f62fed179cca6cc963d1939666d70b161ce8e4"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "5cbc25c0a547e43e9563d7102202519541a61ce4e5857199dd6fc5fc415db741"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "9bc317a518bbda38298886a13fb3026929f3382627711169e07f2560e90e08f5"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "70d134a7a89726f86979eb3a0b88567faaf04d150d8363d14aa584a379d325f5"
      }
     ]
    }
@@ -352,6 +352,41 @@
   },
   "clienti": {
    "ora": {
+    "versione": "0.16.2",
+    "ramo": "v0.16.2",
+    "novita": [
+     "Dalla Home il video scelto si apre subito, pronto da montare",
+     "Le scritte dicono le frasi come le hai dette, mai una parola sola",
+     "Basta scatti all'inizio e grafiche che sfarfallano",
+     "I numeri dicono anche «quasi», «circa» e «più di»",
+     "Installazione da zero di nuovo funzionante"
+    ],
+    "mb": 223,
+    "sha256": "e1471d9873648de3ed2408c4b0e07c0cb1fae9216820fdea65595e0ef5b127b6",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "a45643970c78a31128da531401fbf5146fb7aed32a44d587819d5a8f795e5f8c"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "c20e2a0cc3c2b36c1da8a5eb4d832c4ab89a252957c43661219ee15cc8618d2b"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "9584f2b298dd8d042c1c17866f4c2c95d0a43ed4f68cd0a2e6237dae6e660350"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "1fe7740f9bf40ddd534096a1d76512e94dedcbcbed1464818151a17bf04c3531"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "d78cdc927736fd3333b08fa43a8bd6fb74b5a12e155fc18d7dc12f3018a634b9"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.16.0",
     "ramo": "v0.16.0",
     "novita": [
@@ -384,41 +419,6 @@
      {
       "file": "mac-x64-05.bin",
       "sha256": "ff3d0f91a7e50dc4d3b47f293e0c959767f36ca29d34153fc898aca01bb9cc3f"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.15.1",
-    "ramo": "v0.15.1",
-    "novita": [
-     "Home nuova con il menu: i miei video, i miei stili, raccolta, brand",
-     "Impara dalle tue correzioni: quello che cambi in due video, dal terzo lo fa da solo",
-     "Com'è venuto? Dopo l'esportazione gli dici cosa non va e può rimontare",
-     "Stile Diviso rifatto: scene 3D sopra e tu sempre visibile sotto",
-     "Cifre e frasi a schermo nel momento esatto in cui le dici, con le tue parole"
-    ],
-    "mb": 223,
-    "sha256": "0ae2192638215bb23442f9bc6791621a4fd19e83d96ae78631d8b17619753d3a",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "d5c0cc14f630733db9d085350ffe54557114e2a88a88c6584f38edd58518752d"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "145b9c9c26b83d543594b816ea10808bfb5b18e57e67ff21f9cc4cdef3fd99cd"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "1622be993249f5232de24476aa99b889526bfa9a682cad7473d02844214bfcde"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "532089d43d0247bd941d73a904d1b94c92a8e7f5b149c40cd42cdc5a0de3c29d"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "43189e1c3340efe27489ad0eb5503247aff56d4dac8a9306d0e1f56529716aea"
      }
     ]
    }
