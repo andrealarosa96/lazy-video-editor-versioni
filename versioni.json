@@ -64,6 +64,36 @@
   },
   "clienti": {
    "ora": {
+    "versione": "0.17.5",
+    "ramo": "v0.17.5",
+    "novita": [
+     "Ricava i reel: da un video lungo, tanti verticali già montati, scegli tu quali tenere",
+     "Via i lampi bianchi a tutto schermo: passaggi più morbidi",
+     "Le scritte dicono esattamente quello che dici: «non», «quasi», «60-65%» restano",
+     "Un controllo in più prima della consegna: nessuna grafica che lampeggia"
+    ],
+    "mb": 177,
+    "sha256": "104bb554749df17fb6344bea5e70c88fbabf8a8377ee11e7e823e04a5bc3bfef",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "14feb0baca487504b11a1ad34c814710e86daf1f5831aabdc2f6f83c2c84f363"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "01899803840f666437bebcc78c50437ad1ee3a19b7bfa443ed75be6dd44c3b0e"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "f75132533bde88a298e991dc2f0abf2f379a29e90f8e079b95831de3e020c8b4"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "43ccf637bdae3555c15a345cc95de08931cdc47288c76524ef3e3bf85a272893"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.17.4",
     "ramo": "v0.17.4",
     "novita": [
@@ -90,37 +120,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "43f10f8e323cf3c4586775995345bd1a5244b62f1266260cc7584de6ddcc9ea7"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.16.2",
-    "ramo": "v0.16.2",
-    "novita": [
-     "Dalla Home il video scelto si apre subito, pronto da montare",
-     "Le scritte dicono le frasi come le hai dette, mai una parola sola",
-     "Basta scatti all'inizio e grafiche che sfarfallano",
-     "I numeri dicono anche «quasi», «circa» e «più di»",
-     "Installazione da zero di nuovo funzionante"
-    ],
-    "mb": 177,
-    "sha256": "91741ca72d7a692e14540582176c5dee98905339837360da4ebd909b19af1ecc",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "d134ff1db311bdbfe2f449ce11fd9f85bdf1f9a39f74999d702e70ad73a048f5"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "e281ac2fd385c5a8a80153a59d2e98753bc7145ecc57312842f4941849820a72"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "c8da9bec06f709c75cc9095c52df41bcca18310ba74b933d47559aa6f75165cb"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "959d638045d9ba00caf001ac68f931fa794b8c2664c60cb3d91a14403652d876"
      }
     ]
    }
@@ -199,6 +198,40 @@
   },
   "clienti": {
    "ora": {
+    "versione": "0.17.5",
+    "ramo": "v0.17.5",
+    "novita": [
+     "Ricava i reel: da un video lungo, tanti verticali già montati, scegli tu quali tenere",
+     "Via i lampi bianchi a tutto schermo: passaggi più morbidi",
+     "Le scritte dicono esattamente quello che dici: «non», «quasi», «60-65%» restano",
+     "Un controllo in più prima della consegna: nessuna grafica che lampeggia"
+    ],
+    "mb": 200,
+    "sha256": "3944cdd670340585bdac6e4380bf9685711fef3c0971a4597106260d3f07e5fa",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "03b54cf7d133aa7863494844211de7dfb3bef27b1cc5e2a88ce87e6f6b280467"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "951bcd64270fc7849d8effa760c428f7f3dd055b2faf49c98ab9342aba0dbda4"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "aaab930bb1f65db3a4e08886d1f540e9a8b0776ca6b4cc14010c83636ebafe8b"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "84c7978c6bd4364c58f19daa9f8250db9f8792a0178083c8b3a0fd53f7506bbb"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "e3cc3fa46be15c2a89528a214065afb071206a7898db232c3789649475e0c4f4"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.17.4",
     "ramo": "v0.17.4",
     "novita": [
@@ -229,41 +262,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "4d5e30d095811d6a0d65be21bd3034b72a8a890a5f241215e741678cf940d64c"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.16.2",
-    "ramo": "v0.16.2",
-    "novita": [
-     "Dalla Home il video scelto si apre subito, pronto da montare",
-     "Le scritte dicono le frasi come le hai dette, mai una parola sola",
-     "Basta scatti all'inizio e grafiche che sfarfallano",
-     "I numeri dicono anche «quasi», «circa» e «più di»",
-     "Installazione da zero di nuovo funzionante"
-    ],
-    "mb": 200,
-    "sha256": "39186b17f7901db6f2696c2eb44cfdfda0f266e4f7a83ac33fc2690313d773e5",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "744881942256fff51706132eb570f5bf6c331f597485ca9cfe065676e2f3e5d7"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "7b678707b31e7ec02d93e7a4e295a4eb39b2cf595f92e946c91e06bd8a8aacaa"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "3b49ce5931fc81ecf2323b3a9d55979156e9d675830a2709d73775f095a4cef2"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "a0578638e219e87db13176f9e13e0d25dd53bcb636ee08a5236957ee15bab52e"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "c82e3e1c0383294f086e149f3d00019c30f3ff74b08a81bb80086d3b23cce9ca"
      }
     ]
    }
@@ -342,6 +340,40 @@
   },
   "clienti": {
    "ora": {
+    "versione": "0.17.5",
+    "ramo": "v0.17.5",
+    "novita": [
+     "Ricava i reel: da un video lungo, tanti verticali già montati, scegli tu quali tenere",
+     "Via i lampi bianchi a tutto schermo: passaggi più morbidi",
+     "Le scritte dicono esattamente quello che dici: «non», «quasi», «60-65%» restano",
+     "Un controllo in più prima della consegna: nessuna grafica che lampeggia"
+    ],
+    "mb": 223,
+    "sha256": "4503acc67d902d84ea87c77529988e10239f1c086972fbafdcb2e83086acf85b",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "d4591e18ff3a8775114f2083287e0958f36258818da648000b0d4c129f95e470"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "dac95262e08290a4389056fdaba14be853fbe6a65c067b3282507c5bf586442e"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "9cdc39dac9fbefe3a29cf6a3e547342be6425a6a7571ba0d440145f41b052678"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "894eb86f9340a7d3bb0eaf9699617e4a55d4a56270bd4882db9d386b3f5ef72f"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "2d183f0b0a652f870efeb57ac46f1eb056614ec65cf1115053cbc11c18502992"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.17.4",
     "ramo": "v0.17.4",
     "novita": [
@@ -372,41 +404,6 @@
      {
       "file": "mac-x64-05.bin",
       "sha256": "1be26e687071a6fe26132b9d938672b20b5f073aa87b91b2249388c85d93466d"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.16.2",
-    "ramo": "v0.16.2",
-    "novita": [
-     "Dalla Home il video scelto si apre subito, pronto da montare",
-     "Le scritte dicono le frasi come le hai dette, mai una parola sola",
-     "Basta scatti all'inizio e grafiche che sfarfallano",
-     "I numeri dicono anche «quasi», «circa» e «più di»",
-     "Installazione da zero di nuovo funzionante"
-    ],
-    "mb": 223,
-    "sha256": "e1471d9873648de3ed2408c4b0e07c0cb1fae9216820fdea65595e0ef5b127b6",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "a45643970c78a31128da531401fbf5146fb7aed32a44d587819d5a8f795e5f8c"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "c20e2a0cc3c2b36c1da8a5eb4d832c4ab89a252957c43661219ee15cc8618d2b"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "9584f2b298dd8d042c1c17866f4c2c95d0a43ed4f68cd0a2e6237dae6e660350"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "1fe7740f9bf40ddd534096a1d76512e94dedcbcbed1464818151a17bf04c3531"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "d78cdc927736fd3333b08fa43a8bd6fb74b5a12e155fc18d7dc12f3018a634b9"
      }
     ]
    }
