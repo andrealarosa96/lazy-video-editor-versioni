@@ -2,6 +2,38 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.16.0",
+    "ramo": "v0.16.0",
+    "novita": [
+     "La chat cambia il video da sola: scrivi e basta, senza copiare niente",
+     "Sottotitoli sfumati nei colori del tuo brand",
+     "Scene 3D nuove: folla, ruota dei contenuti, catena, scala, bersaglio, orologio, barre",
+     "I momenti forti si prendono tutto lo schermo",
+     "Suoni nuovi e gancio con più impatto",
+     "Se sto ancora leggendo il discorso, l'esportazione aspetta il montaggio migliore"
+    ],
+    "mb": 177,
+    "sha256": "d41cd49180d214c266862b1100f4b12347785cf37c15b594aec4749b888b8a58",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "3ca9ec11559f5ca6e2238bc513a1cc20c4c4ee496d9522bcd020f943e489f705"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "36c190a7c56b98e97af585267bf69a6ccdc3cac2cc7e642623b658da72f02128"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "5a2867512d15ef2fd680b9743d3e77210239ed557528fecc2cff22e5e95f7a4b"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "7674638c1a74356246f60f4f4243f1fc212c5bd20a7cdf512270ff4828c4d01d"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.15.1",
     "ramo": "v0.15.1",
     "novita": [
@@ -29,37 +61,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "d62933645b81fb1bc56088327cc9002f0289640d1cf54daec3e7f031e3a4e150"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.15.0",
-    "ramo": "v0.15.0",
-    "novita": [
-     "Home nuova con il menu: i miei video, i miei stili, raccolta, brand",
-     "Impara dalle tue correzioni: quello che cambi in due video, dal terzo lo fa da solo",
-     "Com'è venuto? Dopo l'esportazione gli dici cosa non va e può rimontare",
-     "Stile Diviso rifatto: scene 3D sopra e tu sempre visibile sotto",
-     "Le tue clip orizzontali riempiono lo schermo e il passaggio tra due clip non scatta più"
-    ],
-    "mb": 176,
-    "sha256": "81321c67777c62f206f208214d15c4d5aa54223ddb65dd31e3c2d6825c82f09a",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "794a671d6e599b69f2c894fd0f704565ebc7146b6ca898af16ecd3032f7d10fb"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "6fba20b276c696626347f5c0edf729fcadf0314358e693d34175dd5e6b9eecba"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "f1385aff685dd687aff31d90893f045b7eaf3ecddd27682c91edb9876599b963"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "f4e00a407db0d7495026f7371c85af9580d46af8b2790911a2147ff0887069ca"
      }
     ]
    }
@@ -132,6 +133,42 @@
  "mac-arm64": {
   "prova": {
    "ora": {
+    "versione": "0.16.0",
+    "ramo": "v0.16.0",
+    "novita": [
+     "La chat cambia il video da sola: scrivi e basta, senza copiare niente",
+     "Sottotitoli sfumati nei colori del tuo brand",
+     "Scene 3D nuove: folla, ruota dei contenuti, catena, scala, bersaglio, orologio, barre",
+     "I momenti forti si prendono tutto lo schermo",
+     "Suoni nuovi e gancio con più impatto",
+     "Se sto ancora leggendo il discorso, l'esportazione aspetta il montaggio migliore"
+    ],
+    "mb": 200,
+    "sha256": "2a29d8f950dd053615a0b984f710d2a4cac3d98bbf122ce4aba8f36fbfe1876f",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "f9a3bc4f6b4b275b451deb968eace515865eb8f002e365338a839e7195ef1def"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "c265bfde4c530bd12050d3dd31b7290f891b7d2f38485ee111c5efcefc09a450"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "dcc02da6e80e5b22397c4077b2c8b2bd881173618f9640349fde7a933cdeebdc"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "7359de57cfe38c44f7bc7ff3ad4f464b9dd007473a0bac7df49c8902b9a4c9b8"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "7c7316690b46f28de6d6d162cd784227d891d42c947ffe606a70edfe18fdf44e"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.15.1",
     "ramo": "v0.15.1",
     "novita": [
@@ -163,41 +200,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "70d134a7a89726f86979eb3a0b88567faaf04d150d8363d14aa584a379d325f5"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.15.0",
-    "ramo": "v0.15.0",
-    "novita": [
-     "Home nuova con il menu: i miei video, i miei stili, raccolta, brand",
-     "Impara dalle tue correzioni: quello che cambi in due video, dal terzo lo fa da solo",
-     "Com'è venuto? Dopo l'esportazione gli dici cosa non va e può rimontare",
-     "Stile Diviso rifatto: scene 3D sopra e tu sempre visibile sotto",
-     "Le tue clip orizzontali riempiono lo schermo e il passaggio tra due clip non scatta più"
-    ],
-    "mb": 200,
-    "sha256": "c80732816999968f0bc78f5fb96a98a2ff9de80dd7647c602c94b1f4cff1a3b6",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "265ce66a135931fca286f774187b5ad24c1c367d59ca701d0a016da9d3ae5c33"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "e0af3b2d17cbc64b21ea0cab3df728982064ea22ce30348cb96cffefa5a329eb"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "80dc54c67f3d5aba8d4dbe9caac2f6e9faf5f99751a57d374077a914b0e65580"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "bebd5770e0fea423b402031f38d8b364d0b1e53181bac8f92eca49785c128b83"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "ec4b0778232b9cdf6ca95c4d8fe802da26f5c973fa730d89e23d4e2dd4eb63e9"
      }
     ]
    }
@@ -278,6 +280,42 @@
  "mac-x64": {
   "prova": {
    "ora": {
+    "versione": "0.16.0",
+    "ramo": "v0.16.0",
+    "novita": [
+     "La chat cambia il video da sola: scrivi e basta, senza copiare niente",
+     "Sottotitoli sfumati nei colori del tuo brand",
+     "Scene 3D nuove: folla, ruota dei contenuti, catena, scala, bersaglio, orologio, barre",
+     "I momenti forti si prendono tutto lo schermo",
+     "Suoni nuovi e gancio con più impatto",
+     "Se sto ancora leggendo il discorso, l'esportazione aspetta il montaggio migliore"
+    ],
+    "mb": 223,
+    "sha256": "cbe9cfa0af9a4d80901d53a1ff7fc0e927b6c8f67e5a13694ce3ed79b8dbbf37",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "47f9648cf1e269dd4887ddc26a71ad003d79f8512c7af99b11f419d3ef466ea5"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "e9e6a6de3f84c66cb508152c92da523ab9763a6d3d22e2fa436c341971de82ff"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "90745eaf94daf7fb2579055232f1b493dddd92ef4f9fc0c49a1cfcb674f7ab35"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "77a02ede85fb272be53526dc4f612050614143e0331f51549ddc7da2503bacc2"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "ff3d0f91a7e50dc4d3b47f293e0c959767f36ca29d34153fc898aca01bb9cc3f"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.15.1",
     "ramo": "v0.15.1",
     "novita": [
@@ -309,41 +347,6 @@
      {
       "file": "mac-x64-05.bin",
       "sha256": "43189e1c3340efe27489ad0eb5503247aff56d4dac8a9306d0e1f56529716aea"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.15.0",
-    "ramo": "v0.15.0",
-    "novita": [
-     "Home nuova con il menu: i miei video, i miei stili, raccolta, brand",
-     "Impara dalle tue correzioni: quello che cambi in due video, dal terzo lo fa da solo",
-     "Com'è venuto? Dopo l'esportazione gli dici cosa non va e può rimontare",
-     "Stile Diviso rifatto: scene 3D sopra e tu sempre visibile sotto",
-     "Le tue clip orizzontali riempiono lo schermo e il passaggio tra due clip non scatta più"
-    ],
-    "mb": 223,
-    "sha256": "3a1203aed4692a9de2f871cc00aec6056558cf25320afe7f6990b37b3b3954f4",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "e54eee0e10df9c5aff586fba95c49f4295091a1422761e552c98711376eb378d"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "c285484690c0f404d0732ad759dc677d887c682e29d70cd1663b247d2d7d6a11"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "bc1a9c2c368a21e4117c9707a70caf3efad359fe37dbd9126a243d8adb52d493"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "97fefc3dcd3988a127137e013619ea94c0ef0056d7c2d420db651b350aeee91f"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "e9b5d3bf58f8a6122039a0fd295cf9d0d1fafc2c0be1acc1f0bdce8b19c3b368"
      }
     ]
    }
