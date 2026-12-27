@@ -2,6 +2,36 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.17.0",
+    "ramo": "v0.17.0",
+    "novita": [
+     "Ricava i reel: da un video lungo, tanti verticali già montati, scegli tu quali tenere",
+     "L'inquadratura ti segue mentre ti muovi",
+     "Il gancio usa solo parole che hai detto davvero",
+     "Negli elenchi ogni voce compare quando la dici"
+    ],
+    "mb": 177,
+    "sha256": "324247844aceb3f72f0045b8c1e4c7226ffccfef923a2661810fa63b542a015e",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "5d6c59e5610cd4b6f30feda7aa14245fccfb25be7706e3178bd12a2c422378c6"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "d63021010e376b65b3fde3fc0f46b94f713fda9ffd820c52e1efdcd034137206"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "47e6f1bb1a6135f00c8372707ce3d42e91d74e2ba310f1175784b4cbe91a2869"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "3e53453489226df006c2c300bac5c888efa6f6d4a43f51256efa2f78d877b4a6"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.16.2",
     "ramo": "v0.16.2",
     "novita": [
@@ -29,37 +59,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "959d638045d9ba00caf001ac68f931fa794b8c2664c60cb3d91a14403652d876"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.16.1",
-    "ramo": "v0.16.1",
-    "novita": [
-     "Basta scatti all'inizio e grafiche che sfarfallano",
-     "I numeri dicono anche «quasi», «circa» e «più di»",
-     "Conti più puliti e frasi che non si accavallano",
-     "La barra spaziatrice mette in pausa il video esportato",
-     "Installazione da zero di nuovo funzionante"
-    ],
-    "mb": 177,
-    "sha256": "ed800840a97ed49ef9bfc8edf2644de47e9f8c56690ba7cbb774d108a8cee240",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "5c0bb9c4a089149803865dda51bbeaa38d97290b50829155c3a7e0bbafc77319"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "1d6a38e459ebf645c880b2619e6d0223a9792c048fb2d4d9db05828c2f3cd4f5"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "f9e637dcf7ab840dc99032fb96dbb3309d5918b5ef45a7369d727ccd12aafaf9"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "f4f135106002266701d53842ab45aca6aeef89334adb2e95775b1114a6e170f8"
      }
     ]
    }
@@ -133,6 +132,40 @@
  "mac-arm64": {
   "prova": {
    "ora": {
+    "versione": "0.17.0",
+    "ramo": "v0.17.0",
+    "novita": [
+     "Ricava i reel: da un video lungo, tanti verticali già montati, scegli tu quali tenere",
+     "L'inquadratura ti segue mentre ti muovi",
+     "Il gancio usa solo parole che hai detto davvero",
+     "Negli elenchi ogni voce compare quando la dici"
+    ],
+    "mb": 200,
+    "sha256": "d47fe6b188def02ab3c00c2e87d9b151bd3557bf52404af8c2a3c61929cf6d26",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "56f86edb2e0d3433c0fdda36ec537eccccf3a763adef0297294aa7bb96af53ec"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "149729346d2a1758279e26b032f4701a4fcfe89dcf0c6369abdb6ebaa541aae9"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "7523f81613edba8d7e27bd2e8590ea13b14e54dfa73436d8bb17ec09a50682ce"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "d49531872bace6eea16d4e1b87da8931e3fe82245930afbd7f9f43e0832018c0"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "a5de8c2974769c627f30aeb95aff53b7cf4103b44d3acc1741cde289651efe8e"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.16.2",
     "ramo": "v0.16.2",
     "novita": [
@@ -164,41 +197,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "c82e3e1c0383294f086e149f3d00019c30f3ff74b08a81bb80086d3b23cce9ca"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.16.1",
-    "ramo": "v0.16.1",
-    "novita": [
-     "Basta scatti all'inizio e grafiche che sfarfallano",
-     "I numeri dicono anche «quasi», «circa» e «più di»",
-     "Conti più puliti e frasi che non si accavallano",
-     "La barra spaziatrice mette in pausa il video esportato",
-     "Installazione da zero di nuovo funzionante"
-    ],
-    "mb": 200,
-    "sha256": "cf29008e659ad413623a695e33c9d09b1a392186b8a5adf735830e445c817b98",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "3cd6cfd5c12eb2b602d9f80acf45d7cecc945580a2c1e5ad194a981854f04023"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "91587b8637f480d4976dce5af666c925c66f4af6d053fe181afd4512283e8033"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "ee9b121e082ed640c11d11f43ef9de347d6635b2a04d86b6fd52f576b0302372"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "6c515e7454dda5e0aea9a54fc6356d9f3ec9843b86985b80c60afaee42342170"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "95ed48527fde515a5b12b8d64b50423d2b4211054d5cd15e24d1cb6582ea19aa"
      }
     ]
    }
@@ -280,6 +278,40 @@
  "mac-x64": {
   "prova": {
    "ora": {
+    "versione": "0.17.0",
+    "ramo": "v0.17.0",
+    "novita": [
+     "Ricava i reel: da un video lungo, tanti verticali già montati, scegli tu quali tenere",
+     "L'inquadratura ti segue mentre ti muovi",
+     "Il gancio usa solo parole che hai detto davvero",
+     "Negli elenchi ogni voce compare quando la dici"
+    ],
+    "mb": 223,
+    "sha256": "32798973e819f4e8b4e0eaefd8edbc8d3d724b15b78938f56a9b4c6948dfa3f1",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "4d3628121371c8a74175f26d4daada6bdb634871ded161cb3e5fd73a8bb988b4"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "56e44791c6f25d3786882429e1abd322f5b93482e9da8aca9465de17d38e5fa9"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "7815dea563ef5cdedd4b457128efb0e629303af1fca835c4300e71eaf2c39a77"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "cccbbb1fad20622b61e7fc0465c8f4941f3664f7d1e38b0850cdb0d7719eb09b"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "93a5d354ea97448c3fabbe6e270e959b1dc37d5b55570fd8cb0a6651ee9d0f59"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.16.2",
     "ramo": "v0.16.2",
     "novita": [
@@ -311,41 +343,6 @@
      {
       "file": "mac-x64-05.bin",
       "sha256": "d78cdc927736fd3333b08fa43a8bd6fb74b5a12e155fc18d7dc12f3018a634b9"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.16.1",
-    "ramo": "v0.16.1",
-    "novita": [
-     "Basta scatti all'inizio e grafiche che sfarfallano",
-     "I numeri dicono anche «quasi», «circa» e «più di»",
-     "Conti più puliti e frasi che non si accavallano",
-     "La barra spaziatrice mette in pausa il video esportato",
-     "Installazione da zero di nuovo funzionante"
-    ],
-    "mb": 223,
-    "sha256": "c5e3bcdba0761230f6b463cacfb008d0ab7d91a887b3b2f934b01ac33d0d1a3d",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "5abcebb80d33c096511dae8a51202c8a55d9fb179bf1d92928507d5c90ac6442"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "9493e4f6122e87fe39986fe7330bb2899e8db87e7353fbc8e16a52a97e79d66a"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "e5471e6d8a55d686bf2d34e55aaabb9489e1fb215d5074426d3bd2ad52e0349b"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "4fa921bcfeb44973cdae1c8ef74d077ab6827e461ff501da8eb3583f1a4a4010"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "1c32fa5c9961f9b05cad1b59a795db6ab2d3df999f7a06e022bfa04bdc243dc3"
      }
     ]
    }
