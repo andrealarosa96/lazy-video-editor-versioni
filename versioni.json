@@ -2,6 +2,37 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.16.2",
+    "ramo": "v0.16.2",
+    "novita": [
+     "Dalla Home il video scelto si apre subito, pronto da montare",
+     "Le scritte dicono le frasi come le hai dette, mai una parola sola",
+     "Basta scatti all'inizio e grafiche che sfarfallano",
+     "I numeri dicono anche «quasi», «circa» e «più di»",
+     "Installazione da zero di nuovo funzionante"
+    ],
+    "mb": 177,
+    "sha256": "91741ca72d7a692e14540582176c5dee98905339837360da4ebd909b19af1ecc",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "d134ff1db311bdbfe2f449ce11fd9f85bdf1f9a39f74999d702e70ad73a048f5"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "e281ac2fd385c5a8a80153a59d2e98753bc7145ecc57312842f4941849820a72"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "c8da9bec06f709c75cc9095c52df41bcca18310ba74b933d47559aa6f75165cb"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "959d638045d9ba00caf001ac68f931fa794b8c2664c60cb3d91a14403652d876"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.16.1",
     "ramo": "v0.16.1",
     "novita": [
@@ -29,38 +60,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "f4f135106002266701d53842ab45aca6aeef89334adb2e95775b1114a6e170f8"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.16.0",
-    "ramo": "v0.16.0",
-    "novita": [
-     "La chat cambia il video da sola: scrivi e basta, senza copiare niente",
-     "Sottotitoli sfumati nei colori del tuo brand",
-     "Scene 3D nuove: folla, ruota dei contenuti, catena, scala, bersaglio, orologio, barre",
-     "I momenti forti si prendono tutto lo schermo",
-     "Suoni nuovi e gancio con più impatto",
-     "Se sto ancora leggendo il discorso, l'esportazione aspetta il montaggio migliore"
-    ],
-    "mb": 177,
-    "sha256": "d41cd49180d214c266862b1100f4b12347785cf37c15b594aec4749b888b8a58",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "3ca9ec11559f5ca6e2238bc513a1cc20c4c4ee496d9522bcd020f943e489f705"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "36c190a7c56b98e97af585267bf69a6ccdc3cac2cc7e642623b658da72f02128"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "5a2867512d15ef2fd680b9743d3e77210239ed557528fecc2cff22e5e95f7a4b"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "7674638c1a74356246f60f4f4243f1fc212c5bd20a7cdf512270ff4828c4d01d"
      }
     ]
    }
@@ -134,6 +133,41 @@
  "mac-arm64": {
   "prova": {
    "ora": {
+    "versione": "0.16.2",
+    "ramo": "v0.16.2",
+    "novita": [
+     "Dalla Home il video scelto si apre subito, pronto da montare",
+     "Le scritte dicono le frasi come le hai dette, mai una parola sola",
+     "Basta scatti all'inizio e grafiche che sfarfallano",
+     "I numeri dicono anche «quasi», «circa» e «più di»",
+     "Installazione da zero di nuovo funzionante"
+    ],
+    "mb": 200,
+    "sha256": "39186b17f7901db6f2696c2eb44cfdfda0f266e4f7a83ac33fc2690313d773e5",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "744881942256fff51706132eb570f5bf6c331f597485ca9cfe065676e2f3e5d7"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "7b678707b31e7ec02d93e7a4e295a4eb39b2cf595f92e946c91e06bd8a8aacaa"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "3b49ce5931fc81ecf2323b3a9d55979156e9d675830a2709d73775f095a4cef2"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "a0578638e219e87db13176f9e13e0d25dd53bcb636ee08a5236957ee15bab52e"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "c82e3e1c0383294f086e149f3d00019c30f3ff74b08a81bb80086d3b23cce9ca"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.16.1",
     "ramo": "v0.16.1",
     "novita": [
@@ -165,42 +199,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "95ed48527fde515a5b12b8d64b50423d2b4211054d5cd15e24d1cb6582ea19aa"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.16.0",
-    "ramo": "v0.16.0",
-    "novita": [
-     "La chat cambia il video da sola: scrivi e basta, senza copiare niente",
-     "Sottotitoli sfumati nei colori del tuo brand",
-     "Scene 3D nuove: folla, ruota dei contenuti, catena, scala, bersaglio, orologio, barre",
-     "I momenti forti si prendono tutto lo schermo",
-     "Suoni nuovi e gancio con più impatto",
-     "Se sto ancora leggendo il discorso, l'esportazione aspetta il montaggio migliore"
-    ],
-    "mb": 200,
-    "sha256": "2a29d8f950dd053615a0b984f710d2a4cac3d98bbf122ce4aba8f36fbfe1876f",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "f9a3bc4f6b4b275b451deb968eace515865eb8f002e365338a839e7195ef1def"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "c265bfde4c530bd12050d3dd31b7290f891b7d2f38485ee111c5efcefc09a450"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "dcc02da6e80e5b22397c4077b2c8b2bd881173618f9640349fde7a933cdeebdc"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "7359de57cfe38c44f7bc7ff3ad4f464b9dd007473a0bac7df49c8902b9a4c9b8"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "7c7316690b46f28de6d6d162cd784227d891d42c947ffe606a70edfe18fdf44e"
      }
     ]
    }
@@ -282,6 +280,41 @@
  "mac-x64": {
   "prova": {
    "ora": {
+    "versione": "0.16.2",
+    "ramo": "v0.16.2",
+    "novita": [
+     "Dalla Home il video scelto si apre subito, pronto da montare",
+     "Le scritte dicono le frasi come le hai dette, mai una parola sola",
+     "Basta scatti all'inizio e grafiche che sfarfallano",
+     "I numeri dicono anche «quasi», «circa» e «più di»",
+     "Installazione da zero di nuovo funzionante"
+    ],
+    "mb": 223,
+    "sha256": "e1471d9873648de3ed2408c4b0e07c0cb1fae9216820fdea65595e0ef5b127b6",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "a45643970c78a31128da531401fbf5146fb7aed32a44d587819d5a8f795e5f8c"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "c20e2a0cc3c2b36c1da8a5eb4d832c4ab89a252957c43661219ee15cc8618d2b"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "9584f2b298dd8d042c1c17866f4c2c95d0a43ed4f68cd0a2e6237dae6e660350"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "1fe7740f9bf40ddd534096a1d76512e94dedcbcbed1464818151a17bf04c3531"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "d78cdc927736fd3333b08fa43a8bd6fb74b5a12e155fc18d7dc12f3018a634b9"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.16.1",
     "ramo": "v0.16.1",
     "novita": [
@@ -313,42 +346,6 @@
      {
       "file": "mac-x64-05.bin",
       "sha256": "1c32fa5c9961f9b05cad1b59a795db6ab2d3df999f7a06e022bfa04bdc243dc3"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.16.0",
-    "ramo": "v0.16.0",
-    "novita": [
-     "La chat cambia il video da sola: scrivi e basta, senza copiare niente",
-     "Sottotitoli sfumati nei colori del tuo brand",
-     "Scene 3D nuove: folla, ruota dei contenuti, catena, scala, bersaglio, orologio, barre",
-     "I momenti forti si prendono tutto lo schermo",
-     "Suoni nuovi e gancio con più impatto",
-     "Se sto ancora leggendo il discorso, l'esportazione aspetta il montaggio migliore"
-    ],
-    "mb": 223,
-    "sha256": "cbe9cfa0af9a4d80901d53a1ff7fc0e927b6c8f67e5a13694ce3ed79b8dbbf37",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "47f9648cf1e269dd4887ddc26a71ad003d79f8512c7af99b11f419d3ef466ea5"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "e9e6a6de3f84c66cb508152c92da523ab9763a6d3d22e2fa436c341971de82ff"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "90745eaf94daf7fb2579055232f1b493dddd92ef4f9fc0c49a1cfcb674f7ab35"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "77a02ede85fb272be53526dc4f612050614143e0331f51549ddc7da2503bacc2"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "ff3d0f91a7e50dc4d3b47f293e0c959767f36ca29d34153fc898aca01bb9cc3f"
      }
     ]
    }
