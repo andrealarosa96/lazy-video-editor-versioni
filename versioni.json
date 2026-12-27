@@ -2,6 +2,36 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.17.1",
+    "ramo": "v0.17.1",
+    "novita": [
+     "Ricava i reel: da un video lungo, tanti verticali già montati, scegli tu quali tenere",
+     "L'inquadratura ti segue mentre ti muovi, e quando indichi qualcosa si vede",
+     "Il gancio usa solo parole che hai detto davvero",
+     "Niente frasi lasciate a metà nelle scene"
+    ],
+    "mb": 177,
+    "sha256": "2fe92e12889eb003ebf6e918f00e24a5b9a3efe621cac5fc41710af9fd468dca",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "1cdcd97f0b646e67b3c8ca394527c561856316e00eaf9f60df8cc18bb11b2c8d"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "8f41d5f0355a17dc39776fad608dec6ec45c261c7bbf76a2f4e536911e3de0e5"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "8561419c93a8e1336078721deaf369ab6f8072f9f2d2fb0244168f7ee189856c"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "363a01fa06219894b84a121ee12021139a9a90b1a6750d7c2268f0a48cc26e06"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.17.0",
     "ramo": "v0.17.0",
     "novita": [
@@ -28,37 +58,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "3e53453489226df006c2c300bac5c888efa6f6d4a43f51256efa2f78d877b4a6"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.16.2",
-    "ramo": "v0.16.2",
-    "novita": [
-     "Dalla Home il video scelto si apre subito, pronto da montare",
-     "Le scritte dicono le frasi come le hai dette, mai una parola sola",
-     "Basta scatti all'inizio e grafiche che sfarfallano",
-     "I numeri dicono anche «quasi», «circa» e «più di»",
-     "Installazione da zero di nuovo funzionante"
-    ],
-    "mb": 177,
-    "sha256": "91741ca72d7a692e14540582176c5dee98905339837360da4ebd909b19af1ecc",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "d134ff1db311bdbfe2f449ce11fd9f85bdf1f9a39f74999d702e70ad73a048f5"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "e281ac2fd385c5a8a80153a59d2e98753bc7145ecc57312842f4941849820a72"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "c8da9bec06f709c75cc9095c52df41bcca18310ba74b933d47559aa6f75165cb"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "959d638045d9ba00caf001ac68f931fa794b8c2664c60cb3d91a14403652d876"
      }
     ]
    }
@@ -132,6 +131,40 @@
  "mac-arm64": {
   "prova": {
    "ora": {
+    "versione": "0.17.1",
+    "ramo": "v0.17.1",
+    "novita": [
+     "Ricava i reel: da un video lungo, tanti verticali già montati, scegli tu quali tenere",
+     "L'inquadratura ti segue mentre ti muovi, e quando indichi qualcosa si vede",
+     "Il gancio usa solo parole che hai detto davvero",
+     "Niente frasi lasciate a metà nelle scene"
+    ],
+    "mb": 200,
+    "sha256": "9bd9e55556b2bd10780a91752a4f2151a19842c765d294c833e3af57f7042810",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "eaf20b790f95bf4fa02b290da8d83718de8675142595c741e64e448e776f99dd"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "ddd97b8f3ac2067d2a9a2e9ee87988c2031f283993171985ea47f27a2677d03c"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "1fd9a7c4f2c4160724d36851352e1e2deffb73f5d5973be56858638fa5238dcb"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "d0390638ec5cb4e6909d73c995ba05d29ff908481efa4c4470b33b5d6db1fd88"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "c47c829af79652ec37a77bd852ffc7fd838a77a454ee6258b25ca096d28428d9"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.17.0",
     "ramo": "v0.17.0",
     "novita": [
@@ -162,41 +195,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "a5de8c2974769c627f30aeb95aff53b7cf4103b44d3acc1741cde289651efe8e"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.16.2",
-    "ramo": "v0.16.2",
-    "novita": [
-     "Dalla Home il video scelto si apre subito, pronto da montare",
-     "Le scritte dicono le frasi come le hai dette, mai una parola sola",
-     "Basta scatti all'inizio e grafiche che sfarfallano",
-     "I numeri dicono anche «quasi», «circa» e «più di»",
-     "Installazione da zero di nuovo funzionante"
-    ],
-    "mb": 200,
-    "sha256": "39186b17f7901db6f2696c2eb44cfdfda0f266e4f7a83ac33fc2690313d773e5",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "744881942256fff51706132eb570f5bf6c331f597485ca9cfe065676e2f3e5d7"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "7b678707b31e7ec02d93e7a4e295a4eb39b2cf595f92e946c91e06bd8a8aacaa"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "3b49ce5931fc81ecf2323b3a9d55979156e9d675830a2709d73775f095a4cef2"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "a0578638e219e87db13176f9e13e0d25dd53bcb636ee08a5236957ee15bab52e"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "c82e3e1c0383294f086e149f3d00019c30f3ff74b08a81bb80086d3b23cce9ca"
      }
     ]
    }
@@ -278,6 +276,40 @@
  "mac-x64": {
   "prova": {
    "ora": {
+    "versione": "0.17.1",
+    "ramo": "v0.17.1",
+    "novita": [
+     "Ricava i reel: da un video lungo, tanti verticali già montati, scegli tu quali tenere",
+     "L'inquadratura ti segue mentre ti muovi, e quando indichi qualcosa si vede",
+     "Il gancio usa solo parole che hai detto davvero",
+     "Niente frasi lasciate a metà nelle scene"
+    ],
+    "mb": 223,
+    "sha256": "c6342bbe08272bbaa1fbe9fb770f842c7377dcff095c904c3c741e87b777f931",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "a64d9d330a9c36b490c4567f901fceb9b52c2e6cc3787c89964a20413f7bd580"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "83562a465b3d1de7641915b16b455c6f1bd33d977f923a3d913c3b378d058374"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "cb11613672f0ec6eee7f6c4864c8c9229d44d2f3bce5268665c3c6ccb155e4c8"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "cd7f3b93a7b0106a3d0edac01891b3027e57db804028aec035182d20327a40fd"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "7ba4bb8d8212fa0bfe94e86f08c6104a760b099f34ba25599a18b208a32eaf11"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.17.0",
     "ramo": "v0.17.0",
     "novita": [
@@ -308,41 +340,6 @@
      {
       "file": "mac-x64-05.bin",
       "sha256": "93a5d354ea97448c3fabbe6e270e959b1dc37d5b55570fd8cb0a6651ee9d0f59"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.16.2",
-    "ramo": "v0.16.2",
-    "novita": [
-     "Dalla Home il video scelto si apre subito, pronto da montare",
-     "Le scritte dicono le frasi come le hai dette, mai una parola sola",
-     "Basta scatti all'inizio e grafiche che sfarfallano",
-     "I numeri dicono anche «quasi», «circa» e «più di»",
-     "Installazione da zero di nuovo funzionante"
-    ],
-    "mb": 223,
-    "sha256": "e1471d9873648de3ed2408c4b0e07c0cb1fae9216820fdea65595e0ef5b127b6",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "a45643970c78a31128da531401fbf5146fb7aed32a44d587819d5a8f795e5f8c"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "c20e2a0cc3c2b36c1da8a5eb4d832c4ab89a252957c43661219ee15cc8618d2b"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "9584f2b298dd8d042c1c17866f4c2c95d0a43ed4f68cd0a2e6237dae6e660350"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "1fe7740f9bf40ddd534096a1d76512e94dedcbcbed1464818151a17bf04c3531"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "d78cdc927736fd3333b08fa43a8bd6fb74b5a12e155fc18d7dc12f3018a634b9"
      }
     ]
    }
