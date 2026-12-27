@@ -2,6 +2,36 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.17.4",
+    "ramo": "v0.17.4",
+    "novita": [
+     "Ricava i reel: da un video lungo, tanti verticali già montati, scegli tu quali tenere",
+     "L'inquadratura ti segue mentre ti muovi, e quando indichi qualcosa si vede",
+     "Le scritte dicono esattamente quello che dici: «non», «quasi», «60-65%» restano",
+     "La scritta iniziale non promette mai cose che non hai detto"
+    ],
+    "mb": 177,
+    "sha256": "d90190893cbc6727feebabf9648c822405d8c1f67337a51fbadb664d4776b6b9",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "3db445c5f136525acaf7cec04f4b36bd62fcf9cb463ccafd455fabd7b5db00d6"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "1f87827af65eb877147d55d355e9bad1f01b55e72c5538d4dfcf23bdbeda908a"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "16e200477e2c1c3e3dc3e5d83117ae6291c2018c3bace7722d3176511ed00ad2"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "43f10f8e323cf3c4586775995345bd1a5244b62f1266260cc7584de6ddcc9ea7"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.17.3",
     "ramo": "v0.17.3",
     "novita": [
@@ -28,36 +58,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "8744027b17e2ff8fe5fe2fe9ca5d18a7bb427c128d3111ac71cc219a5517574c"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.17.2",
-    "ramo": "v0.17.2",
-    "novita": [
-     "Ricava i reel: da un video lungo, tanti verticali già montati, scegli tu quali tenere",
-     "L'inquadratura ti segue mentre ti muovi, e quando indichi qualcosa si vede",
-     "La scritta iniziale non promette mai cose che non hai detto",
-     "I numeri compaiono quando li dici, con «quasi» e «circa»"
-    ],
-    "mb": 177,
-    "sha256": "41f51fe3837a1be6175c6cc28780ad73613c09a746cc5462dc7372db90507c24",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "238991390ce3c1e11c864f3ac6664e82ea2f3dcc87fe59928b2d93bd6e9cc1a7"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "d7f30de0dc7522b31e0aa1aa6a798ee04eca2539d7b9ef3ce5d691d6daa4d65f"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "9fde60c2bafc01b17156a0517664b13b2272d2ee7c89fc77522e36d2a0e44ab4"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "99d67e61f01962d8c1712872882330905186f6180129d0943b50d625ad021c21"
      }
     ]
    }
@@ -131,6 +131,40 @@
  "mac-arm64": {
   "prova": {
    "ora": {
+    "versione": "0.17.4",
+    "ramo": "v0.17.4",
+    "novita": [
+     "Ricava i reel: da un video lungo, tanti verticali già montati, scegli tu quali tenere",
+     "L'inquadratura ti segue mentre ti muovi, e quando indichi qualcosa si vede",
+     "Le scritte dicono esattamente quello che dici: «non», «quasi», «60-65%» restano",
+     "La scritta iniziale non promette mai cose che non hai detto"
+    ],
+    "mb": 200,
+    "sha256": "aab875e36c715a4d9910a58349e69be7458dddcd140b137974529582b2764e11",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "988696b1159c67629523068852de542a1315caf98572bc5529b6577ac509f387"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "ab9435a77a96aa75366ec86574e4f048bfb380255ccae574eec29bf2cb80e82d"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "b727d80bf8c5e3ab622848a3804e2e9391fca875bcf5ee94cba919c47618374e"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "401a00ae7442109c3afd8574c6d8d47784df4dcc9f3c50377ca1c97be3bb1f9d"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "4d5e30d095811d6a0d65be21bd3034b72a8a890a5f241215e741678cf940d64c"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.17.3",
     "ramo": "v0.17.3",
     "novita": [
@@ -161,40 +195,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "c8cedd4092199768e1b7e11db1b66854d2639d917e52124f2cffd65282dd0f56"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.17.2",
-    "ramo": "v0.17.2",
-    "novita": [
-     "Ricava i reel: da un video lungo, tanti verticali già montati, scegli tu quali tenere",
-     "L'inquadratura ti segue mentre ti muovi, e quando indichi qualcosa si vede",
-     "La scritta iniziale non promette mai cose che non hai detto",
-     "I numeri compaiono quando li dici, con «quasi» e «circa»"
-    ],
-    "mb": 200,
-    "sha256": "45d371f48faac8e6fc49ab5873ddacb019bc8560827ac74b9ab0bb4ce84eb48b",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "25f81d29040a863a758a863c41c151cc2d8e772af65533cce4fd43ae590f4f6a"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "79c7c7177f34b02f58c4ca21fd7f35e4226fffd7e6171a5b20fe494bd6172323"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "7e70821dc9b4580f94d64fcb5d8f033f177584afd0823f6504ef37fee3181947"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "1ce7001f9a887741e10225c1b1b2e36126010af522c4bfb804ff848da18ff841"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "d71884d932c351c8bf8169597288c01fc06beea08d5a7954bd4c06fa4d29181c"
      }
     ]
    }
@@ -276,6 +276,40 @@
  "mac-x64": {
   "prova": {
    "ora": {
+    "versione": "0.17.4",
+    "ramo": "v0.17.4",
+    "novita": [
+     "Ricava i reel: da un video lungo, tanti verticali già montati, scegli tu quali tenere",
+     "L'inquadratura ti segue mentre ti muovi, e quando indichi qualcosa si vede",
+     "Le scritte dicono esattamente quello che dici: «non», «quasi», «60-65%» restano",
+     "La scritta iniziale non promette mai cose che non hai detto"
+    ],
+    "mb": 223,
+    "sha256": "d70a9a6e32e5d703cef8f4e8d506f5ea2105e3bb9b496e7a5b370eb2b792f2d2",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "f439c709645b4684edd68338a3410346ece60c74518b403087c0de76a52391b7"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "c2fb1ee7b0d051f954a91c49298ae1183e9ce96195eae698d0bde1b954ed37cb"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "ef92d6c9add66516fbb42ed62dffe333add3af42ba82fc9d5747a51c48337d97"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "6ce33f58dad68fdc0925ad65d6270b5cd90f04c59cf1e16966ed484901a0d9cf"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "1be26e687071a6fe26132b9d938672b20b5f073aa87b91b2249388c85d93466d"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.17.3",
     "ramo": "v0.17.3",
     "novita": [
@@ -306,40 +340,6 @@
      {
       "file": "mac-x64-05.bin",
       "sha256": "97525a47d74cf5f6995afa17c3c404b77a04f45d815e8b25c3016988da899977"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.17.2",
-    "ramo": "v0.17.2",
-    "novita": [
-     "Ricava i reel: da un video lungo, tanti verticali già montati, scegli tu quali tenere",
-     "L'inquadratura ti segue mentre ti muovi, e quando indichi qualcosa si vede",
-     "La scritta iniziale non promette mai cose che non hai detto",
-     "I numeri compaiono quando li dici, con «quasi» e «circa»"
-    ],
-    "mb": 223,
-    "sha256": "4f33fc5f7f486b47c146d7241e1868f09e6ab52cdeb91dc3ca5803b08db2f7dd",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "41e32f0ab0f9f20cab8a7a7c84e4458b1483010fcf9a87064cdae31d0466c49d"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "3a495efdcdeaceb2140993817b67e9eb667f7d14bbeeeb9beb9ad5dc4a15fd65"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "1730b9c61eaf0454824b3c66d623bc624b5f8f186fb02696ec43d27577984ff3"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "3eb5f687fa4946a895f35c5a04190ccce4007407726373c1d9e9ef51cd3f1195"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "4dd1bd1975af196d85305f65f461f77c2d19d32786091a6e7b31ebec323961d5"
      }
     ]
    }
