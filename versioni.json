@@ -2,6 +2,40 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.20.1",
+    "ramo": "v0.20.1",
+    "novita": [
+     "Stile Passa dietro: tu davanti, le parole ti scorrono alle spalle. Otto ambienti e cinque movimenti",
+     "Colori video per video: il tuo brand, le sue varianti, otto tavolozze o tre colori scelti da te",
+     "Sottotitoli sempre leggibili: una targhetta scura compare quando il fondo ha un colore simile",
+     "Ritaglio dallo sfondo più veloce, con il tempo che manca"
+    ],
+    "mb": 199,
+    "sha256": "f38d8e953e226e77242721e9222378489caa8fa9e5ffbbb96cc646630b4367b1",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "d8606736fc7ea0e0c7f350a7737a6e77cf7a691d7e355335dc849164f04794ef"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "19079cc688fd8ec0450c58f8395eefe2bc4cba807385fd21a617a902dbaf4974"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "5da068633c33278daafd22ddf8dcba3354a852e487e5ae1b229635e94a571697"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "a0dc9bfa705be912989171afd6aabee5d859f11e8cba37d8eafc3e02f67640f2"
+     },
+     {
+      "file": "windows-05.bin",
+      "sha256": "40a559c52b82986d8a58e444b594fbd33452d55aefbb13e1f944465e9670fc3d"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.20.0",
     "ramo": "v0.20.0",
     "novita": [
@@ -32,35 +66,6 @@
      {
       "file": "windows-05.bin",
       "sha256": "79c6ac2a67a5cd6578ef74859dc615fff5dbfebc094d00ba06cfe5ba14d446f6"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.19.1",
-    "ramo": "v0.19.1",
-    "novita": [
-     "Chiusura solo del tuo brand, con «Segui la pagina»: chi parla non resta più fermo dietro",
-     "Gancio: numeri e «circa» restano come li hai detti, e lo rifai con un clic dall'Analisi",
-     "Analisi più svelta e anteprima dal vivo più grande"
-    ],
-    "mb": 177,
-    "sha256": "8933d4a653ab9352214a1126274752d59cc0b3f2356317f37b5e4a90d5491825",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "c6f0423a252ddfbc780337ac7ac7d753f5c51323e60c5efa9218e34407ac10e6"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "80196e3c7e3f9f418f3d49dd8f87f187cc09c72799dfdc0ab0060d30370735a4"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "f52d4499c8cff8866cdb9b63f18f4c8f6d755fe9648e7e60f7e56fb3fd262407"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "556f695a72179dae9e0faf8dc413d6ae3243e33daff29cfc4a9eafe414e057d2"
      }
     ]
    }
@@ -131,6 +136,40 @@
  "mac-arm64": {
   "prova": {
    "ora": {
+    "versione": "0.20.1",
+    "ramo": "v0.20.1",
+    "novita": [
+     "Stile Passa dietro: tu davanti, le parole ti scorrono alle spalle. Otto ambienti e cinque movimenti",
+     "Colori video per video: il tuo brand, le sue varianti, otto tavolozze o tre colori scelti da te",
+     "Sottotitoli sempre leggibili: una targhetta scura compare quando il fondo ha un colore simile",
+     "Ritaglio dallo sfondo più veloce, con il tempo che manca"
+    ],
+    "mb": 223,
+    "sha256": "595953c8557d8d788012b8dc334182232ed5dbfee4b0363668bbb747af5c7022",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "dd29c5eeb176ce708317d0f379d3a77bfd5fd32f9d45181e6d25555f88073ae1"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "74fde04c5ee9c7fe26ac109c82e0c225d040947875690ff5379e4fc3cc5b875d"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "9b2dc0df507223d1ad7e34bd3991e2065040628775b03626a9ccaf153611bf2a"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "073f9de200952897392190eae6f14677af44aad7afefd5fd9eaf66ffc8eaefef"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "5f5636b7aee7cf8a09bc35465de1b9e687792b2b8d54c965381d0848bd82ca6b"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.20.0",
     "ramo": "v0.20.0",
     "novita": [
@@ -161,39 +200,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "8b344b75a85e9d80274c21ed29725a6db32426c91bd5de98dbe38ecb118d0565"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.19.1",
-    "ramo": "v0.19.1",
-    "novita": [
-     "Chiusura solo del tuo brand, con «Segui la pagina»: chi parla non resta più fermo dietro",
-     "Gancio: numeri e «circa» restano come li hai detti, e lo rifai con un clic dall'Analisi",
-     "Analisi più svelta e anteprima dal vivo più grande"
-    ],
-    "mb": 200,
-    "sha256": "6f0410a35290fc07d5d0ece9a9c50dcddcacd7e087ed1fe17017826f9bb421c8",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "534e9e080a276cd1456271f15cc55df295c992036a64709f8dae2c0f6b53ed01"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "55b7ec7705cfaff34801780d01cdb22e783a863913fa75ee580c6ccb61f5e93c"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "29269ef7e68ea52e2b6e5a665068cded71a37ea8311e4860d838144444bec994"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "0362398f5d191e90c57ec610b97bc000ca2f9adee67c0cab149f0179f89dfdf5"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "b116b0a988f011d033e600c7afdf1f27f84078d5dc99667db06de062ee6cf71c"
      }
     ]
    }
@@ -272,6 +278,44 @@
  "mac-x64": {
   "prova": {
    "ora": {
+    "versione": "0.20.1",
+    "ramo": "v0.20.1",
+    "novita": [
+     "Stile Passa dietro: tu davanti, le parole ti scorrono alle spalle. Otto ambienti e cinque movimenti",
+     "Colori video per video: il tuo brand, le sue varianti, otto tavolozze o tre colori scelti da te",
+     "Sottotitoli sempre leggibili: una targhetta scura compare quando il fondo ha un colore simile",
+     "Ritaglio dallo sfondo più veloce, con il tempo che manca"
+    ],
+    "mb": 247,
+    "sha256": "de1a87152c8b49c5301eebd7761b73d799fb3a5ae052d53577a3d4fceccc3e8a",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "a8129d51c3bd7e902274b23d4068b4c115c43caab25d2e39867cf5a5b83d440b"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "1e401839ae8041dea1cd7e60a53403fb265ce1ce816361b1b8ded2f27c833b8c"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "dbe8000f3b9339ab90858ba08e391934eb5afb12cf81efade8053897d6a44ecf"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "07214a35aca2229ddf92bca20559087eefdf294fc270558822f0ebe72851fcb8"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "2f9d9e693d9ba89bf764828ccf896d71ba40adc41efc2e91bf7a606d224709bd"
+     },
+     {
+      "file": "mac-x64-06.bin",
+      "sha256": "dd746c5b69ff114434694d0624389085e18234f2eeae8fc719822057c45ea287"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.20.0",
     "ramo": "v0.20.0",
     "novita": [
@@ -306,39 +350,6 @@
      {
       "file": "mac-x64-06.bin",
       "sha256": "0cc215726d89ed46aab6a421347d578c4e336b4a5d211044e5dca123b91d2369"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.19.1",
-    "ramo": "v0.19.1",
-    "novita": [
-     "Chiusura solo del tuo brand, con «Segui la pagina»: chi parla non resta più fermo dietro",
-     "Gancio: numeri e «circa» restano come li hai detti, e lo rifai con un clic dall'Analisi",
-     "Analisi più svelta e anteprima dal vivo più grande"
-    ],
-    "mb": 223,
-    "sha256": "dcab74020f84838b984c214f32a9bdef1e6be9b5cde1d68468eedf8c61759309",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "a5d56f1c39351c941ffad7adc53f30c3b9b9ea7a9a8c58c474675fbce7ea446b"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "d68adfcfe333f88c153ab364ee8f5811ae5bf9fafa3e83cb22b0502aed237671"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "e022347bbcaa3e342e260ee52fadd7b01d6df333f0397f55f8e7fb1451c62fed"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "ab32e5c955243184b8ce9710ac6c4fd7ef7771b4a4a1d997a09214ef84cb1f05"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "a4f01151407f067b6833b6ac901818c9307aa6c8aa73faa9aaad1e7bf850dc45"
      }
     ]
    }
