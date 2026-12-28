@@ -2,6 +2,40 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.20.0",
+    "ramo": "v0.20.0",
+    "novita": [
+     "Stile Passa dietro: tu davanti, le parole ti scorrono alle spalle. Otto ambienti e cinque movimenti",
+     "Colori video per video: il tuo brand, le sue varianti, otto tavolozze o tre colori scelti da te",
+     "Sottotitoli sempre leggibili: una targhetta scura compare quando il fondo ha un colore simile",
+     "Gancio: l'oggetto non copre più le parole"
+    ],
+    "mb": 199,
+    "sha256": "17729ac1803e94dc97650b5b3b11c6537f59a62bbbc8880c583674987c0c5d8b",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "7e184810a6c76e004ed4f0828afe7afc715610c1d2253eadd3dbb459241c8b33"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "248e296e5a7406a8ca098d308f724db4b03338a4eb661b3cf3865f2f5dfc8a76"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "d852e349ddc8648a5b216f2a3fb46ac13d56fd77082c3801d997f650c3e734c4"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "28a18b1793f2d37b803299148bb909ab8231fae0405efa5806851b0e227a068e"
+     },
+     {
+      "file": "windows-05.bin",
+      "sha256": "79c6ac2a67a5cd6578ef74859dc615fff5dbfebc094d00ba06cfe5ba14d446f6"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.19.1",
     "ramo": "v0.19.1",
     "novita": [
@@ -27,36 +61,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "556f695a72179dae9e0faf8dc413d6ae3243e33daff29cfc4a9eafe414e057d2"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.19.0",
-    "ramo": "v0.19.0",
-    "novita": [
-     "Gancio completo: dal primo istante si vede chi parla, si sente la voce e si legge la scritta",
-     "Analisi iniziale del video: contesto, errori trovati e quelli già sistemati",
-     "Anteprima dal vivo per ogni social mentre monti, con un clic",
-     "I video girati in HDR hanno i colori giusti"
-    ],
-    "mb": 177,
-    "sha256": "44f2a12c4041c324a21d6b6b691a2d4ab15b5bc970666dded27eddfa52172a77",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "750e3c6a4094eed49c6a1627548725f9d2c7ba0d22cb3fd7a3f177849113a33c"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "836cacdfd0b7240f9d74e0539f14a13faa90df7abf7fea89d8611fc0f50ff602"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "0bcc8d881c66445f2156da48ac6c3bebfcbfb99055fcbc655fab74ed0d063cb5"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "e8681d43b130cbcd266fd94eda715234dcce85b801848e9e6c668eb4e507f57b"
      }
     ]
    }
@@ -127,6 +131,40 @@
  "mac-arm64": {
   "prova": {
    "ora": {
+    "versione": "0.20.0",
+    "ramo": "v0.20.0",
+    "novita": [
+     "Stile Passa dietro: tu davanti, le parole ti scorrono alle spalle. Otto ambienti e cinque movimenti",
+     "Colori video per video: il tuo brand, le sue varianti, otto tavolozze o tre colori scelti da te",
+     "Sottotitoli sempre leggibili: una targhetta scura compare quando il fondo ha un colore simile",
+     "Gancio: l'oggetto non copre più le parole"
+    ],
+    "mb": 223,
+    "sha256": "8a062e5d926bdf6c9f64d9fffc0f82a10609b2d123c39bf9057c298a672fa380",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "824d479bcd2e94a80834c5fdef41691e2bb5734054c40b73d2421864ef7bb2cd"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "aa15fe077b5c546eb6594e63708490b23ca95de6bb6be9269bcb007e5add6ed6"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "f375076376076b763df61130777d73fa75a12067636942d3b5032537cb45e809"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "751e6e3b4a28653f25836575e33739151ebaff46d72a5db18894ea9dc01611d2"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "8b344b75a85e9d80274c21ed29725a6db32426c91bd5de98dbe38ecb118d0565"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.19.1",
     "ramo": "v0.19.1",
     "novita": [
@@ -156,40 +194,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "b116b0a988f011d033e600c7afdf1f27f84078d5dc99667db06de062ee6cf71c"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.19.0",
-    "ramo": "v0.19.0",
-    "novita": [
-     "Gancio completo: dal primo istante si vede chi parla, si sente la voce e si legge la scritta",
-     "Analisi iniziale del video: contesto, errori trovati e quelli già sistemati",
-     "Anteprima dal vivo per ogni social mentre monti, con un clic",
-     "I video girati in HDR hanno i colori giusti"
-    ],
-    "mb": 200,
-    "sha256": "19f651b2c4e4f877bcdc9e42690792d6d1bd10bd5fa696c9bf964a6d75f5bbad",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "60871b2c6215f488511d083a5a4d4fcc166466ded7d5ee57814cd23b6f16ae7e"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "8c89d6f9eabf81602f64a7ae8e498f65b0374e87ef2d973fd690a781c13cd075"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "12dd885c1ecc5be029afc350ebcb2c4a4e2cac255e9095d08c520452298d634e"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "f44f2735198661bfa26a75b81271b38d7d670c3b38378f5de1f2d7ce052f2106"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "991c05b36f791c5b0bc94ba050cb2ac79bc4c5d9979e502c79014da7548c37f2"
      }
     ]
    }
@@ -268,6 +272,44 @@
  "mac-x64": {
   "prova": {
    "ora": {
+    "versione": "0.20.0",
+    "ramo": "v0.20.0",
+    "novita": [
+     "Stile Passa dietro: tu davanti, le parole ti scorrono alle spalle. Otto ambienti e cinque movimenti",
+     "Colori video per video: il tuo brand, le sue varianti, otto tavolozze o tre colori scelti da te",
+     "Sottotitoli sempre leggibili: una targhetta scura compare quando il fondo ha un colore simile",
+     "Gancio: l'oggetto non copre più le parole"
+    ],
+    "mb": 247,
+    "sha256": "e34a8d9b8a26426e0a468801c8265eccb203b0d94e3698afafe929fc84456c57",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "8f5248a9e7ebadd9341d977509d794c1e2779531c793de579e44861c213486d6"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "b43e0f5340bd5abc22f0fb2a149e91142d2169db4f77db3b618fcda679ba1888"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "3b0ab81bc1338cbc21b550e1ee4c466e53fc6d15fcd898324384673866391419"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "83c207a80ae1e38df52beef742a15b24fe712e52b0edc243ca84fe44d87dd1ad"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "65ce8bcebda019678ca8feaf4e9469c452767dd69bada71ba6b5ccbf00aaca94"
+     },
+     {
+      "file": "mac-x64-06.bin",
+      "sha256": "0cc215726d89ed46aab6a421347d578c4e336b4a5d211044e5dca123b91d2369"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.19.1",
     "ramo": "v0.19.1",
     "novita": [
@@ -297,40 +339,6 @@
      {
       "file": "mac-x64-05.bin",
       "sha256": "a4f01151407f067b6833b6ac901818c9307aa6c8aa73faa9aaad1e7bf850dc45"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.19.0",
-    "ramo": "v0.19.0",
-    "novita": [
-     "Gancio completo: dal primo istante si vede chi parla, si sente la voce e si legge la scritta",
-     "Analisi iniziale del video: contesto, errori trovati e quelli già sistemati",
-     "Anteprima dal vivo per ogni social mentre monti, con un clic",
-     "I video girati in HDR hanno i colori giusti"
-    ],
-    "mb": 223,
-    "sha256": "e3f10943ee07ed9136083212e5000f9a0ddfbbde7f13c0cb4f5013593752db87",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "9e3b0cc8a0c19060ef46bc14c1460aebaeae31e2874e65553fedcec86081a978"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "e056c2d540f17dc1e18d77f6cf8c20d2c963442db9de5156bd8aca0f496aa24c"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "eb6f94dc58ab896e5d95f777afd8c2fd626b546eb8f6920e3f1afa53d6f77014"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "41dd23dc690900c36a24c96a12596a8333f69b21dc4c09d859a8e789eec377d7"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "e5045162fd35d5d337abc185812f3697ad1291892da7e18f486e610961aa97b6"
      }
     ]
    }
