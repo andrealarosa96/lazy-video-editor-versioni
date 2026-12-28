@@ -2,6 +2,37 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.18.0",
+    "ramo": "v0.18.0",
+    "novita": [
+     "Il gancio: in un secondo le parole del tema entrano in 3D con un oggetto e un suono",
+     "Che cosa vuoi creare: reel, storia, carosello, post, orizzontale nel verticale, YouTube",
+     "Anteprima di come esce dentro ogni social",
+     "Il muro delle ore che perde pezzi e si ricostruisce mentre parli",
+     "Suoni solo quando succede qualcosa e colori fedeli nel video esportato"
+    ],
+    "mb": 177,
+    "sha256": "2a44cb9abb49307dec85d1141c4f3688991940889056e263f4ccfa88627d036f",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "407c7281d0cab1009437c58ae33389c81613520701037a91162278f54114f703"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "912f58203bc02d2f3f4bcfa89bc87b3318270ad71e6003b0b3dd769e66f9821e"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "b31df4eb7aa97b12478b214e34185e0557f634b23e408e1fb22d92b5bf8bac28"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "c27f53b50f1e11a9ae781c95cc69ce7d515c243c179550b9d26d50a3d51e5378"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.17.5",
     "ramo": "v0.17.5",
     "novita": [
@@ -28,36 +59,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "43ccf637bdae3555c15a345cc95de08931cdc47288c76524ef3e3bf85a272893"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.17.4",
-    "ramo": "v0.17.4",
-    "novita": [
-     "Ricava i reel: da un video lungo, tanti verticali già montati, scegli tu quali tenere",
-     "L'inquadratura ti segue mentre ti muovi, e quando indichi qualcosa si vede",
-     "Le scritte dicono esattamente quello che dici: «non», «quasi», «60-65%» restano",
-     "La scritta iniziale non promette mai cose che non hai detto"
-    ],
-    "mb": 177,
-    "sha256": "d90190893cbc6727feebabf9648c822405d8c1f67337a51fbadb664d4776b6b9",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "3db445c5f136525acaf7cec04f4b36bd62fcf9cb463ccafd455fabd7b5db00d6"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "1f87827af65eb877147d55d355e9bad1f01b55e72c5538d4dfcf23bdbeda908a"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "16e200477e2c1c3e3dc3e5d83117ae6291c2018c3bace7722d3176511ed00ad2"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "43f10f8e323cf3c4586775995345bd1a5244b62f1266260cc7584de6ddcc9ea7"
      }
     ]
    }
@@ -128,6 +129,41 @@
  "mac-arm64": {
   "prova": {
    "ora": {
+    "versione": "0.18.0",
+    "ramo": "v0.18.0",
+    "novita": [
+     "Il gancio: in un secondo le parole del tema entrano in 3D con un oggetto e un suono",
+     "Che cosa vuoi creare: reel, storia, carosello, post, orizzontale nel verticale, YouTube",
+     "Anteprima di come esce dentro ogni social",
+     "Il muro delle ore che perde pezzi e si ricostruisce mentre parli",
+     "Suoni solo quando succede qualcosa e colori fedeli nel video esportato"
+    ],
+    "mb": 200,
+    "sha256": "686f4198f19bae4df0c86e26160d8e1f221eec020dbe3decca8aa87c7c699ef2",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "2c0be8e93fd0f5b6896952b1a783537e033b6cfa061702359d9d8d564fb698cb"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "10f2021ef9abe8daa2de2c36aa8f1ac31230ba3e6ff858d6879d579152d4133b"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "da7e6572fc3df3cd547628fc6f144449b9717afdcfb9b807243d554ed209294e"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "e20405376e44d02566d96896edb94ce5b5925ba1907b6009f0c0056fba1b782a"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "005ab090fbb5ebeeb8201951cf589a3e600f0d10e93fd3b8968dbc10d4611968"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.17.5",
     "ramo": "v0.17.5",
     "novita": [
@@ -158,40 +194,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "e3cc3fa46be15c2a89528a214065afb071206a7898db232c3789649475e0c4f4"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.17.4",
-    "ramo": "v0.17.4",
-    "novita": [
-     "Ricava i reel: da un video lungo, tanti verticali già montati, scegli tu quali tenere",
-     "L'inquadratura ti segue mentre ti muovi, e quando indichi qualcosa si vede",
-     "Le scritte dicono esattamente quello che dici: «non», «quasi», «60-65%» restano",
-     "La scritta iniziale non promette mai cose che non hai detto"
-    ],
-    "mb": 200,
-    "sha256": "aab875e36c715a4d9910a58349e69be7458dddcd140b137974529582b2764e11",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "988696b1159c67629523068852de542a1315caf98572bc5529b6577ac509f387"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "ab9435a77a96aa75366ec86574e4f048bfb380255ccae574eec29bf2cb80e82d"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "b727d80bf8c5e3ab622848a3804e2e9391fca875bcf5ee94cba919c47618374e"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "401a00ae7442109c3afd8574c6d8d47784df4dcc9f3c50377ca1c97be3bb1f9d"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "4d5e30d095811d6a0d65be21bd3034b72a8a890a5f241215e741678cf940d64c"
      }
     ]
    }
@@ -270,6 +272,41 @@
  "mac-x64": {
   "prova": {
    "ora": {
+    "versione": "0.18.0",
+    "ramo": "v0.18.0",
+    "novita": [
+     "Il gancio: in un secondo le parole del tema entrano in 3D con un oggetto e un suono",
+     "Che cosa vuoi creare: reel, storia, carosello, post, orizzontale nel verticale, YouTube",
+     "Anteprima di come esce dentro ogni social",
+     "Il muro delle ore che perde pezzi e si ricostruisce mentre parli",
+     "Suoni solo quando succede qualcosa e colori fedeli nel video esportato"
+    ],
+    "mb": 223,
+    "sha256": "553ceaa99e1db4f59825f8d9b51f05000f011d86894f63c707a244d6ba77b751",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "1424911988c103effe29266f630120fa203ac45fdee5b0de99af669e32604ac2"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "2e4a452bc49831e6c4e8da3da885590640daa9ae6d3aee7ea4a173959a4ed77e"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "d51a4d3f9d4e13ae98e986ac506349710e4a7ef008591433f4dccd3c99f3113e"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "5cde4c5e759dd412522ebc153fedd3bd39e10ba11ba95750c8afba58d992d526"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "8c7987a63bba1064539956fb4ce53610c9f50fae3254ae8ebc6a306ef2c83ef9"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.17.5",
     "ramo": "v0.17.5",
     "novita": [
@@ -300,40 +337,6 @@
      {
       "file": "mac-x64-05.bin",
       "sha256": "2d183f0b0a652f870efeb57ac46f1eb056614ec65cf1115053cbc11c18502992"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.17.4",
-    "ramo": "v0.17.4",
-    "novita": [
-     "Ricava i reel: da un video lungo, tanti verticali già montati, scegli tu quali tenere",
-     "L'inquadratura ti segue mentre ti muovi, e quando indichi qualcosa si vede",
-     "Le scritte dicono esattamente quello che dici: «non», «quasi», «60-65%» restano",
-     "La scritta iniziale non promette mai cose che non hai detto"
-    ],
-    "mb": 223,
-    "sha256": "d70a9a6e32e5d703cef8f4e8d506f5ea2105e3bb9b496e7a5b370eb2b792f2d2",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "f439c709645b4684edd68338a3410346ece60c74518b403087c0de76a52391b7"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "c2fb1ee7b0d051f954a91c49298ae1183e9ce96195eae698d0bde1b954ed37cb"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "ef92d6c9add66516fbb42ed62dffe333add3af42ba82fc9d5747a51c48337d97"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "6ce33f58dad68fdc0925ad65d6270b5cd90f04c59cf1e16966ed484901a0d9cf"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "1be26e687071a6fe26132b9d938672b20b5f073aa87b91b2249388c85d93466d"
      }
     ]
    }
