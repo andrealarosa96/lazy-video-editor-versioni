@@ -2,6 +2,36 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.19.0",
+    "ramo": "v0.19.0",
+    "novita": [
+     "Gancio completo: dal primo istante si vede chi parla, si sente la voce e si legge la scritta",
+     "Analisi iniziale del video: contesto, errori trovati e quelli già sistemati",
+     "Anteprima dal vivo per ogni social mentre monti, con un clic",
+     "I video girati in HDR hanno i colori giusti"
+    ],
+    "mb": 177,
+    "sha256": "44f2a12c4041c324a21d6b6b691a2d4ab15b5bc970666dded27eddfa52172a77",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "750e3c6a4094eed49c6a1627548725f9d2c7ba0d22cb3fd7a3f177849113a33c"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "836cacdfd0b7240f9d74e0539f14a13faa90df7abf7fea89d8611fc0f50ff602"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "0bcc8d881c66445f2156da48ac6c3bebfcbfb99055fcbc655fab74ed0d063cb5"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "e8681d43b130cbcd266fd94eda715234dcce85b801848e9e6c668eb4e507f57b"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.18.2",
     "ramo": "v0.18.2",
     "novita": [
@@ -29,37 +59,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "a5e6373f708936ea0dd7713c6771ea546768601fac2498ed9e05b147af49f6e3"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.18.1",
-    "ramo": "v0.18.1",
-    "novita": [
-     "Il gancio: in un secondo le parole del tema entrano in 3D con un oggetto e un suono, e la voce apre con la frase più forte",
-     "Che cosa vuoi creare: reel, storia, carosello, post, orizzontale nel verticale, YouTube",
-     "Anteprima di come esce dentro ogni social",
-     "Il muro delle ore che perde pezzi e si ricostruisce mentre parli",
-     "Suoni solo quando succede qualcosa e colori fedeli nel video esportato"
-    ],
-    "mb": 177,
-    "sha256": "24d66c1528cbf152aad5eb56e8ef8c76ed8b2277975318219dab7cbd6f2cc714",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "c01b03931e7d8671a054151de5eb625cf925224a03f2f778b379685754bce86c"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "f5d660ae6fc9315a2f99d75250493a318a4bbeb348da1805163f0c06a6a35c4d"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "14d2ed7aa0e7253e11a6354ec661692f9d0c41dda7b70c952224453c94bbfc54"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "231b3e333dfde3b3956e1fc3d4a307638d318d2ba02d2e41b01fc2f9b4b89f50"
      }
     ]
    }
@@ -130,6 +129,40 @@
  "mac-arm64": {
   "prova": {
    "ora": {
+    "versione": "0.19.0",
+    "ramo": "v0.19.0",
+    "novita": [
+     "Gancio completo: dal primo istante si vede chi parla, si sente la voce e si legge la scritta",
+     "Analisi iniziale del video: contesto, errori trovati e quelli già sistemati",
+     "Anteprima dal vivo per ogni social mentre monti, con un clic",
+     "I video girati in HDR hanno i colori giusti"
+    ],
+    "mb": 200,
+    "sha256": "19f651b2c4e4f877bcdc9e42690792d6d1bd10bd5fa696c9bf964a6d75f5bbad",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "60871b2c6215f488511d083a5a4d4fcc166466ded7d5ee57814cd23b6f16ae7e"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "8c89d6f9eabf81602f64a7ae8e498f65b0374e87ef2d973fd690a781c13cd075"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "12dd885c1ecc5be029afc350ebcb2c4a4e2cac255e9095d08c520452298d634e"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "f44f2735198661bfa26a75b81271b38d7d670c3b38378f5de1f2d7ce052f2106"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "991c05b36f791c5b0bc94ba050cb2ac79bc4c5d9979e502c79014da7548c37f2"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.18.2",
     "ramo": "v0.18.2",
     "novita": [
@@ -161,41 +194,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "9b47d9d5f7ae4c58ca0cbfde7f43f43b20f6d49ca5e26906584f54f9631d48ba"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.18.1",
-    "ramo": "v0.18.1",
-    "novita": [
-     "Il gancio: in un secondo le parole del tema entrano in 3D con un oggetto e un suono, e la voce apre con la frase più forte",
-     "Che cosa vuoi creare: reel, storia, carosello, post, orizzontale nel verticale, YouTube",
-     "Anteprima di come esce dentro ogni social",
-     "Il muro delle ore che perde pezzi e si ricostruisce mentre parli",
-     "Suoni solo quando succede qualcosa e colori fedeli nel video esportato"
-    ],
-    "mb": 200,
-    "sha256": "ab8738a1540c3b5cec53a2b1ca73ce9e2432081fb75f340dda86ac27d393e4db",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "58204b6833ec8e513932e424ca3f9e029dc54976ac21c2c94379fe52467ea88c"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "b2a1b149058e79b07487c3e30328e89cbc726db9a4061f8e084d5bdf8bb142aa"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "9554d8f42f409bc63393a2d75d07d0d34890967d231834016ecaa979b2622d4b"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "643a97d990da47e8d86c64e9cb91b264d09b6bec6ae3db58b5012e9cb4012065"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "98567bc3e38195e4615c949386e110dfcfe70c58d94d6a0d1e8a2646ade1115c"
      }
     ]
    }
@@ -274,6 +272,40 @@
  "mac-x64": {
   "prova": {
    "ora": {
+    "versione": "0.19.0",
+    "ramo": "v0.19.0",
+    "novita": [
+     "Gancio completo: dal primo istante si vede chi parla, si sente la voce e si legge la scritta",
+     "Analisi iniziale del video: contesto, errori trovati e quelli già sistemati",
+     "Anteprima dal vivo per ogni social mentre monti, con un clic",
+     "I video girati in HDR hanno i colori giusti"
+    ],
+    "mb": 223,
+    "sha256": "e3f10943ee07ed9136083212e5000f9a0ddfbbde7f13c0cb4f5013593752db87",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "9e3b0cc8a0c19060ef46bc14c1460aebaeae31e2874e65553fedcec86081a978"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "e056c2d540f17dc1e18d77f6cf8c20d2c963442db9de5156bd8aca0f496aa24c"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "eb6f94dc58ab896e5d95f777afd8c2fd626b546eb8f6920e3f1afa53d6f77014"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "41dd23dc690900c36a24c96a12596a8333f69b21dc4c09d859a8e789eec377d7"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "e5045162fd35d5d337abc185812f3697ad1291892da7e18f486e610961aa97b6"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.18.2",
     "ramo": "v0.18.2",
     "novita": [
@@ -305,41 +337,6 @@
      {
       "file": "mac-x64-05.bin",
       "sha256": "44c631281adf9c54f6cd7d540c735349e88924ec0d6229c1f0f4f19202a7f6e3"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.18.1",
-    "ramo": "v0.18.1",
-    "novita": [
-     "Il gancio: in un secondo le parole del tema entrano in 3D con un oggetto e un suono, e la voce apre con la frase più forte",
-     "Che cosa vuoi creare: reel, storia, carosello, post, orizzontale nel verticale, YouTube",
-     "Anteprima di come esce dentro ogni social",
-     "Il muro delle ore che perde pezzi e si ricostruisce mentre parli",
-     "Suoni solo quando succede qualcosa e colori fedeli nel video esportato"
-    ],
-    "mb": 223,
-    "sha256": "9b431e54b9d491c4e5d5f7d8079d13427269759bd9e16198fa2a1d83f2f1e656",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "acd9e84f209b3f5fbc9faad0298c51e5d244baee32013cf38eb61e56f783f262"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "661fa64c9d355e84e21df35656c6d9cc8aacdc2c4a5cbe585f3987cf553b6beb"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "2c6c7b52d73395b7ef4b06c738e1d501fd75b6dd4e5a0aa501d2192f504e402d"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "068d63aa7d27b3e77b2cfb1e26f2cc9b906dabac21ef289da8e4eceba062df7d"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "6d0468eff9b12f5992470955e002ca9e7227092da94a7cd2d9a2e8edccc58be4"
      }
     ]
    }
