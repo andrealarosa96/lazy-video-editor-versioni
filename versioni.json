@@ -2,6 +2,35 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.19.1",
+    "ramo": "v0.19.1",
+    "novita": [
+     "Chiusura solo del tuo brand, con «Segui la pagina»: chi parla non resta più fermo dietro",
+     "Gancio: numeri e «circa» restano come li hai detti, e lo rifai con un clic dall'Analisi",
+     "Analisi più svelta e anteprima dal vivo più grande"
+    ],
+    "mb": 177,
+    "sha256": "8933d4a653ab9352214a1126274752d59cc0b3f2356317f37b5e4a90d5491825",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "c6f0423a252ddfbc780337ac7ac7d753f5c51323e60c5efa9218e34407ac10e6"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "80196e3c7e3f9f418f3d49dd8f87f187cc09c72799dfdc0ab0060d30370735a4"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "f52d4499c8cff8866cdb9b63f18f4c8f6d755fe9648e7e60f7e56fb3fd262407"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "556f695a72179dae9e0faf8dc413d6ae3243e33daff29cfc4a9eafe414e057d2"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.19.0",
     "ramo": "v0.19.0",
     "novita": [
@@ -28,37 +57,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "e8681d43b130cbcd266fd94eda715234dcce85b801848e9e6c668eb4e507f57b"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.18.2",
-    "ramo": "v0.18.2",
-    "novita": [
-     "Il gancio: in un secondo le parole del tema entrano in 3D con un oggetto e un suono, e la voce apre con la frase più forte",
-     "Che cosa vuoi creare: reel, storia, carosello, post, orizzontale nel verticale, YouTube",
-     "Anteprima di come esce dentro ogni social",
-     "Il muro delle ore che perde pezzi e si ricostruisce mentre parli",
-     "Suoni solo quando succede qualcosa e colori fedeli nel video esportato"
-    ],
-    "mb": 177,
-    "sha256": "db4b7190925b7d44c00220ad31b3f33e52289668e5116776ebd46785bd12cf80",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "406322ef526e4f89b4bb563cc420bd0e0e72151be350a3ee7a3b8d6df3b7dc7c"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "4d6bb47ad4f404419cd1b95c7a51d6e0ea286071c90aa1d9b7b688a4bc61da4b"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "d194d01fbc7cb10b0c6cde8fa4e30dd5d549a193d04bb59283458b9a44da84b5"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "a5e6373f708936ea0dd7713c6771ea546768601fac2498ed9e05b147af49f6e3"
      }
     ]
    }
@@ -129,6 +127,39 @@
  "mac-arm64": {
   "prova": {
    "ora": {
+    "versione": "0.19.1",
+    "ramo": "v0.19.1",
+    "novita": [
+     "Chiusura solo del tuo brand, con «Segui la pagina»: chi parla non resta più fermo dietro",
+     "Gancio: numeri e «circa» restano come li hai detti, e lo rifai con un clic dall'Analisi",
+     "Analisi più svelta e anteprima dal vivo più grande"
+    ],
+    "mb": 200,
+    "sha256": "6f0410a35290fc07d5d0ece9a9c50dcddcacd7e087ed1fe17017826f9bb421c8",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "534e9e080a276cd1456271f15cc55df295c992036a64709f8dae2c0f6b53ed01"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "55b7ec7705cfaff34801780d01cdb22e783a863913fa75ee580c6ccb61f5e93c"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "29269ef7e68ea52e2b6e5a665068cded71a37ea8311e4860d838144444bec994"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "0362398f5d191e90c57ec610b97bc000ca2f9adee67c0cab149f0179f89dfdf5"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "b116b0a988f011d033e600c7afdf1f27f84078d5dc99667db06de062ee6cf71c"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.19.0",
     "ramo": "v0.19.0",
     "novita": [
@@ -159,41 +190,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "991c05b36f791c5b0bc94ba050cb2ac79bc4c5d9979e502c79014da7548c37f2"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.18.2",
-    "ramo": "v0.18.2",
-    "novita": [
-     "Il gancio: in un secondo le parole del tema entrano in 3D con un oggetto e un suono, e la voce apre con la frase più forte",
-     "Che cosa vuoi creare: reel, storia, carosello, post, orizzontale nel verticale, YouTube",
-     "Anteprima di come esce dentro ogni social",
-     "Il muro delle ore che perde pezzi e si ricostruisce mentre parli",
-     "Suoni solo quando succede qualcosa e colori fedeli nel video esportato"
-    ],
-    "mb": 200,
-    "sha256": "3973ee221ee850056fba4fb62700b01418dde23fdf25521709f3c3bd7c8015b4",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "6c3e89e9ffee03047b463edb2e1c3012773a42407eabfcda63d795c457ada586"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "8c1dba465be96d942753e43e5b19db38928711b14159be348d0f44250aacc7de"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "36c4ec2a8a5e0de8d6fdd0fa9ae5d08344811a188e11fb57bf14aed8a8a73fad"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "a67aa7e1b034f4ae80871b129dfc1cde256cf682fa7806100b8b137ce9adefee"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "9b47d9d5f7ae4c58ca0cbfde7f43f43b20f6d49ca5e26906584f54f9631d48ba"
      }
     ]
    }
@@ -272,6 +268,39 @@
  "mac-x64": {
   "prova": {
    "ora": {
+    "versione": "0.19.1",
+    "ramo": "v0.19.1",
+    "novita": [
+     "Chiusura solo del tuo brand, con «Segui la pagina»: chi parla non resta più fermo dietro",
+     "Gancio: numeri e «circa» restano come li hai detti, e lo rifai con un clic dall'Analisi",
+     "Analisi più svelta e anteprima dal vivo più grande"
+    ],
+    "mb": 223,
+    "sha256": "dcab74020f84838b984c214f32a9bdef1e6be9b5cde1d68468eedf8c61759309",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "a5d56f1c39351c941ffad7adc53f30c3b9b9ea7a9a8c58c474675fbce7ea446b"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "d68adfcfe333f88c153ab364ee8f5811ae5bf9fafa3e83cb22b0502aed237671"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "e022347bbcaa3e342e260ee52fadd7b01d6df333f0397f55f8e7fb1451c62fed"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "ab32e5c955243184b8ce9710ac6c4fd7ef7771b4a4a1d997a09214ef84cb1f05"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "a4f01151407f067b6833b6ac901818c9307aa6c8aa73faa9aaad1e7bf850dc45"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.19.0",
     "ramo": "v0.19.0",
     "novita": [
@@ -302,41 +331,6 @@
      {
       "file": "mac-x64-05.bin",
       "sha256": "e5045162fd35d5d337abc185812f3697ad1291892da7e18f486e610961aa97b6"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.18.2",
-    "ramo": "v0.18.2",
-    "novita": [
-     "Il gancio: in un secondo le parole del tema entrano in 3D con un oggetto e un suono, e la voce apre con la frase più forte",
-     "Che cosa vuoi creare: reel, storia, carosello, post, orizzontale nel verticale, YouTube",
-     "Anteprima di come esce dentro ogni social",
-     "Il muro delle ore che perde pezzi e si ricostruisce mentre parli",
-     "Suoni solo quando succede qualcosa e colori fedeli nel video esportato"
-    ],
-    "mb": 223,
-    "sha256": "50591176d9a37beb32ae0dcfd48cbbdb2a482e33bfbd4d1dcc057ace11afe752",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "43349de0e0e4ca9bc964171d3008062b13610c88291f5078f575b713cc379d45"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "4a4e18a89d5a3e81582f05a15175a91df9d680ef9cb3827d217d8c687f6a454c"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "cee21651b5a66a90707ba1799fabe216d123d4e24969edb8d264a05e71872870"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "e8664fa01b452e9ac3c92df043844e69073f3516d40760260766c75a32af7787"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "44c631281adf9c54f6cd7d540c735349e88924ec0d6229c1f0f4f19202a7f6e3"
      }
     ]
    }
