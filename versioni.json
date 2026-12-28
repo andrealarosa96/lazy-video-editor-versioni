@@ -2,6 +2,40 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.21.0",
+    "ramo": "v0.21.0",
+    "novita": [
+     "Il video parte subito: niente più istanti con te fermo prima della prima parola",
+     "Movimenti più fluidi con gli avatar e con i video a 24 e 25 fotogrammi",
+     "Passa dietro: due o tre momenti a tutto schermo in cui resta solo il numero o la frase",
+     "Le righe grandi non finiscono più con una parola a metà"
+    ],
+    "mb": 199,
+    "sha256": "e5bc3d3aae67aad2f5b92dce5eb460e155e7c35dde5c95e98bfb81cf12f6b7e2",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "e311833eef265e68187a5066325cd887b20e7ff108dffe4d718f81060935c3b9"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "f0b6c95d5b2ccc0b2431b98261bec7249467b2ea362edf13a6cac218888bdeaf"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "4e8c26dbc586034519e2d7bae7f30761eca55c3bde02e011d82bda36292f4101"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "8c08078fbf3d937ed07bade0f2ef32eeec8bf7935afde30209407d7bf51ee94a"
+     },
+     {
+      "file": "windows-05.bin",
+      "sha256": "5dcae2b513e456dea21a1143cfe592439bb36a1a021c20ee5cb0b1ea0d2ac408"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.20.2",
     "ramo": "v0.20.2",
     "novita": [
@@ -32,40 +66,6 @@
      {
       "file": "windows-05.bin",
       "sha256": "1654e08df32fa2a5b19d1d0d6512cf9187a22fa4ad562118b4c29d3e7325f32b"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.20.1",
-    "ramo": "v0.20.1",
-    "novita": [
-     "Stile Passa dietro: tu davanti, le parole ti scorrono alle spalle. Otto ambienti e cinque movimenti",
-     "Colori video per video: il tuo brand, le sue varianti, otto tavolozze o tre colori scelti da te",
-     "Sottotitoli sempre leggibili: una targhetta scura compare quando il fondo ha un colore simile",
-     "Ritaglio dallo sfondo più veloce, con il tempo che manca"
-    ],
-    "mb": 199,
-    "sha256": "f38d8e953e226e77242721e9222378489caa8fa9e5ffbbb96cc646630b4367b1",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "d8606736fc7ea0e0c7f350a7737a6e77cf7a691d7e355335dc849164f04794ef"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "19079cc688fd8ec0450c58f8395eefe2bc4cba807385fd21a617a902dbaf4974"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "5da068633c33278daafd22ddf8dcba3354a852e487e5ae1b229635e94a571697"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "a0dc9bfa705be912989171afd6aabee5d859f11e8cba37d8eafc3e02f67640f2"
-     },
-     {
-      "file": "windows-05.bin",
-      "sha256": "40a559c52b82986d8a58e444b594fbd33452d55aefbb13e1f944465e9670fc3d"
      }
     ]
    }
@@ -136,6 +136,40 @@
  "mac-arm64": {
   "prova": {
    "ora": {
+    "versione": "0.21.0",
+    "ramo": "v0.21.0",
+    "novita": [
+     "Il video parte subito: niente più istanti con te fermo prima della prima parola",
+     "Movimenti più fluidi con gli avatar e con i video a 24 e 25 fotogrammi",
+     "Passa dietro: due o tre momenti a tutto schermo in cui resta solo il numero o la frase",
+     "Le righe grandi non finiscono più con una parola a metà"
+    ],
+    "mb": 223,
+    "sha256": "4a6523700f4ec18d1f5bbaa13b7b005fd4f6bfb711ab502d8d277239ae2dacc8",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "4fb9d17de2f16b50de3b5eb40a7d9d7bc8b5f8bddc642eee0dd27fbb1024211a"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "ea77f4ccccfc3cb783a3428b2caf59be703de9673fa26da8f8e465703df831a7"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "366c6dcdee68eec461814e476e58363013da1a90e41a9a1dd8683795bb62f61c"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "cb4731fa3ce34c67fbcae682423a1beb58c66aba7aa5b558d802bc21dc7f0ef0"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "04f1288c23e5389e3193480c392fd29341380e7e6703ad67c48a5dad97ddd5f3"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.20.2",
     "ramo": "v0.20.2",
     "novita": [
@@ -166,40 +200,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "f9eb29171b14ddf0712587e33a1c7e12ec1da2073eadd13d7870faad41a62cb2"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.20.1",
-    "ramo": "v0.20.1",
-    "novita": [
-     "Stile Passa dietro: tu davanti, le parole ti scorrono alle spalle. Otto ambienti e cinque movimenti",
-     "Colori video per video: il tuo brand, le sue varianti, otto tavolozze o tre colori scelti da te",
-     "Sottotitoli sempre leggibili: una targhetta scura compare quando il fondo ha un colore simile",
-     "Ritaglio dallo sfondo più veloce, con il tempo che manca"
-    ],
-    "mb": 223,
-    "sha256": "595953c8557d8d788012b8dc334182232ed5dbfee4b0363668bbb747af5c7022",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "dd29c5eeb176ce708317d0f379d3a77bfd5fd32f9d45181e6d25555f88073ae1"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "74fde04c5ee9c7fe26ac109c82e0c225d040947875690ff5379e4fc3cc5b875d"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "9b2dc0df507223d1ad7e34bd3991e2065040628775b03626a9ccaf153611bf2a"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "073f9de200952897392190eae6f14677af44aad7afefd5fd9eaf66ffc8eaefef"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "5f5636b7aee7cf8a09bc35465de1b9e687792b2b8d54c965381d0848bd82ca6b"
      }
     ]
    }
@@ -278,6 +278,44 @@
  "mac-x64": {
   "prova": {
    "ora": {
+    "versione": "0.21.0",
+    "ramo": "v0.21.0",
+    "novita": [
+     "Il video parte subito: niente più istanti con te fermo prima della prima parola",
+     "Movimenti più fluidi con gli avatar e con i video a 24 e 25 fotogrammi",
+     "Passa dietro: due o tre momenti a tutto schermo in cui resta solo il numero o la frase",
+     "Le righe grandi non finiscono più con una parola a metà"
+    ],
+    "mb": 247,
+    "sha256": "6223d9dcf23ff5fe95c0066acf3aed018356ad408eacc40292c107dfb60395ec",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "134638f5f09b7b14d6e303ebd53c04ff6b39efa27f9fca9056802d640e549267"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "a715a109231acd9f99bfee3f86265409ea2d58d5726d27f61629ba0705b845a0"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "156477d15d4d817cc5f97eb8ae3fc9e74b5f1327b2a27afb9d7875cc71b8aa5d"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "34f86254c3f81b975fa722ecaa3702853158f51d11a8504fda24a245e855c990"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "cd064e93c9a6033ddb3b2bdb37b1a632ce62b56c96e8725e5e545c78c813c5a9"
+     },
+     {
+      "file": "mac-x64-06.bin",
+      "sha256": "4fc7cf05f23d96ffa803fb24fd9abacd873fc3ddc948aff0e3589cf026bd2fa0"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.20.2",
     "ramo": "v0.20.2",
     "novita": [
@@ -312,44 +350,6 @@
      {
       "file": "mac-x64-06.bin",
       "sha256": "3207c272131449b0e9036486aa5367737f16fedf6ec320e43daf95a5da5c16a5"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.20.1",
-    "ramo": "v0.20.1",
-    "novita": [
-     "Stile Passa dietro: tu davanti, le parole ti scorrono alle spalle. Otto ambienti e cinque movimenti",
-     "Colori video per video: il tuo brand, le sue varianti, otto tavolozze o tre colori scelti da te",
-     "Sottotitoli sempre leggibili: una targhetta scura compare quando il fondo ha un colore simile",
-     "Ritaglio dallo sfondo più veloce, con il tempo che manca"
-    ],
-    "mb": 247,
-    "sha256": "de1a87152c8b49c5301eebd7761b73d799fb3a5ae052d53577a3d4fceccc3e8a",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "a8129d51c3bd7e902274b23d4068b4c115c43caab25d2e39867cf5a5b83d440b"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "1e401839ae8041dea1cd7e60a53403fb265ce1ce816361b1b8ded2f27c833b8c"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "dbe8000f3b9339ab90858ba08e391934eb5afb12cf81efade8053897d6a44ecf"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "07214a35aca2229ddf92bca20559087eefdf294fc270558822f0ebe72851fcb8"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "2f9d9e693d9ba89bf764828ccf896d71ba40adc41efc2e91bf7a606d224709bd"
-     },
-     {
-      "file": "mac-x64-06.bin",
-      "sha256": "dd746c5b69ff114434694d0624389085e18234f2eeae8fc719822057c45ea287"
      }
     ]
    }
