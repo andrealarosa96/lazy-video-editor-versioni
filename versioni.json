@@ -2,6 +2,37 @@
  "windows": {
   "prova": {
    "ora": {
+    "versione": "0.18.1",
+    "ramo": "v0.18.1",
+    "novita": [
+     "Il gancio: in un secondo le parole del tema entrano in 3D con un oggetto e un suono, e la voce apre con la frase più forte",
+     "Che cosa vuoi creare: reel, storia, carosello, post, orizzontale nel verticale, YouTube",
+     "Anteprima di come esce dentro ogni social",
+     "Il muro delle ore che perde pezzi e si ricostruisce mentre parli",
+     "Suoni solo quando succede qualcosa e colori fedeli nel video esportato"
+    ],
+    "mb": 177,
+    "sha256": "24d66c1528cbf152aad5eb56e8ef8c76ed8b2277975318219dab7cbd6f2cc714",
+    "parti": [
+     {
+      "file": "windows-01.bin",
+      "sha256": "c01b03931e7d8671a054151de5eb625cf925224a03f2f778b379685754bce86c"
+     },
+     {
+      "file": "windows-02.bin",
+      "sha256": "f5d660ae6fc9315a2f99d75250493a318a4bbeb348da1805163f0c06a6a35c4d"
+     },
+     {
+      "file": "windows-03.bin",
+      "sha256": "14d2ed7aa0e7253e11a6354ec661692f9d0c41dda7b70c952224453c94bbfc54"
+     },
+     {
+      "file": "windows-04.bin",
+      "sha256": "231b3e333dfde3b3956e1fc3d4a307638d318d2ba02d2e41b01fc2f9b4b89f50"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.18.0",
     "ramo": "v0.18.0",
     "novita": [
@@ -29,36 +60,6 @@
      {
       "file": "windows-04.bin",
       "sha256": "c27f53b50f1e11a9ae781c95cc69ce7d515c243c179550b9d26d50a3d51e5378"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.17.5",
-    "ramo": "v0.17.5",
-    "novita": [
-     "Ricava i reel: da un video lungo, tanti verticali già montati, scegli tu quali tenere",
-     "Via i lampi bianchi a tutto schermo: passaggi più morbidi",
-     "Le scritte dicono esattamente quello che dici: «non», «quasi», «60-65%» restano",
-     "Un controllo in più prima della consegna: nessuna grafica che lampeggia"
-    ],
-    "mb": 177,
-    "sha256": "104bb554749df17fb6344bea5e70c88fbabf8a8377ee11e7e823e04a5bc3bfef",
-    "parti": [
-     {
-      "file": "windows-01.bin",
-      "sha256": "14feb0baca487504b11a1ad34c814710e86daf1f5831aabdc2f6f83c2c84f363"
-     },
-     {
-      "file": "windows-02.bin",
-      "sha256": "01899803840f666437bebcc78c50437ad1ee3a19b7bfa443ed75be6dd44c3b0e"
-     },
-     {
-      "file": "windows-03.bin",
-      "sha256": "f75132533bde88a298e991dc2f0abf2f379a29e90f8e079b95831de3e020c8b4"
-     },
-     {
-      "file": "windows-04.bin",
-      "sha256": "43ccf637bdae3555c15a345cc95de08931cdc47288c76524ef3e3bf85a272893"
      }
     ]
    }
@@ -129,6 +130,41 @@
  "mac-arm64": {
   "prova": {
    "ora": {
+    "versione": "0.18.1",
+    "ramo": "v0.18.1",
+    "novita": [
+     "Il gancio: in un secondo le parole del tema entrano in 3D con un oggetto e un suono, e la voce apre con la frase più forte",
+     "Che cosa vuoi creare: reel, storia, carosello, post, orizzontale nel verticale, YouTube",
+     "Anteprima di come esce dentro ogni social",
+     "Il muro delle ore che perde pezzi e si ricostruisce mentre parli",
+     "Suoni solo quando succede qualcosa e colori fedeli nel video esportato"
+    ],
+    "mb": 200,
+    "sha256": "ab8738a1540c3b5cec53a2b1ca73ce9e2432081fb75f340dda86ac27d393e4db",
+    "parti": [
+     {
+      "file": "mac-arm64-01.bin",
+      "sha256": "58204b6833ec8e513932e424ca3f9e029dc54976ac21c2c94379fe52467ea88c"
+     },
+     {
+      "file": "mac-arm64-02.bin",
+      "sha256": "b2a1b149058e79b07487c3e30328e89cbc726db9a4061f8e084d5bdf8bb142aa"
+     },
+     {
+      "file": "mac-arm64-03.bin",
+      "sha256": "9554d8f42f409bc63393a2d75d07d0d34890967d231834016ecaa979b2622d4b"
+     },
+     {
+      "file": "mac-arm64-04.bin",
+      "sha256": "643a97d990da47e8d86c64e9cb91b264d09b6bec6ae3db58b5012e9cb4012065"
+     },
+     {
+      "file": "mac-arm64-05.bin",
+      "sha256": "98567bc3e38195e4615c949386e110dfcfe70c58d94d6a0d1e8a2646ade1115c"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.18.0",
     "ramo": "v0.18.0",
     "novita": [
@@ -160,40 +196,6 @@
      {
       "file": "mac-arm64-05.bin",
       "sha256": "005ab090fbb5ebeeb8201951cf589a3e600f0d10e93fd3b8968dbc10d4611968"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.17.5",
-    "ramo": "v0.17.5",
-    "novita": [
-     "Ricava i reel: da un video lungo, tanti verticali già montati, scegli tu quali tenere",
-     "Via i lampi bianchi a tutto schermo: passaggi più morbidi",
-     "Le scritte dicono esattamente quello che dici: «non», «quasi», «60-65%» restano",
-     "Un controllo in più prima della consegna: nessuna grafica che lampeggia"
-    ],
-    "mb": 200,
-    "sha256": "3944cdd670340585bdac6e4380bf9685711fef3c0971a4597106260d3f07e5fa",
-    "parti": [
-     {
-      "file": "mac-arm64-01.bin",
-      "sha256": "03b54cf7d133aa7863494844211de7dfb3bef27b1cc5e2a88ce87e6f6b280467"
-     },
-     {
-      "file": "mac-arm64-02.bin",
-      "sha256": "951bcd64270fc7849d8effa760c428f7f3dd055b2faf49c98ab9342aba0dbda4"
-     },
-     {
-      "file": "mac-arm64-03.bin",
-      "sha256": "aaab930bb1f65db3a4e08886d1f540e9a8b0776ca6b4cc14010c83636ebafe8b"
-     },
-     {
-      "file": "mac-arm64-04.bin",
-      "sha256": "84c7978c6bd4364c58f19daa9f8250db9f8792a0178083c8b3a0fd53f7506bbb"
-     },
-     {
-      "file": "mac-arm64-05.bin",
-      "sha256": "e3cc3fa46be15c2a89528a214065afb071206a7898db232c3789649475e0c4f4"
      }
     ]
    }
@@ -272,6 +274,41 @@
  "mac-x64": {
   "prova": {
    "ora": {
+    "versione": "0.18.1",
+    "ramo": "v0.18.1",
+    "novita": [
+     "Il gancio: in un secondo le parole del tema entrano in 3D con un oggetto e un suono, e la voce apre con la frase più forte",
+     "Che cosa vuoi creare: reel, storia, carosello, post, orizzontale nel verticale, YouTube",
+     "Anteprima di come esce dentro ogni social",
+     "Il muro delle ore che perde pezzi e si ricostruisce mentre parli",
+     "Suoni solo quando succede qualcosa e colori fedeli nel video esportato"
+    ],
+    "mb": 223,
+    "sha256": "9b431e54b9d491c4e5d5f7d8079d13427269759bd9e16198fa2a1d83f2f1e656",
+    "parti": [
+     {
+      "file": "mac-x64-01.bin",
+      "sha256": "acd9e84f209b3f5fbc9faad0298c51e5d244baee32013cf38eb61e56f783f262"
+     },
+     {
+      "file": "mac-x64-02.bin",
+      "sha256": "661fa64c9d355e84e21df35656c6d9cc8aacdc2c4a5cbe585f3987cf553b6beb"
+     },
+     {
+      "file": "mac-x64-03.bin",
+      "sha256": "2c6c7b52d73395b7ef4b06c738e1d501fd75b6dd4e5a0aa501d2192f504e402d"
+     },
+     {
+      "file": "mac-x64-04.bin",
+      "sha256": "068d63aa7d27b3e77b2cfb1e26f2cc9b906dabac21ef289da8e4eceba062df7d"
+     },
+     {
+      "file": "mac-x64-05.bin",
+      "sha256": "6d0468eff9b12f5992470955e002ca9e7227092da94a7cd2d9a2e8edccc58be4"
+     }
+    ]
+   },
+   "prima": {
     "versione": "0.18.0",
     "ramo": "v0.18.0",
     "novita": [
@@ -303,40 +340,6 @@
      {
       "file": "mac-x64-05.bin",
       "sha256": "8c7987a63bba1064539956fb4ce53610c9f50fae3254ae8ebc6a306ef2c83ef9"
-     }
-    ]
-   },
-   "prima": {
-    "versione": "0.17.5",
-    "ramo": "v0.17.5",
-    "novita": [
-     "Ricava i reel: da un video lungo, tanti verticali già montati, scegli tu quali tenere",
-     "Via i lampi bianchi a tutto schermo: passaggi più morbidi",
-     "Le scritte dicono esattamente quello che dici: «non», «quasi», «60-65%» restano",
-     "Un controllo in più prima della consegna: nessuna grafica che lampeggia"
-    ],
-    "mb": 223,
-    "sha256": "4503acc67d902d84ea87c77529988e10239f1c086972fbafdcb2e83086acf85b",
-    "parti": [
-     {
-      "file": "mac-x64-01.bin",
-      "sha256": "d4591e18ff3a8775114f2083287e0958f36258818da648000b0d4c129f95e470"
-     },
-     {
-      "file": "mac-x64-02.bin",
-      "sha256": "dac95262e08290a4389056fdaba14be853fbe6a65c067b3282507c5bf586442e"
-     },
-     {
-      "file": "mac-x64-03.bin",
-      "sha256": "9cdc39dac9fbefe3a29cf6a3e547342be6425a6a7571ba0d440145f41b052678"
-     },
-     {
-      "file": "mac-x64-04.bin",
-      "sha256": "894eb86f9340a7d3bb0eaf9699617e4a55d4a56270bd4882db9d386b3f5ef72f"
-     },
-     {
-      "file": "mac-x64-05.bin",
-      "sha256": "2d183f0b0a652f870efeb57ac46f1eb056614ec65cf1115053cbc11c18502992"
      }
     ]
    }
